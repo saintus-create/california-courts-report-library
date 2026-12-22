@@ -1,0 +1,229 @@
+{
+  "title": "California Policy Lab public data and resources",
+  "source_page": "https://capolicylab.org/data-resources/",
+  "site_page": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html",
+  "scope_note": "This is a directory of public descriptions, dashboards, application resources, and links. It does not contain restricted or sensitive administrative records.",
+  "resource_count": 20,
+  "resources": [
+    {
+      "title": "University of California Consumer Credit Panel",
+      "category": "Datasets for application",
+      "url": "https://capolicylab.org/data-resources/university-of-california-consumer-credit-panel/",
+      "fallback": "A consumer credit data resource offered by California Policy Lab for research applications.",
+      "summary": "An anonymized consumer credit dataset designed for analyzing financial well-being and trends in credit, debt, income, and mobility among California households.",
+      "page_title": "University of California Consumer Credit Panel (UC-CCP) - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "CPL lists this as a research data resource. Check the official page for eligibility and application requirements; the underlying data are not copied here.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "Homelessness Research Accelerator",
+      "category": "Datasets for application",
+      "url": "https://capolicylab.org/policy-areas/homelessness-research-accelerator/",
+      "fallback": "A California Policy Lab initiative connecting homelessness research with data resources.",
+      "summary": "The HPRI Research Accelerator is a data enclave hosted by CPL at UCLA containing de-identified Homelessness Management Information System (HMIS) data for the Los Angeles Continuum of Care.",
+      "page_title": "Homelessness Research Accelerator - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "CPL lists this as a research data resource. Check the official page for eligibility and application requirements; the underlying data are not copied here.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "The Health Data Access Initiative (HDAI)",
+      "category": "Datasets for application",
+      "url": "https://capolicylab.org/data-resources/the-health-data-access-initiative-hdai/",
+      "fallback": "An initiative focused on access to health data for research and policy analysis.",
+      "summary": "The Health Data Access Initiative (HDAI) plans to create a UC-wide repository for Medicare and Medicaid data from CMS, financed by CPL to facilitate data access and re-use by UC researchers.",
+      "page_title": "The Health Data Access Initiative (HDAI) - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "CPL lists this as a research data resource. Check the official page for eligibility and application requirements; the underlying data are not copied here.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "Life Course Dataset",
+      "category": "Datasets for application",
+      "url": "https://capolicylab.org/data-resources/perli/life-course-dataset/",
+      "fallback": "A longitudinal research dataset listed by CPL under its Policy Evaluation and Research Linkage Initiative.",
+      "summary": "The Life Course data includes interactions between Sonoma County county agencies and county residents, aged 18 and over. The data is at the individual person level, and all datasets have a common identifier that allows for linking the datasets at the person level. This data primarily includes records on treatments for behavioral health needs, enrollments",
+      "page_title": "Life Course Dataset - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "CPL lists this as a research data resource. Check the official page for eligibility and application requirements; the underlying data are not copied here.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "Safety Net Dataset",
+      "category": "Datasets for application",
+      "url": "https://capolicylab.org/data-resources/perli/safety-net-dataset/",
+      "fallback": "A safety-net research dataset listed by CPL under its Policy Evaluation and Research Linkage Initiative.",
+      "summary": "The Safety Net dataset was created as part of the Policy Evaluation and Research Linkage Initiative (PERLI), a four-year project funded by the National Science Foundation that established powerful new datasets of linked administrative microdata from California state and local government sources. The Safety Net dataset includes information about participants in two of California’s safety-net",
+      "page_title": "Safety Net Dataset - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "CPL lists this as a research data resource. Check the official page for eligibility and application requirements; the underlying data are not copied here.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "Los Angeles Prosecution Data Hub",
+      "category": "Datasets for application",
+      "url": "https://capolicylab.org/data-resources/los-angeles-prosecution-data-hub/",
+      "fallback": "A data hub focused on Los Angeles prosecution data and related research.",
+      "summary": "A data hub focused on Los Angeles prosecution data and related research.",
+      "page_title": "Los Angeles Prosecution Data Hub - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "CPL lists this as a research data resource. Check the official page for eligibility and application requirements; the underlying data are not copied here.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "Student Supports Dataset",
+      "category": "Datasets for application",
+      "url": "https://capolicylab.org/topics/education/student-supports-the-role-of-social-safety-net-programs-in-college-student-success/",
+      "fallback": "A resource on student supports and the role of social safety-net programs in college success.",
+      "summary": "This project examines the extent to which college students access safety-net benefits to help meet their basic needs, and how this affects their educational outcomes.",
+      "page_title": "Student Supports: The Role of Social Safety-Net Programs in College Student Success - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "CPL lists this as a research data resource. Check the official page for eligibility and application requirements; the underlying data are not copied here.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "Policy Evaluation and Research Linkage Initiative (PERLI)",
+      "category": "Datasets for application",
+      "url": "https://capolicylab.org/data-resources/perli/",
+      "fallback": "CPL initiative linking administrative data for policy evaluation and research.",
+      "summary": "PERLI aims to enhance SBE research by using California's administrative microdata to create linked longitudinal datasets, exploring poverty, economic mobility, and the impact of government interventions on household success.",
+      "page_title": "Policy Evaluation and Research Linkage Initiative (PERLI) - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "CPL lists this as a research data resource. Check the official page for eligibility and application requirements; the underlying data are not copied here.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "California’s Prison Population Dashboards",
+      "category": "Data dashboards",
+      "url": "https://capolicylab.org/californias-prison-population-dashboards/",
+      "fallback": "Interactive dashboards with information on California’s prison population.",
+      "summary": "This dashboards allow users to explore California prison population data provided by the California Department of Corrections and Rehabilitation.",
+      "page_title": "California's Prison Population Dashboards - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "This is a public-facing dashboard or analysis page. Use its official page for current charts, definitions, and any download options.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "California Credit Dashboard",
+      "category": "Data dashboards",
+      "url": "https://capolicylab.org/california-credit-dashboard/",
+      "fallback": "A dashboard presenting California consumer credit indicators.",
+      "summary": "This study focuses on Q2 2024 trends in credit balances, loan originations, delinquencies, and credit scores.",
+      "page_title": "California Credit Dashboard - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "This is a public-facing dashboard or analysis page. Use its official page for current charts, definitions, and any download options.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "College CalFresh Participation",
+      "category": "Data dashboards",
+      "url": "https://capolicylab.org/topics/education/student-supports-the-role-of-social-safety-net-programs-in-college-student-success/",
+      "fallback": "A resource on CalFresh participation and student supports in college.",
+      "summary": "This project examines the extent to which college students access safety-net benefits to help meet their basic needs, and how this affects their educational outcomes.",
+      "page_title": "Student Supports: The Role of Social Safety-Net Programs in College Student Success - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "This is a public-facing dashboard or analysis page. Use its official page for current charts, definitions, and any download options.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "California Crime Data",
+      "category": "Data dashboards",
+      "url": "https://capolicylab.org/california-crime-data/",
+      "fallback": "California crime data dashboards and related research resources.",
+      "summary": "This dashboard allow users to explore California crime data reported to the FBI's Uniform Crime Reporting (UCR) Program, and from three of California’s largest police agencies.",
+      "page_title": "California Crime Data - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "This is a public-facing dashboard or analysis page. Use its official page for current charts, definitions, and any download options.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "Prop 36 (2024) Monthly Analysis",
+      "category": "Data dashboards",
+      "url": "https://capolicylab.org/prop-36/",
+      "fallback": "Monthly analysis of California Proposition 36 (2024) and related data.",
+      "summary": "A monthly analysis of the effects of Proposition, showing admissions, the overall population for Prop 36 offenses and enhancements, and sentence lengths.",
+      "page_title": "Prop 36 (2024) Prison Data: Monthly Updates - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "This is a public-facing dashboard or analysis page. Use its official page for current charts, definitions, and any download options.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "Seed Grants",
+      "category": "Funding opportunities",
+      "url": "https://capolicylab.org/data-resources/cpl-seed-grants/",
+      "fallback": "California Policy Lab seed-grant information for researchers.",
+      "summary": "CPL provides seed grants for UC students and faculty to support new policy-relevant research on health and consumer finance.",
+      "page_title": "CPL Seed Grants - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "Program information for researchers; this is not a dataset download.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "Graduate Fellowship Grants",
+      "category": "Funding opportunities",
+      "url": "https://capolicylab.org/data-resources/cpl-graduate-fellowship-grants/",
+      "fallback": "California Policy Lab graduate-fellowship grant information.",
+      "summary": "These fellowships for UC graduate students support research projects using CA administrative data or other CPL datasets.",
+      "page_title": "CPL Graduate Fellowship Grants - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "Program information for researchers; this is not a dataset download.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "CPL Roadmap to government administrative data in California",
+      "category": "State administrative data",
+      "url": "https://capolicylab.org/california-data-roadmap/",
+      "fallback": "A roadmap to California state administrative data resources.",
+      "summary": "A comprehensive list of key person-level administrative data available in California.",
+      "page_title": "CPL Roadmap to Government Administrative Data in California - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "A directory or external portal for administrative data. Availability, terms, and access restrictions vary by dataset and agency.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "California Open Data Portal",
+      "category": "State administrative data",
+      "url": "https://data.ca.gov/",
+      "fallback": "California’s official open-data portal, linked by CPL as a state data resource.",
+      "summary": "California Open Data is the State of California's central catalog for public datasets, managed by the California Department of Technology (CDT).",
+      "page_title": "California Open Data – Data.CA.gov",
+      "metadata_fetch_note": "",
+      "access_note": "A directory or external portal for administrative data. Availability, terms, and access restrictions vary by dataset and agency.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "Linking Administrative Data (white paper)",
+      "category": "Data linking resources",
+      "url": "https://capolicylab.org/data-resources/linking-administrative-data/",
+      "fallback": "A CPL white paper about linking government administrative data.",
+      "summary": "This review explores data linking methods such as rules-based, supervised, and unsupervised machine learning, aiming to simplify and clarify the process for non-technical audiences.",
+      "page_title": "Linking Administrative Data: Strategies and Methods - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "Guidance or reference material about data linkage; not a raw-data download.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "Connecting Families to Benefits Using Linked Data: a Toolkit",
+      "category": "Data linking resources",
+      "url": "https://capolicylab.org/connecting-families-to-benefits-using-linked-data-a-toolkit/",
+      "fallback": "A toolkit on using linked data to connect families with public benefits.",
+      "summary": "This toolkit provides step-by-step guidance to government leadership on how to connect families to benefits using linked data.",
+      "page_title": "Connecting Families to Benefits Using Linked Data: a Toolkit - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "Guidance or reference material about data linkage; not a raw-data download.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    },
+    {
+      "title": "CPL Hosted Projects",
+      "category": "CPL hosted projects",
+      "url": "https://capolicylab.org/cpl-hosted-projects/",
+      "fallback": "Information about CPL’s Secure Data Hub, hosting services, costs, and current hosted projects.",
+      "summary": "Information about CPL’s Secure Data Hub, hosting services, costs, and current hosted projects.",
+      "page_title": "CPL Hosted Projects - California Policy Lab",
+      "metadata_fetch_note": "",
+      "access_note": "Information about secure data hosting and hosted projects. This catalog does not expose project-level or sensitive records.",
+      "catalog_url": "https://courtfiles-sgt4y8hc.manus.space/cal-policy-lab-resources.html"
+    }
+  ]
+}

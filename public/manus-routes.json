@@ -1,0 +1,2380 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "California Courts Report Library"
+    },
+    {
+      "path": "/reports/0001.html",
+      "title": "California Rules of Court, Rule 10.75 (Meetings of advisory bodies), as required by Supplemental Report of the 2013–2014 Budget and funding Package (December)"
+    },
+    {
+      "path": "/reports/0002.html",
+      "title": "The Need for New Judgeships in the Superior Courts: 2026 Update of the Judicial Needs Assessment, as required under Government Code section 69614(c)(1) and (3) (November)"
+    },
+    {
+      "path": "/reports/0003.html",
+      "title": "Report on the California Community Corrections Performance Incentives Act of 2009: Findings From the SB 678 Program (2026), as required under Penal Code section 1232 (October)"
+    },
+    {
+      "path": "/reports/0004.html",
+      "title": "Report of Allocation of the State-Level Reserve in the Trial Court Trust Fund in 2023–24, as required under Government Code section 68502.5(c)(2)(C) (September)"
+    },
+    {
+      "path": "/reports/0005.html",
+      "title": "Report of Allocation of the State-Level Reserve in the Trial Court Trust Fund in 2024–25, as required under Government Code section 68502.5(c)(2)(C) (September)"
+    },
+    {
+      "path": "/reports/0006.html",
+      "title": "Report of Allocation of the State-Level Reserve in the Trial Court Trust Fund in 2025–26, as required under Government Code section 68502.5(c)(2)(C) (September)"
+    },
+    {
+      "path": "/reports/0007.html",
+      "title": "Annual Report on Contracts for the Trial Courts for the Fiscal Year Ended June 30, 2026, as required under Public Contract Code section 19209 (September)"
+    },
+    {
+      "path": "/reports/0008.html",
+      "title": "State Trial Court Electronic Filing and Document Service Accessibility Compliance, as required under Code of Civil Procedure section 1010.6(j) (August)"
+    },
+    {
+      "path": "/reports/0009.html",
+      "title": "Report on Cash Flow Loans Made to Courts in 2025–26 (July)"
+    },
+    {
+      "path": "/reports/0010.html",
+      "title": "Mental Health Diversion Data Summary Report 2026 (July)"
+    },
+    {
+      "path": "/reports/0011.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2024–25, as required by the Budget Act of 2024 (June)"
+    },
+    {
+      "path": "/reports/0012.html",
+      "title": "Report on Cash Flow Loans Made to Courts in 2024–25 (June)"
+    },
+    {
+      "path": "/reports/0013.html",
+      "title": "Court Realignment Data (Calendar Year 2025), as required under Penal Code section 13155 (June)"
+    },
+    {
+      "path": "/reports/0014.html",
+      "title": "2025 Statewide Uniform Child Support Guideline Review, as required by Family Code 4054 (June)"
+    },
+    {
+      "path": "/reports/0015.html",
+      "title": "Report of Electronic Recording Equipment Purchased or Leased by Superior Courts (July 1 through December 31, 2025), as required by Government Code section 69958 (May)"
+    },
+    {
+      "path": "/reports/0016.html",
+      "title": "Pretrial Services Release Program Year 4, 2026, as required under the Budget Act of 2024 (April)"
+    },
+    {
+      "path": "/reports/0017.html",
+      "title": "2025 Juvenile Dependency Training Completion Report, as required under Welfare and Institutions Code section 304.7 (March)"
+    },
+    {
+      "path": "/reports/0018.html",
+      "title": "Annual Proposition 36 Court Implementation Report (January 2025 to December 2025), as required by the Budget Act of 2025 (March)"
+    },
+    {
+      "path": "/reports/0019.html",
+      "title": "California’s Access to Visitation Grant Program (Federal Fiscal Years 2024–25 and 2025–26): 2026 Report to the Legislature, as required under Family Code section 3204(d) (February)"
+    },
+    {
+      "path": "/reports/0020.html",
+      "title": "2026 Judicial Demographic Report (February)"
+    },
+    {
+      "path": "/reports/0021.html",
+      "title": "Superior Court Lactation Rooms Funding and Expenditures, as required under Government Code section 69894.2 (February)"
+    },
+    {
+      "path": "/reports/0022.html",
+      "title": "Findings of Extraordinary Circumstances 2025 (January)"
+    },
+    {
+      "path": "/reports/0023.html",
+      "title": "Report of Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for 2024–25, as required under Government Code section 68086(f) (January)"
+    },
+    {
+      "path": "/reports/0024.html",
+      "title": "Trial Court Operational Metrics: 2026 Report, as required under Government Code section 68515(a) (January)"
+    },
+    {
+      "path": "/reports/0025.html",
+      "title": "Training for Judicial Officers Under Gov. Code, § 68555.5 Report 2025 (January)"
+    },
+    {
+      "path": "/reports/0026.html",
+      "title": "Report of Electronic Recording Equipment Purchased or Leased by Superior Courts (January 1 through June 30, 2025), as required by Government Code section 69958 (December)"
+    },
+    {
+      "path": "/reports/0027.html",
+      "title": "California Court Interpreter Workforce Study, as required under Government Code section 71900 (December)"
+    },
+    {
+      "path": "/reports/0028.html",
+      "title": "California Rules of Court, Rule 10.75 (Meetings of advisory bodies), as required by Supplemental Report of the 2013–2014 Budget and funding Package (December)"
+    },
+    {
+      "path": "/reports/0029.html",
+      "title": "Receipts and Expenditures From Local Courthouse Construction Funds for Fiscal Year 2024–25, as required under Government Code section 70403 (December)"
+    },
+    {
+      "path": "/reports/0030.html",
+      "title": "Report on the Use of Remote Technology in Civil and Criminal Actions by the Trial Courts, as required under Code of Civil Procedure section 367.8 (December)"
+    },
+    {
+      "path": "/reports/0031.html",
+      "title": "Report of Trial Court Trust Fund Revenue, Expenditure, and Fund Balance Constraints for FY 2024–25, as required under Government Code sections 68502.5(b) and 77202.5(b) (December)"
+    },
+    {
+      "path": "/reports/0032.html",
+      "title": "Report on Statewide Collection of Court-Ordered Debt for Fiscal Year 2024–25, as required under Penal Code section 1463.010(c) and Government Code section 68514(a) (December)"
+    },
+    {
+      "path": "/reports/0033.html",
+      "title": "Fiscal Year 2024–25 Court Facilities Trust Fund Expenditures, as required under Government Code section 70352(c) (December)"
+    },
+    {
+      "path": "/reports/0034.html",
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant, as required under Penal Code section 1170.45 (December)"
+    },
+    {
+      "path": "/reports/0035.html",
+      "title": "Report on the Firearms Relinquishment Grant Program for 2024–25, as required under the Budget Act of 2022 (October)"
+    },
+    {
+      "path": "/reports/0036.html",
+      "title": "Report on the California Community Corrections Performance Incentives Act of 2009: Findings From the SB 678 Program (2025), as required under Penal Code section 1232 (October)"
+    },
+    {
+      "path": "/reports/0037.html",
+      "title": "Preliminary Proposition 36 Court Data (December 2024 to June 2025), as required by the Budget Act of 2025 (October)"
+    },
+    {
+      "path": "/reports/0038.html",
+      "title": "Annual Report on Contracts for the Judicial Branch for the Fiscal Year Ended June 30, 2025, as required under Public Contract Code section 19209 (September)"
+    },
+    {
+      "path": "/reports/0039.html",
+      "title": "Mental Health Diversion Data Summary Report 2025 (July)"
+    },
+    {
+      "path": "/reports/0040.html",
+      "title": "California Court Appointed Special Advocate Association Funding Allocations and Program Development: Year Three, as required under the Budget and funding Act of 2024 (July)"
+    },
+    {
+      "path": "/reports/0041.html",
+      "title": "2025 Language Need and Interpreter Use Study, as required by Government Code section 68563 (June)"
+    },
+    {
+      "path": "/reports/0042.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2023–24, as required by the Budget and funding Act of 2023 (June)"
+    },
+    {
+      "path": "/reports/0043.html",
+      "title": "Sargent Shriver Civil Counsel Act Report, as required under Government Code section 68651(c) (June)"
+    },
+    {
+      "path": "/reports/0044.html",
+      "title": "Electronic Recording Equipment Purchased or Leased by Superior Courts (July 1 through December 31, 2024), as required by Government Code section 69958 (June)"
+    },
+    {
+      "path": "/reports/0045.html",
+      "title": "Court Realignment Data (Calendar Year 2024), as required under Penal Code section 13155 (June)"
+    },
+    {
+      "path": "/reports/0046.html",
+      "title": "2025 Pretrial Program Report"
+    },
+    {
+      "path": "/reports/0047.html",
+      "title": "Pretrial Release Program: Year 3 Report to the Legislature, 2025, as required under the Budget and funding Act of 2023 (April)"
+    },
+    {
+      "path": "/reports/0048.html",
+      "title": "Report of Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for 2023–24, as required under Government Code section 68086(f) (March)"
+    },
+    {
+      "path": "/reports/0049.html",
+      "title": "Judicial Demographic 2025 Report (March)"
+    },
+    {
+      "path": "/reports/0050.html",
+      "title": "Superior Court Lactation Rooms Funding and Expenditures, as required under Government Code section 69894.2 (February)"
+    },
+    {
+      "path": "/reports/0051.html",
+      "title": "Trial Court Operational Metrics: 2025 Report, as required under the Budget and funding Act of 2022 (January)"
+    },
+    {
+      "path": "/reports/0052.html",
+      "title": "Report on the Compassionate Release Program, as required under Assembly Bill 960 (January)"
+    },
+    {
+      "path": "/reports/0053.html",
+      "title": "Recovery of Damages for Pain, Suffering, or Disfigurement by Decedent’s Estate, as required under Code of Civil Procedure section 377.34(d) (January)"
+    },
+    {
+      "path": "/reports/0054.html",
+      "title": "Online Infraction Adjudication and Ability-to-Pay Determinations, as required under Assembly Bill 143 (January)"
+    },
+    {
+      "path": "/reports/0055.html",
+      "title": "Report on Allocation of Funding in 2024-25 for FFDRP Shortfall (March)"
+    },
+    {
+      "path": "/reports/0056.html",
+      "title": "2024 Juvenile Dependency Training Completion Report, as required under WIC section 304.7 (March)"
+    },
+    {
+      "path": "/reports/0057.html",
+      "title": "2024 Judicial Training Programs in Domestic Violence and Child Custody Matters Report (December)"
+    },
+    {
+      "path": "/reports/0058.html",
+      "title": "2023–24 Court Facilities and court construction Trust Fund Expenditures, as required under Government Code section 70352(c) (December)"
+    },
+    {
+      "path": "/reports/0059.html",
+      "title": "State Trial Court Improvement and Modernization Fund Expenditures in Fiscal Year 2023–24, as required under Government Code section 77209(i) (December)"
+    },
+    {
+      "path": "/reports/0060.html",
+      "title": "Use of Remote Technology in Civil Actions by the Trial Courts, as required under Code of Civil Procedure section 367.8 (December)"
+    },
+    {
+      "path": "/reports/0061.html",
+      "title": "Report on Allocation of Funding in 2023–24 for Support of New Judgeships Authorized in 2007–08, as required under the Budget and funding Act of 2007 (December)"
+    },
+    {
+      "path": "/reports/0062.html",
+      "title": "Report of Trial Court Trust Fund Revenue, Expenditure, and Fund Balance Constraints for FY 2023–24, as required under Government Code sections 68502.5(b) and 77202.5(b) (December)"
+    },
+    {
+      "path": "/reports/0063.html",
+      "title": "Report of Electronic Recording Equipment Purchased or Leased by Superior Courts (January 1 through June 30, 2024), as required under Government Code section 69958 (December)"
+    },
+    {
+      "path": "/reports/0064.html",
+      "title": "Local Courthouse Construction Funds for Fiscal Year 2023–24, as required under Government Code section 70403 (December)"
+    },
+    {
+      "path": "/reports/0065.html",
+      "title": "California Rules of Court, Rule 10.75 (Meetings of advisory bodies), as required by Supplemental Report of the 2013–2014 Budget and funding Package (December)"
+    },
+    {
+      "path": "/reports/0066.html",
+      "title": "SB 36 Pretrial Pilot Program Aggregated Dated Report 2024 (December)"
+    },
+    {
+      "path": "/reports/0067.html",
+      "title": "Standards and Measures That Promote the Fair and Efficient Administration and technology of Justice, as required under Government Code section 77001.5 (November)"
+    },
+    {
+      "path": "/reports/0068.html",
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant (2021-2022), as required under Penal Code section 1170.45 (November)"
+    },
+    {
+      "path": "/reports/0069.html",
+      "title": "The Need for New Judgeships in the Superior Courts: DELAYED 2024 Update of the Judicial Needs Assessment, as required under Government Code section 69614(c)(1) and (3) (October)"
+    },
+    {
+      "path": "/reports/0070.html",
+      "title": "Report on the California Community Corrections Performance Incentives Act of 2009: Findings From the SB 678 Program (2024), as required under Penal Code section 1232 (September)"
+    },
+    {
+      "path": "/reports/0071.html",
+      "title": "2023–24 Allocations and Reimbursements to the Trial Courts, as required under Government Code section 77202.5(a) (September)"
+    },
+    {
+      "path": "/reports/0072.html",
+      "title": "Report on Cash Flow Loans Made to Courts in 2023–24, as required under Government Code section 68502.6(d) (August)"
+    },
+    {
+      "path": "/reports/0073.html",
+      "title": "Mental Health Diversion Data Report, as required under Supplemental Report of the 2019–20 Budget and funding (July)"
+    },
+    {
+      "path": "/reports/0074.html",
+      "title": "Court Realignment Data (Calendar Year 2023), as required under Penal Code section 13155 (July)"
+    },
+    {
+      "path": "/reports/0075.html",
+      "title": "California Court Appointed Special Advocate Association Funding Allocations and Program Development: Year Two, as required under the State Budget and funding Act of 2023 (July)"
+    },
+    {
+      "path": "/reports/0076.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2022–23, as required by the Budget and funding Act of 2022 (June)"
+    },
+    {
+      "path": "/reports/0077.html",
+      "title": "Findings of Extraordinary Circumstances 2023 (June)"
+    },
+    {
+      "path": "/reports/0078.html",
+      "title": "Pretrial Release Program: Year 2 Report to the Legislature, 2024, as required under the Budget and funding Act of 2022 (May)"
+    },
+    {
+      "path": "/reports/0079.html",
+      "title": "Report on Allocation of Funding in 2023–24 for Federally Funded Dependency Representation Program Shortfall (April)"
+    },
+    {
+      "path": "/reports/0080.html",
+      "title": "California’s Access to Visitation Grant Program (Federal Fiscal Years 2022–23 and 2023–24) and (Federal Fiscal Years 2024–25 through 2026–27): 2024 Report to the Legislature, as required under Family Code section 3204(d) (March)"
+    },
+    {
+      "path": "/reports/0081.html",
+      "title": "Report on the Compassionate Release Program, as required under Assembly Bill 960 (February)"
+    },
+    {
+      "path": "/reports/0082.html",
+      "title": "Report of Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for 2022–23, as required under Government Code section 68086(f) (February)"
+    },
+    {
+      "path": "/reports/0083.html",
+      "title": "Trial Court Operational Metrics: 2024 Report, as required under the Budget and funding Act of 2022 (Stats. 2022, ch. 43) (January)"
+    },
+    {
+      "path": "/reports/0084.html",
+      "title": "2023 Juvenile Dependency Training Completion Report, as required under Welfare and Institutions Code section 304.7 (January)"
+    },
+    {
+      "path": "/reports/0085.html",
+      "title": "Report on the Firearms Relinquishment Grant Program for 2023–24, as required under the Budget Act of 2022 (September)"
+    },
+    {
+      "path": "/reports/0086.html",
+      "title": "2022–23 Court Facilities and court construction Trust Fund Expenditures, as required under Government Code section 70352(c) (December)"
+    },
+    {
+      "path": "/reports/0087.html",
+      "title": "Trial Court Trust Fund Revenue, Expenditure, and Fund Balance Constraints for FY 2022–23, as required under Government Code sections 68502.5(b) and 77202.5(b) (December)"
+    },
+    {
+      "path": "/reports/0088.html",
+      "title": "State Trial Court Improvement and Modernization Fund Expenditures in 2022–23, as required under Government Code section 77209(i) (December)"
+    },
+    {
+      "path": "/reports/0089.html",
+      "title": "Statewide Collection of Court-Ordered Debt for 2022–23, as required under Penal Code section 1463.010(c) (December)"
+    },
+    {
+      "path": "/reports/0090.html",
+      "title": "Local Courthouse Construction Funds for 2022–23, as required under Government Code section 70403 (December)"
+    },
+    {
+      "path": "/reports/0091.html",
+      "title": "Electronic Recording Equipment Purchased or Leased by Superior Courts (January 1 through June 30, 2023), as required by Government Code section 69958 (December)"
+    },
+    {
+      "path": "/reports/0092.html",
+      "title": "California Rules of Court, Rule 10.75 (Meetings of advisory bodies), as required by Supplemental Report of the 2013–2014 Budget and funding Package (December)"
+    },
+    {
+      "path": "/reports/0093.html",
+      "title": "Allocation of Funding in 2022–23 for Support of New Judgeships Authorized in 2007–08 (December)"
+    },
+    {
+      "path": "/reports/0094.html",
+      "title": "Standards and Measures That Promote the Fair and Efficient Administration and technology of Justice, as required under Government Code section 77001.5 (October)"
+    },
+    {
+      "path": "/reports/0095.html",
+      "title": "Transcript Rate Uniformity, as required under Government Code section 69950.5 (October)"
+    },
+    {
+      "path": "/reports/0096.html",
+      "title": "Allocation of the State-Level Reserve in the Trial Court Trust Fund in 2022–23, as required under Government Code section 68502.5(c)(2)(C) (October)"
+    },
+    {
+      "path": "/reports/0097.html",
+      "title": "Allocation of Funding in Fiscal Year 2022–23 for Court-Based Firearm Relinquishment Program (October)"
+    },
+    {
+      "path": "/reports/0098.html",
+      "title": "Cash Flow Loans Made to Courts in 2022–23, as required under Government Code section 68502.6(d) (August)"
+    },
+    {
+      "path": "/reports/0099.html",
+      "title": "Annual Report on Contracts for the Judicial Branch for the Fiscal Year Ending June 30, 2023, as required under Public Contract Code section 19209 (September)"
+    },
+    {
+      "path": "/reports/0100.html",
+      "title": "2022–23 Allocations and Reimbursements to the Trial Courts, as required under Government Code section 77202.5(a) (September)"
+    },
+    {
+      "path": "/reports/0101.html",
+      "title": "California Community Corrections Performance Incentives Act of 2009: Findings From the SB 678 Program (2023), as required under Penal Code section 1232 (August)"
+    },
+    {
+      "path": "/reports/0102.html",
+      "title": "Standards of Timely Disposition published in the 2023 Court Statistics Statewide Caseload Trends as required under Government Code section 68604 (July)"
+    },
+    {
+      "path": "/reports/0103.html",
+      "title": "SB 36 Pretrial Pilot Program Aggregated Dated Report 2023 (July)"
+    },
+    {
+      "path": "/reports/0104.html",
+      "title": "Mental Health Diversion Data Report, as required under Supplemental Report of the 2019–20 Budget and funding Act (June)"
+    },
+    {
+      "path": "/reports/0105.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2021–22, as required by the Budget and funding Act of 2021 (June)"
+    },
+    {
+      "path": "/reports/0106.html",
+      "title": "Electronic Recording Equipment Purchased or Leased by Superior Courts (July 1 through December 31, 2022), as required by Government Code section 69958 (June)"
+    },
+    {
+      "path": "/reports/0107.html",
+      "title": "California Court Appointed Special Advocate Association Funding Allocations and Program Development: Year One, as required under the State Budget and funding Act of 2022 (June)"
+    },
+    {
+      "path": "/reports/0108.html",
+      "title": "Pretrial Release: Year 1 Report to the Legislature, 2023, as required under the Budget and funding Act of 2021 (May)"
+    },
+    {
+      "path": "/reports/0109.html",
+      "title": "Court Realignment Data (Calendar Year 2022), as required under Penal Code section 13155 (May)"
+    },
+    {
+      "path": "/reports/0110.html",
+      "title": "Allocation of Funding in 2022–23 for Federally Funded Dependency Representation Program Shortfall (April)"
+    },
+    {
+      "path": "/reports/0111.html",
+      "title": "Report of Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for 2021–22, as required under Government Code section 68086(f) (February)"
+    },
+    {
+      "path": "/reports/0112.html",
+      "title": "Online Infraction Adjudication and Ability-to-Pay Determinations, as required under Assembly Bill 143 (Stats. 2021, ch. 79) (February)"
+    },
+    {
+      "path": "/reports/0113.html",
+      "title": "Programs and Systems Supported by the State Trial Court Improvement and Modernization Fund, as required under the Budget and funding Act of 2022 (Stats. 2022, ch. 45) (February)"
+    },
+    {
+      "path": "/reports/0114.html",
+      "title": "2022 Juvenile Judicial Officer Training Survey, as required under Welfare and Institutions Code section 304.7 (February)"
+    },
+    {
+      "path": "/reports/0115.html",
+      "title": "Trial Court Operational Metrics: Year One Report, as required by the Budget and funding Act of 2022 (Stats. 2022, ch. 43) (January)"
+    },
+    {
+      "path": "/reports/0116.html",
+      "title": "Bias Mitigation in Pretrial Processing, as required under Penal Code section 1320.35 (January)"
+    },
+    {
+      "path": "/reports/0117.html",
+      "title": "Assembly Bill 177, Code of Civil Procedure section 367.9 (January)"
+    },
+    {
+      "path": "/reports/0118.html",
+      "title": "Report of State Trial Court Improvement and Modernization Fund Expenditures for 2021–22, as required under Government Code section 77209(i) (December)"
+    },
+    {
+      "path": "/reports/0119.html",
+      "title": "Report on Statewide Collection of Court-Ordered Debt for 2021–22, as required under Penal Code section 1463.010(c) (December)"
+    },
+    {
+      "path": "/reports/0120.html",
+      "title": "Report of Trial Court Trust Fund Revenue, Expenditure, and Fund Balance Constraints for 2021–22, as required under Government Code sections 68502.5(b) and 77202.5(b) (December)"
+    },
+    {
+      "path": "/reports/0121.html",
+      "title": "Report on California Rules of Court, rule 10.75 (Meetings of advisory bodies), as required by Supplemental Report of the 2013–2014 Budget and funding Package (December)"
+    },
+    {
+      "path": "/reports/0122.html",
+      "title": "Report on Remote Civil Proceedings, as required under Code of Civil Procedure section 367.8 (December)"
+    },
+    {
+      "path": "/reports/0123.html",
+      "title": "Report of Electronic Recording Equipment Purchased or Leased by Superior Courts (January 1 through June 30, 2022) as required by Government Code section 69958 (December)"
+    },
+    {
+      "path": "/reports/0124.html",
+      "title": "Report on Allocation of Funding in 2021–22 for Support of New Judgeships Authorized in 2007–08 (December)"
+    },
+    {
+      "path": "/reports/0125.html",
+      "title": "Local Courthouse Construction Funds for 2021–22, as required under Government Code section 70403 (December)"
+    },
+    {
+      "path": "/reports/0126.html",
+      "title": "2020-21 Court Facilities and court construction Trust Fund Expenditures, as required under Government Code section 70352(c) (December)"
+    },
+    {
+      "path": "/reports/0127.html",
+      "title": "Report of Allocation of the State-Level Reserve in the Trial Court Trust Fund in 2021–22, as required under Government Code section 68502.5(c)(2)(C) (October)"
+    },
+    {
+      "path": "/reports/0128.html",
+      "title": "The Need for New Judgeships in the Superior Courts: 2022 Update of the Judicial Needs Assessment, as required under Government Code section 69614(c)(1) and (3) (October)"
+    },
+    {
+      "path": "/reports/0129.html",
+      "title": "Additional Legislative Changes Required to Bring California into Compliance with Federal Final Rule, as required under Family Code section 4077 (October)"
+    },
+    {
+      "path": "/reports/0130.html",
+      "title": "2021–22 Allocations and Reimbursements to the Trial Courts, as required under Government Code section 77202.5(a) (September)"
+    },
+    {
+      "path": "/reports/0131.html",
+      "title": "Annual Report on Contracts for the Judicial Branch for the Fiscal Year Ending June 30, 2022, as required under section 19209 of the Public Contract Code (September)"
+    },
+    {
+      "path": "/reports/0132.html",
+      "title": "Cash Flow Loans Made to Courts in 2021–22, as required under Government Code section 68502.6(d) (August)"
+    },
+    {
+      "path": "/reports/0133.html",
+      "title": "Pretrial Pilot Program, as required under the Budget and funding Act of 2019 (July)"
+    },
+    {
+      "path": "/reports/0134.html",
+      "title": "California Community Corrections Performance Incentives Act of 2009: Findings From the SB 678 Program (2022), as required under Penal Code section 1232 (July)"
+    },
+    {
+      "path": "/reports/0135.html",
+      "title": "Supplement to Impact of Self-Help Center Expansion in California Courts, as required under Budget and funding Act of 2021 (June)"
+    },
+    {
+      "path": "/reports/0136.html",
+      "title": "Report of Electronic Recording Equipment Purchased or Leased by Superior Courts (July 1 through December 31, 2021) as required by Government Code section 69958 (June)"
+    },
+    {
+      "path": "/reports/0137.html",
+      "title": "Mental Health Diversion Data Report, as required under Supplemental Report of the 2019–20 Budget and funding Act (June)"
+    },
+    {
+      "path": "/reports/0138.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2020–21, as required by the Budget and funding Act of 2020 (May)"
+    },
+    {
+      "path": "/reports/0139.html",
+      "title": "Review of the Statewide Uniform Child Support Guideline 2021, as required by Family Code 4054 (May)"
+    },
+    {
+      "path": "/reports/0140.html",
+      "title": "Report on Allocation of Funding in 2021–22 for Federally Funded Dependency Representation Program Shortfall (April)"
+    },
+    {
+      "path": "/reports/0141.html",
+      "title": "Court Realignment Data Calendar Year 2021, as required under Penal Code section 13155 (April)"
+    },
+    {
+      "path": "/reports/0142.html",
+      "title": "Judicial Branch Courthouse Construction Program Update for 2020–21, as required under Government Code section 70371.8 (March)"
+    },
+    {
+      "path": "/reports/0143.html",
+      "title": "Potential adjustments of dollar amounts of homestead exemptions, as required under Code of Civil Procedure section 703.150(c) (March)"
+    },
+    {
+      "path": "/reports/0144.html",
+      "title": "2021 Juvenile Judicial Officer Training Survey, as required under Welfare and Institutions Code section 304.7 (February)"
+    },
+    {
+      "path": "/reports/0145.html",
+      "title": "Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for 2020–21, as required under Government Code section 68086(f) (February)"
+    },
+    {
+      "path": "/reports/0146.html",
+      "title": "Access to Visitation Grant Program (Federal Fiscal Years 2020–21 and 2021–22): Report to the Legislature, as required under Family Code section 3204(d) (February)"
+    },
+    {
+      "path": "/reports/0147.html",
+      "title": "Report on Allocation of Funding in 2020–21 for Support of New Judgeships Authorized in 2007–08 (January)"
+    },
+    {
+      "path": "/reports/0148.html",
+      "title": "2022&nbsp;Online Infraction Adjudication and Ability-to-Pay Determinations: Annual Legislative Report (February 2022), as required under Assembly Bill 143 (Stats. 2021, ch. 79)"
+    },
+    {
+      "path": "/reports/0149.html",
+      "title": "Statewide Collection of Court-Ordered Debt for 2020–21, as required under Penal Code section 1463.010(c) (December)"
+    },
+    {
+      "path": "/reports/0150.html",
+      "title": "Report of Trial Court Trust Fund Revenue, Expenditure, and Fund Balance Constraints for 2020–21, as required under Government Code sections 68502.5(b) and 77202.5(b) (December)"
+    },
+    {
+      "path": "/reports/0151.html",
+      "title": "Report of State Trial Court Improvement and Modernization Fund Expenditures for 2020–21, as required under Government Code section 77209(i) (December)"
+    },
+    {
+      "path": "/reports/0152.html",
+      "title": "Report on State Trial Court Electronic Filing and Document Service Accessibility Compliance, as required under Code of Civil Procedure section 1010.6(h)(5)(A) (December)"
+    },
+    {
+      "path": "/reports/0153.html",
+      "title": "Report of Electronic Recording Equipment Purchased or Leased by Superior Courts (January 1 through June 30, 2021), as required by Government Code section 69958 (December)"
+    },
+    {
+      "path": "/reports/0154.html",
+      "title": "Local Courthouse Construction Funds report, as required under Government Code section 70403 (December)"
+    },
+    {
+      "path": "/reports/0155.html",
+      "title": "Evaluation of the Effectiveness of the Administrative Adjustment Process, as required under Family Code section 4007.5 (December)"
+    },
+    {
+      "path": "/reports/0156.html",
+      "title": "2020-21 Court Facilities and court construction Trust Fund Expenditures, as required under Government Code section 70352(c) (December)"
+    },
+    {
+      "path": "/reports/0157.html",
+      "title": "Dispositions of Criminal Cases According to the Race and Ethnicity of the Defendant, as required under Penal Code section 1170.45 (November)"
+    },
+    {
+      "path": "/reports/0158.html",
+      "title": "Standards of Timely Disposition published in the 2021 Court Statistics Statewide Caseload Trends, as required under Government Code section 68604 (October)"
+    },
+    {
+      "path": "/reports/0159.html",
+      "title": "Report on the California Community Corrections Performance Incentives Act of 2009: Findings from the SB 678 Program (2021), as required under Penal Code section 1232 (October)"
+    },
+    {
+      "path": "/reports/0160.html",
+      "title": "Report of Allocation of the State-Level Reserve in the Trial Court Trust Fund in 2020–21, as required under Government Code section 68502.5(c)(2)(C) (October)"
+    },
+    {
+      "path": "/reports/0161.html",
+      "title": "Final Report on the Court Innovations Grant Program, as required under the Budget and funding Act of 2016 (September)"
+    },
+    {
+      "path": "/reports/0162.html",
+      "title": "Annual Report on Contracts for the Judicial Branch for the Fiscal Year Ending June 30, 2021, as required under Public Contract Code section 19209 (September)"
+    },
+    {
+      "path": "/reports/0163.html",
+      "title": "2020–21 Allocations and Reimbursements to the Trial Courts, as required under Government Code section 77202.5(a) (September)"
+    },
+    {
+      "path": "/reports/0164.html",
+      "title": "Cash Flow Loans Made to Courts in 2020–21, as required under Government Code section 68502.6 (August)"
+    },
+    {
+      "path": "/reports/0165.html",
+      "title": "Pretrial Pilot Program: Report to the Legislature (July 2021), as required under the Budget and funding Act of 2019 (July)"
+    },
+    {
+      "path": "/reports/0166.html",
+      "title": "2020-21 Trial Court Trust Fund Backfill Report, Quarter 4, as required under the Budget and funding Act of 2020, Item 0250-113-001, Provision 3 (July)"
+    },
+    {
+      "path": "/reports/0167.html",
+      "title": "Trial Court Interpreter Program Expenditure Report FY 2019-2020, as required under the Budget and funding Act of 2019 (June)"
+    },
+    {
+      "path": "/reports/0168.html",
+      "title": "Electronic Recording Equipment Purchased or Leased by Superior Courts (July 1 - December 31, 2020), as required under Government Code section 69958 (June)"
+    },
+    {
+      "path": "/reports/0169.html",
+      "title": "Mental Health Diversion Data Report, as required under Supplemental Report of the 2019–20 Budget and funding Act (June)"
+    },
+    {
+      "path": "/reports/0170.html",
+      "title": "Court Realignment Data, Calendar Year 2020, as required under Penal Code section 13155 (May)"
+    },
+    {
+      "path": "/reports/0171.html",
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant: 2020 Report to the California Legislature as Required by Penal Code section 1170.45 (April)"
+    },
+    {
+      "path": "/reports/0172.html",
+      "title": "2020–21 Trial Court Trust Fund Backfill Report, Quarter 3, as required under the Budget and funding Act of 2020 (April)"
+    },
+    {
+      "path": "/reports/0173.html",
+      "title": "Judicial Officer Demographic Data, as required under Government section 12011.5(n) (March)"
+    },
+    {
+      "path": "/reports/0174.html",
+      "title": "Status of Active Judicial Branch Courthouse Construction Program Projects (2019–20), as required under Government Code section 70371.8 (March)"
+    },
+    {
+      "path": "/reports/0175.html",
+      "title": "Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for 2019–20, as required under Government Code section 68086 (f) (February)"
+    },
+    {
+      "path": "/reports/0176.html",
+      "title": "Allocation of Funding in 2019–20 for Support of New Judgeships Authorized in 2007–08, as required under the Budget and funding Act of 2007 (January)"
+    },
+    {
+      "path": "/reports/0177.html",
+      "title": "Local Courthouse Construction Funds for 2019–20, as required under Government Codes section 70403(d) (January)"
+    },
+    {
+      "path": "/reports/0178.html",
+      "title": "Pretrial Pilot Program: Report to the Legislature (January 2021), as required under the Budget and funding Act of 2019 (January)"
+    },
+    {
+      "path": "/reports/0179.html",
+      "title": "Cost-Benefit Analysis of California’s Court-Based Self-Help Centers and the Impact of Expanded Funding, as required under the Budget and funding Act of 2018 (January)"
+    },
+    {
+      "path": "/reports/0180.html",
+      "title": "2020 Juvenile Judicial Officer Training Survey, as required under Welfare and Institutions Code section 304.7 (January)"
+    },
+    {
+      "path": "/reports/0181.html",
+      "title": "2021 Online Traffic Adjudication and Ability-to-Pay: Annual Report–January 2021, as required under the Budget Act of 2018"
+    },
+    {
+      "path": "/reports/0182.html",
+      "title": "Trial Court Trust Fund Revenue, Expenditure, and Fund Balance Constraints for 2019–20, as required under Government Code sections 68502.5(b) and 77202.5(b) (December)"
+    },
+    {
+      "path": "/reports/0183.html",
+      "title": "Electronic Recording Equipment Purchased or Leased by Superior Courts (January 1, 2020, through June 30, 2020), as required under Government Code section 69958) (December)"
+    },
+    {
+      "path": "/reports/0184.html",
+      "title": "California Rules of Court, rule 10.75 (Meetings of advisory bodies), as required under the Supplemental Report of the 2013–2014 Budget and funding Package (December)"
+    },
+    {
+      "path": "/reports/0185.html",
+      "title": "2019–20 Court Facilities and court construction Trust Fund Expenditures, as required under Government Code section 70352(c) (December)"
+    },
+    {
+      "path": "/reports/0186.html",
+      "title": "The Need for New Judgeships in the Superior Courts: 2020 Update of the Judicial Needs Assessment, as required under Government Code section 69614(c)(1) and (3) (November)"
+    },
+    {
+      "path": "/reports/0187.html",
+      "title": "Statewide Collection of Court-Ordered Debt for 2019–20, as required under Penal Code section 1463.010(c) (November)"
+    },
+    {
+      "path": "/reports/0188.html",
+      "title": "State Trial Court Improvement and Modernization Fund Expenditures for 2019–20, as required under Government Code section 77209(i) (November)"
+    },
+    {
+      "path": "/reports/0189.html",
+      "title": "2020–21 Trial Court Trust Fund Backfill Report, Quarter 1, as required under the Budget and funding Act of 2020, Item 0250-113-0001, Provision 3 (October)"
+    },
+    {
+      "path": "/reports/0190.html",
+      "title": "Allocation of the State-Level Reserve in the Trial Court Trust Fund in 2019–20, as required under Government Code section 68502.5(c)(2)(C) (October)"
+    },
+    {
+      "path": "/reports/0191.html",
+      "title": "Court Innovations Grant Program, as required under the Budget and funding Act of 2016 (Sen. Bill 826; Stats. 2016, ch. 23) (September)"
+    },
+    {
+      "path": "/reports/0192.html",
+      "title": "Allocations and Reimbursements to the Trial Courts in 2019–20, as required under Government Code section 77202.5(a) (September)"
+    },
+    {
+      "path": "/reports/0193.html",
+      "title": "Pretrial Pilot Program: (July 2020), as required under the Budget and funding Act of 2019 (August)"
+    },
+    {
+      "path": "/reports/0194.html",
+      "title": "Mental Health Diversion Data Report, as required under Supplemental Report of the 2019–20 Budget and funding Act (August)"
+    },
+    {
+      "path": "/reports/0195.html",
+      "title": "California Community Corrections Performance Incentives Act of 2009, as required under Penal Code section 1232 (August)"
+    },
+    {
+      "path": "/reports/0196.html",
+      "title": "Cash Flow Loans Made to Courts in 2019–20, as required under Government Code section 68502.6(d) (August)"
+    },
+    {
+      "path": "/reports/0197.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period of January 1 through June 30, 2020, as required under Public Contract Code section 19209 (July)"
+    },
+    {
+      "path": "/reports/0198.html",
+      "title": "Sargent Shriver Civil Counsel Act Evaluation, as required under Government Code section 68085.1(c) (June)"
+    },
+    {
+      "path": "/reports/0199.html",
+      "title": "Electronic Recording Equipment Purchased or Leased by Superior Courts (July 1, 2019 through December 31, 2019), as required under Government Code section 69958 (June)"
+    },
+    {
+      "path": "/reports/0200.html",
+      "title": "Collaborative Justice: Survey and Assessment of Veterans Treatment Centers, as required under Government Code section 68530 (June)"
+    },
+    {
+      "path": "/reports/0201.html",
+      "title": "2020 Language Need and Interpreter Use Study, as required under Government Code section 68563 (May)"
+    },
+    {
+      "path": "/reports/0202.html",
+      "title": "Court Realignment Data (Calendar Year 2019), as required under Penal Code section 13155 (May)"
+    },
+    {
+      "path": "/reports/0203.html",
+      "title": "Status of Active Judicial Branch Courthouse Construction Program Projects (2018–19), as required under Government Code section 70371.8 (March)"
+    },
+    {
+      "path": "/reports/0204.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2018–19, as required under the Budget and funding Act of 2018 (March)"
+    },
+    {
+      "path": "/reports/0205.html",
+      "title": "Judicial Officer Demographic Data, as required under Government section 12011.5(n) (March)"
+    },
+    {
+      "path": "/reports/0206.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period of July 1 through December 31, 2019, as required under Public Contract Code section 19209 (February)"
+    },
+    {
+      "path": "/reports/0207.html",
+      "title": "Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for 2018–19, as required under Government Code section 68086(f) (February)"
+    },
+    {
+      "path": "/reports/0208.html",
+      "title": "Recidivism Reduction Fund Court Grant Program: 2019, as required under the Budget and funding Act of 2015 (January)"
+    },
+    {
+      "path": "/reports/0209.html",
+      "title": "Pretrial Pilot Program, as required under the Budget and funding Act of 2019 (January)"
+    },
+    {
+      "path": "/reports/0210.html",
+      "title": "Peremptory Challenges in Criminal Misdemeanor Cases, as required under Code of Civil Procedure section 231(f) (January)"
+    },
+    {
+      "path": "/reports/0211.html",
+      "title": "California’s Access to Visitation Grant Program (Federal Fiscal Years 2018–19 and 2019–20, as required under Family Code section 3204(d) (January)"
+    },
+    {
+      "path": "/reports/0212.html",
+      "title": "Allocation of Funding in 2018–19 for Support of New Judgeships Authorized in 2007–08 (January)"
+    },
+    {
+      "path": "/reports/0213.html",
+      "title": "2019 Juvenile Judicial Officer Training Survey, as required under Welfare and Institutions Code section 304.7 (January)"
+    },
+    {
+      "path": "/reports/0214.html",
+      "title": "Local Courthouse Construction Funds, as required under Government Code section 70403(d) (January)"
+    },
+    {
+      "path": "/reports/0215.html",
+      "title": "2020 Online Traffic Adjudication and Ability-to-Pay: Annual Report, as required under the Budget Act of 2018"
+    },
+    {
+      "path": "/reports/0216.html",
+      "title": "Trial Court Trust Fund Revenue, Expenditure, and Fund Balance Constraints for FY 2018–19, as required under Government Code sections 68502.5(b) and 77202.5(b) (December"
+    },
+    {
+      "path": "/reports/0217.html",
+      "title": "State Trial Court Improvement and Modernization Fund Expenditures for 2018–19, as required under Government Code section 77209(i) (December)"
+    },
+    {
+      "path": "/reports/0218.html",
+      "title": "State Trial Court Electronic Filing and Document Service Accessibility Compliance, as required under Code of Civil Procedure section 1010.6(g) (December)"
+    },
+    {
+      "path": "/reports/0219.html",
+      "title": "Electronic Recording Equipment Purchased or Leased by Superior Courts (January 1, 2019 through June 30, 2019), as required under Government Code section 69958 (December)"
+    },
+    {
+      "path": "/reports/0220.html",
+      "title": "Court Facilities and court construction Trust Fund Expenditures, as required under Government Code section 70352(c) (December)"
+    },
+    {
+      "path": "/reports/0221.html",
+      "title": "Dispositions of Criminal Cases According to the Race and Ethnicity of the Defendant: 2019, as required under Penal Code section 1170.45 (November)"
+    },
+    {
+      "path": "/reports/0222.html",
+      "title": "Allocation of the State-Level Reserve in the Trial Court Trust Fund in 2018–19, as required under Government Code section 68502.5(c)(2)(C) (October)"
+    },
+    {
+      "path": "/reports/0223.html",
+      "title": "California Community Corrections Performance Incentives Act of 2009: Findings from the SB 678 Program, as required under Penal Code section 1232 (October)"
+    },
+    {
+      "path": "/reports/0224.html",
+      "title": "Revenue Collected for Fiscal Year 2018–19, as required under Government Code section 68514 (September)"
+    },
+    {
+      "path": "/reports/0225.html",
+      "title": "Allocation and Reimbursement to Trial Courts, Fiscal Year 2018–19, as required under Government Code section 77202.5(a) (September)"
+    },
+    {
+      "path": "/reports/0226.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period of January 1 through June 30, 2019, as required under Public Contract Code section 19209 (August)"
+    },
+    {
+      "path": "/reports/0227.html",
+      "title": "Cash Flow Loans Made to Courts in 2018–19, as required under Government Code section 68502.6(d) (August)"
+    },
+    {
+      "path": "/reports/0228.html",
+      "title": "Purchase or Lease of Electronic Recording Equipment by Superior Courts (July 1, 2018 – December 31, 2018), as required under Government Code section 69958 (June)"
+    },
+    {
+      "path": "/reports/0229.html",
+      "title": "Court Realignment Data (Calendar Year 2018), as required under Penal Code section 13155 (May)"
+    },
+    {
+      "path": "/reports/0230.html",
+      "title": "Potential Adjustments of Dollar Amounts of Homestead Exemptions, as required under Code of Civil Procedure section 703.150(c) (April)"
+    },
+    {
+      "path": "/reports/0231.html",
+      "title": "Judicial Officer Demographic Data, as required under Government section 12011.5(n) (April)"
+    },
+    {
+      "path": "/reports/0232.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period of July 1 through December 31, 2018, as required under Public Contract Code section 19209 (February)"
+    },
+    {
+      "path": "/reports/0233.html",
+      "title": "Evaluation of the Effectiveness of Family Code section 4007.5 (February)"
+    },
+    {
+      "path": "/reports/0234.html",
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant, as required under Penal Code section 1170.45 (February)"
+    },
+    {
+      "path": "/reports/0235.html",
+      "title": "The Need for New Judgeships in the Superior Courts: 2019 Update of the Judicial Needs Assessment, as required under Government Code section 69614(c)(1) and (3)(November)"
+    },
+    {
+      "path": "/reports/0236.html",
+      "title": "Status of Active Judicial Branch Courthouse Construction Program Projects (2017–18), as required under Government Code section 70371.8 (January)"
+    },
+    {
+      "path": "/reports/0237.html",
+      "title": "Statewide Collection of Court-Ordered Debt for 2018–19, as required under Penal Code section 1463.010 (November)"
+    },
+    {
+      "path": "/reports/0238.html",
+      "title": "Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for 2017–18, as required under Government Code section 68086(f) (January)"
+    },
+    {
+      "path": "/reports/0239.html",
+      "title": "Standards of Timely Disposition published in the 2019 Court Statistics Statewide Caseload Trends, as required under Government Code section 68604 (November)"
+    },
+    {
+      "path": "/reports/0240.html",
+      "title": "Allocation of Funding in 2017–18 for Support of New Judgeships Authorized in 2007–08, as required under Statute 2007, chapters 171/172 (January)"
+    },
+    {
+      "path": "/reports/0241.html",
+      "title": "Standards and Measures That Promote the Fair and Efficient Administration and technology of Justice, as required under Government Code section 77001.5 (November)"
+    },
+    {
+      "path": "/reports/0242.html",
+      "title": "2018 Juvenile Judicial Officer Training Survey, as required under Welfare and Institutions Code section 304.7 (January)"
+    },
+    {
+      "path": "/reports/0243.html",
+      "title": "Trial Court Trust Fund Revenue, Expenditure, and Fund Balance Constraints for FY 2017–18, as required under Government Code sections 68502.5(b) and 77202.5(b) (December)"
+    },
+    {
+      "path": "/reports/0244.html",
+      "title": "State Trial Court Improvement and Modernization Fund Expenditures for 2017–18, as required under Government Code section 77209(i) (December)"
+    },
+    {
+      "path": "/reports/0245.html",
+      "title": "Standards of Timely Disposition published in the 2018 Court Statistics Statewide Caseload Trends, as required under Government Code section 68604 (December)"
+    },
+    {
+      "path": "/reports/0246.html",
+      "title": "Local Courthouse Construction Funds, as required under Government Code section 70403(d) (December)"
+    },
+    {
+      "path": "/reports/0247.html",
+      "title": "Electronic Recording Equipment Purchased or Leased by Superior Courts (January 1–June 30, 2018), as required under Government Code section 69958 (December)"
+    },
+    {
+      "path": "/reports/0248.html",
+      "title": "California Rules of Court, rule 10.75 (Meetings of advisory bodies), as required under the Supplemental Report of the 2013–14 Budget and funding Package (December)"
+    },
+    {
+      "path": "/reports/0249.html",
+      "title": "California Community Corrections Performance Incentives Act of 2009: Findings from the SB 678 Program, as required under Penal Code section 1232 (December)"
+    },
+    {
+      "path": "/reports/0250.html",
+      "title": "The Need for New Judgeships in the Superior Courts: Preliminary 2018 Update of the Judicial Needs Assessment, as required under Government Code section 69614(c)(1) and (3) (November)"
+    },
+    {
+      "path": "/reports/0251.html",
+      "title": "Statewide Collection of Court-Ordered Debt for 2017–18, as required under Penal Code section 1463.010 (November)"
+    },
+    {
+      "path": "/reports/0252.html",
+      "title": "Standards and Measures that Promote the Fair and Efficient Administration and technology of Justice, as required under Government Code section 77001.5 (November)"
+    },
+    {
+      "path": "/reports/0253.html",
+      "title": "Recidivism Reduction Fund Court Grant Program: Annual Report 2018, as required under the Budget and funding Act of 2015 (Assem. Bill 93; Stats. 2015, ch. 10) (November)"
+    },
+    {
+      "path": "/reports/0254.html",
+      "title": "Revenue Collected for Fiscal Year 2017–18, as required under Government Code section 68514 (October)"
+    },
+    {
+      "path": "/reports/0255.html",
+      "title": "Court Facilities and court construction Trust Fund Expenditures: 2017–18, as required under Government Code section 70352(c) (October)"
+    },
+    {
+      "path": "/reports/0256.html",
+      "title": "Allocation of the State Level Reserve in the Trial Court Trust Fund in FY 2017–18, as required under Government Code section 68502.5(c)(2)(C) (October)"
+    },
+    {
+      "path": "/reports/0257.html",
+      "title": "Allocation and Reimbursement to Trial Courts, Fiscal Year 2017–18, as required under Government Code section 77202.5(a) (September)"
+    },
+    {
+      "path": "/reports/0258.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period of January 1 through June 30, 2018, as required under Public Contract Code section 19209 (August)"
+    },
+    {
+      "path": "/reports/0259.html",
+      "title": "Court Realignment Data (Calendar Year 2017), as required under Penal Code section 13155 (August)"
+    },
+    {
+      "path": "/reports/0260.html",
+      "title": "Cash Flow Loans Made to Courts Pursuant to Government Code section 68502.6 in 2017–18, as required under Government Code section 68502.6(d) (August)"
+    },
+    {
+      "path": "/reports/0261.html",
+      "title": "State Trial Court Electronic Filing and Document Service Accessibility Compliance (June 2018), as required under Code of Civil Procedure section 1010.6(g) (July)"
+    },
+    {
+      "path": "/reports/0262.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2016–17, as required under the Budget and funding Act of 2016 (May)"
+    },
+    {
+      "path": "/reports/0263.html",
+      "title": "Electronic Recording Equipment Purchased or Leased by Superior Courts (July 1-December 31, 2017), as required under Government Code section 69958 (May)"
+    },
+    {
+      "path": "/reports/0264.html",
+      "title": "2018 Judicial Officer Demographic Data, as required under Government section 12011.5(n) (April)"
+    },
+    {
+      "path": "/reports/0265.html",
+      "title": "Status Update of Judicial Branch Courthouse Construction Program for Fiscal Year 2016–17, as required under Government Code section 70371.8 (March)"
+    },
+    {
+      "path": "/reports/0266.html",
+      "title": "2017 Juvenile Judicial Officer Training Survey, as required under Welfare and Institutions Code section 304.7 (March)"
+    },
+    {
+      "path": "/reports/0267.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period of July 1 through December 31, 2017, as required under Public Contract Code section 19209 (February)"
+    },
+    {
+      "path": "/reports/0268.html",
+      "title": "Review of Statewide Uniform Child Support Guideline 2017, as required under Family Code section 4054(a) (January)"
+    },
+    {
+      "path": "/reports/0269.html",
+      "title": "Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for 2016–17, as required under Government Code section 68086(f) (January)"
+    },
+    {
+      "path": "/reports/0270.html",
+      "title": "California’s Access to Visitation Grant Program (Federal Fiscal Years 2016–17 and 2017–18), as required under Family Code section 3204(d) (January)"
+    },
+    {
+      "path": "/reports/0271.html",
+      "title": "Trial Court Trust Fund Revenue, Expenditure, and Fund Balance Constraints for 2016–17, as required under Government Code sections 68502.5(b) and 77202.5(b) (December)"
+    },
+    {
+      "path": "/reports/0272.html",
+      "title": "Status of the Court Case Management System and Phoenix Program, 2016, and the Court Accounting and Reporting System (Judicial Council Phoenix Project): Post-Implementation Evaluation Report, as required under Government Code section 68511.8 (December)"
+    },
+    {
+      "path": "/reports/0273.html",
+      "title": "Local Courthouse Construction Funds, as required under Government Code section 70403(d) (December)"
+    },
+    {
+      "path": "/reports/0274.html",
+      "title": "California Rules of Court, rule 10.75 (Meetings of advisory bodies), as required under the Supplemental Report of the 2013–14 Budget and funding Package (December)"
+    },
+    {
+      "path": "/reports/0275.html",
+      "title": "Allocation of Funding in Fiscal Year 2016–17 for Support of New Judgeships, as required by the Budget and funding Act of 2007 (Stats. 2007, ch. 171) (December)"
+    },
+    {
+      "path": "/reports/0276.html",
+      "title": "Statewide Collection of Delinquent Court-Ordered Debt for FY 2016–17, as required under Penal Code section 1463.010(c) (November)"
+    },
+    {
+      "path": "/reports/0277.html",
+      "title": "Standards of Timely Disposition published in the 2017 Court Statistics Statewide Caseload Trends, as required under Government Code section 68604 (November)"
+    },
+    {
+      "path": "/reports/0278.html",
+      "title": "Standards and Measures that Promote the Fair and Efficient Administration and technology of Justice, as required under Government Code section 77001.5 (November)"
+    },
+    {
+      "path": "/reports/0279.html",
+      "title": "Dual-Status Youth Data Standards Report 2017, as required under Welfare and Institutions Code 241.1 (November)"
+    },
+    {
+      "path": "/reports/0280.html",
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant as required under Penal Code section 1170.45 (November)"
+    },
+    {
+      "path": "/reports/0281.html",
+      "title": "State Trial Court Improvement and Modernization Fund Expenditures for 2016–17, as required under Government Code section 77209(i) (October)"
+    },
+    {
+      "path": "/reports/0282.html",
+      "title": "Recidivism Reduction Fund Court Grant Program: Annual Report, 2017, as required under Budget and funding Act of 2015 (October)"
+    },
+    {
+      "path": "/reports/0283.html",
+      "title": "Purchase or Lease of Electronic Recording Equipment by Superior Courts (January 1–June 30, 2017), as required under Government Code section 69958 (October)"
+    },
+    {
+      "path": "/reports/0284.html",
+      "title": "Court Facilities and court construction Trust Fund Expenditures: 2016–17, as required under Government Code section 70352(c) (October)"
+    },
+    {
+      "path": "/reports/0285.html",
+      "title": "Court Innovations Grant Program, as required under the Budget and funding Act of 2016 (September)"
+    },
+    {
+      "path": "/reports/0286.html",
+      "title": "Allocation of the State Level Reserve in the Trial Court Trust Fund in Fiscal Year 2016–17, as required under Government Code section 68502.5(c)(2)(B) (September)"
+    },
+    {
+      "path": "/reports/0287.html",
+      "title": "Allocation and Reimbursements to the Trial Courts in Fiscal Year 2016–17, as required under Government Code section 77202.5(a) (September)"
+    },
+    {
+      "path": "/reports/0288.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period of January 1 through June 30, 2017, as required under Public Contract Code section 19209 (August)"
+    },
+    {
+      "path": "/reports/0289.html",
+      "title": "Court Realignment Data (Calendar Year 2016), as required under Penal Code section 13155 (August)"
+    },
+    {
+      "path": "/reports/0290.html",
+      "title": "Cash Flow Loans Made to Courts Pursuant to Government Code section 68502.6 in Fiscal Year 2016­–17, as required under Government Code section 68502.6(d) (August)"
+    },
+    {
+      "path": "/reports/0291.html",
+      "title": "California Community Corrections Performance Incentives Act of 2009: Findings from the SB 678 Program, as required under Penal Code section 1232 (July)"
+    },
+    {
+      "path": "/reports/0292.html",
+      "title": "Purchase or Lease of Electronic Recording Equipment by Superior Courts (July 1–December 31, 2016), as required under Government Code section 69958 (May)"
+    },
+    {
+      "path": "/reports/0293.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2015–16, as required under the Budget and funding Act of 2015 (March)"
+    },
+    {
+      "path": "/reports/0294.html",
+      "title": "Demographic Data on Gender, Race, Ethnicity, Sexual Orientation, Gender Identity, and Veteran and Disability Status of California State Justices and Judges, as required under Government Code section 12011.5(n)) (March)"
+    },
+    {
+      "path": "/reports/0295.html",
+      "title": "2016 Juvenile Judicial Officer Training Survey, as required under Welfare and Institutions Code section 304.7 (March)"
+    },
+    {
+      "path": "/reports/0296.html",
+      "title": "Trial Court Revenue, Expenditure, and Fund Balance Constraints for Fiscal Year 2015–16, as required under Government Code sections 68502.5(b) and 77202.5(b) (February)"
+    },
+    {
+      "path": "/reports/0297.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period of July 2, 2016 through December 31, 2016, as required under Public Contract Code section 19209 (February)"
+    },
+    {
+      "path": "/reports/0298.html",
+      "title": "Statewide Collection of Delinquent Court-Ordered Debt for FY 2015–2016, as required under Penal Code section 1463.010(c) (February)"
+    },
+    {
+      "path": "/reports/0299.html",
+      "title": "State Trial Court Improvement and Modernization Fund Expenditures for Fiscal Year 2015–16, as required under Government Code section 77209(i) (January)"
+    },
+    {
+      "path": "/reports/0300.html",
+      "title": "Purchase or Lease of Electronic Recording Equipment by Superior Courts (January 1–June 30, 2016), as required under Government Code section 69958) (January)"
+    },
+    {
+      "path": "/reports/0301.html",
+      "title": "Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for Fiscal year 2015–16, as required under Government Code section 68086(f) (January)"
+    },
+    {
+      "path": "/reports/0302.html",
+      "title": "Allocation of Funding in Fiscal Year 2015–16 for Support of New Judgeships Authorized in FY 2007–2008, as required by the Budget and funding Act of 2007 (Stats. 2007, ch. 171) (January)"
+    },
+    {
+      "path": "/reports/0303.html",
+      "title": "Status Update of Judicial Branch Courthouse Construction Program for Fiscal Year 2015–16, as required under Government Code section 70371.8 (December)"
+    },
+    {
+      "path": "/reports/0304.html",
+      "title": "Jobs and Economic Improvement Through Environmental Leadership Act, as required under Assembly Bill 900, Public Resources Code section 21189.2 (December)"
+    },
+    {
+      "path": "/reports/0305.html",
+      "title": "Annual Report of Court Facilities and court construction Trust Fund Expenditures: FY 2015–2016, as required under Government Code section 70352(c) (December)"
+    },
+    {
+      "path": "/reports/0306.html",
+      "title": "The Need for New Judgeships in the Superior Courts: 2016 Update of the Judicial Needs Assessment, as required under Government Code section 69614(c)(1) and (3) (November)"
+    },
+    {
+      "path": "/reports/0307.html",
+      "title": "Status of the Court Case Management System and Phoenix Program (Trial Court Financial and Human Resources System), 2015, as required under Government Code section 68511.8 (November)"
+    },
+    {
+      "path": "/reports/0308.html",
+      "title": "Recidivism Reduction Fund Court Grant Program, as required under Budget and funding Act 2015 (Sen. Bill 93; Stats. 2015, ch. 10) (November)"
+    },
+    {
+      "path": "/reports/0309.html",
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant, as required under Penal Code section 1170.45 (November)"
+    },
+    {
+      "path": "/reports/0310.html",
+      "title": "Local Courthouse Construction Funds, as required under Government Code section 70403(d) (October)"
+    },
+    {
+      "path": "/reports/0311.html",
+      "title": "Allocations and Reimbursements to the Trial Courts for Fiscal Year 2015–2016, as required under Government Code section 77202.5(a) (September)"
+    },
+    {
+      "path": "/reports/0312.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period of January 1 through June 30, 2016, as required by Public Contract Code section 19209 (August)"
+    },
+    {
+      "path": "/reports/0313.html",
+      "title": "Court Realignment Data (Calendar Year 2015), as required under Penal Code section 13155 (August)"
+    },
+    {
+      "path": "/reports/0314.html",
+      "title": "Cash-Flow Loans Made to Trial Courts, as required under Government Code section 68502.6 in Fiscal Year 2015–2016 (August)"
+    },
+    {
+      "path": "/reports/0315.html",
+      "title": "California Rules of Court, rule 10.75 (Meetings of advisory bodies), as required under the Supplemental Report of the 2013–2014 Budget and funding Package (August)"
+    },
+    {
+      "path": "/reports/0316.html",
+      "title": "California Community Corrections Performance Incentives Act of 2009: Findings from the SB 678 Program (2016), as required under Penal Code section 1232 (July)"
+    },
+    {
+      "path": "/reports/0317.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for FY 2014–15, as required by the Budget and funding Act of 2014 (June)"
+    },
+    {
+      "path": "/reports/0318.html",
+      "title": "Local Courthouse Construction Funds, as required under Government Code section 70403(d) (May)"
+    },
+    {
+      "path": "/reports/0319.html",
+      "title": "Purchase or Lease of Electronic Recording Equipment by Superior Courts (July 1–December 31, 2015), as required under Government Code section 69958 (May)"
+    },
+    {
+      "path": "/reports/0320.html",
+      "title": "Allocation of the 2 Percent Set-Aside in the Trial Court Trust Fund for FY 2015–16, as required under Government Code section 68502.5(c)(2)(C) (May)"
+    },
+    {
+      "path": "/reports/0321.html",
+      "title": "Demographic Data on Gender, Race, Ethnicity, Sexual Orientation, Gender Identity, and Veterans' and Disability Status of California State Justices and Judges, as required under Government Code section 12011.5(n)) (April)"
+    },
+    {
+      "path": "/reports/0322.html",
+      "title": "Potential Adjustments of Dollar Amounts of Homestead Exemptions, as required under Code of Civil Procedure section 703.150(c) (March)"
+    },
+    {
+      "path": "/reports/0323.html",
+      "title": "California’s Access to Visitation Grant Program (Federal Fiscal Years 2014–2016), as required under Family Code section 3204(d) (March)"
+    },
+    {
+      "path": "/reports/0324.html",
+      "title": "Trial Court Revenue, Expenditure, and Fund Balance Constraints for Fiscal Year 2014–15, as required under Government Code sections 68502.5(b) and 77202.5(b) (March)"
+    },
+    {
+      "path": "/reports/0325.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period of July 1 through December 31, 2015 (February)"
+    },
+    {
+      "path": "/reports/0326.html",
+      "title": "Status Update of Judicial Branch Courthouse Construction Program, as required under Government Code section 70371.8 (January)"
+    },
+    {
+      "path": "/reports/0327.html",
+      "title": "State Trial Court Improvement and Modernization Fund Expenditures for Fiscal year 2014–2015, as required under Government Code section 77209(i) (January)"
+    },
+    {
+      "path": "/reports/0328.html",
+      "title": "Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for Fiscal Year 2014–15, as required under Government Code section 68086(f) (January)"
+    },
+    {
+      "path": "/reports/0329.html",
+      "title": "2015 Juvenile Judicial Officer Training Survey, as required under Welfare and Institutions Code section 304.7 (January)"
+    },
+    {
+      "path": "/reports/0330.html",
+      "title": "Statewide Collection of Delinquent Court-Ordered Debt: FY 2014–2015, as required under Penal Code section 1463.010 (December)"
+    },
+    {
+      "path": "/reports/0331.html",
+      "title": "Standards of Timely Disposition published in the 2015 Court Statistics Statewide Caseload Trends, as required under Government Code section 68604 (December)"
+    },
+    {
+      "path": "/reports/0332.html",
+      "title": "Court Facilities and court construction Trust Fund Expenditures: FY 2014–2015, as required under Government Code section 70352(c) (December)"
+    },
+    {
+      "path": "/reports/0333.html",
+      "title": "Judicial Administration and technology Standards and Measures that Promote the Fair and Efficient Administration and technology of Justice, as required under Government Code section 77001.5 (November)"
+    },
+    {
+      "path": "/reports/0334.html",
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant, as required under Penal Code section 1170.45 (November)"
+    },
+    {
+      "path": "/reports/0335.html",
+      "title": "Status of the Court Case Management System and Phoenix Program, 2014, as required under Government Code section 68511.8 (October)"
+    },
+    {
+      "path": "/reports/0336.html",
+      "title": "Purchase or Lease of Electronic Recording Equipment by Superior Courts (January 1–June 30, 2015), as required under Government Code section 69958 (October)"
+    },
+    {
+      "path": "/reports/0337.html",
+      "title": "Allocation of Funding in Fiscal Year (FY) 2014–2015 for Support of New Judgeships Authorized in FY 2007–2008, as required under the Budget and funding Act of 2007 (Stats. 2007, ch. 171) (October)"
+    },
+    {
+      "path": "/reports/0338.html",
+      "title": "Cash-Flow Loans Made to Trial Courts Pursuant to Government Code section 68502.6 in Fiscal Year 2014–2015, as required under Government Code section 68502.6(d) (September)"
+    },
+    {
+      "path": "/reports/0339.html",
+      "title": "Allocations and Reimbursements to the Trial Courts for Fiscal Year 2014–2015, as required under Government Code section 77202.5(a) (September)"
+    },
+    {
+      "path": "/reports/0340.html",
+      "title": "California Rules of Court, rule 10.75 (Meetings of Judicial Council Advisory Bodies) (August)"
+    },
+    {
+      "path": "/reports/0341.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period January 1 through June 30, 2015 as required by Public Contract Code section 19209 (August)"
+    },
+    {
+      "path": "/reports/0342.html",
+      "title": "Criminal Justice Realignment: Court Realignment Data—Calendar Year 2014, as required under Penal Code section 13155 (August)"
+    },
+    {
+      "path": "/reports/0343.html",
+      "title": "California Community Corrections Performance Incentives Act of 2009: Findings from the SB 678 Program (2015) (July)"
+    },
+    {
+      "path": "/reports/0344.html",
+      "title": "2015 Language Need and Interpreter Use Study, as required by Government Code section 68563 (June)"
+    },
+    {
+      "path": "/reports/0345.html",
+      "title": "Judicial Council Pilot Program on Health Care Expenditures for Construction Employees from October 2010 to July 2013, as required under Government Code section 70371.9 (June)"
+    },
+    {
+      "path": "/reports/0346.html",
+      "title": "Purchase or Lease of Electronic Recording Equipment by Superior Courts (July–December 31, 2014), as required under Government Code section 69958) (April)"
+    },
+    {
+      "path": "/reports/0347.html",
+      "title": "Court Facilities and court construction Trust Fund Expenditures: FY 2013–2014, as required under Government Code section 70352(c) (April)"
+    },
+    {
+      "path": "/reports/0348.html",
+      "title": "Allocation of the 2 Percent Set-Aside in the Trial Court Trust Fund for FY 2014–2015, as required under Government Code section 68502.5(c)(2)(C) (April)"
+    },
+    {
+      "path": "/reports/0349.html",
+      "title": "Demographic Data Provided by Justices and Judges Relative to Gender, Race/Ethnicity, and Gender Identity/Sexual Orientation, as required under Government Code section 12011.5(n) (March)"
+    },
+    {
+      "path": "/reports/0350.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2013­2014, as required under the Budget and funding Act of 2013 (February)"
+    },
+    {
+      "path": "/reports/0351.html",
+      "title": "Status Update of Judicial Branch Courthouse Construction Program, as required under Government Code section 70371.8 (February)"
+    },
+    {
+      "path": "/reports/0352.html",
+      "title": "Education and Reporting Requirements, as required under the Welfare and Institutions Code section 304.7 (February)"
+    },
+    {
+      "path": "/reports/0353.html",
+      "title": "Trial Court Revenue, Expenditure, and Fund Balance Constraints for Fiscal Year 2013-2014, as required under Government Code sections 68502.5(b) and 77202.5(b) (January)"
+    },
+    {
+      "path": "/reports/0354.html",
+      "title": "State Trial Court Improvement and Modernization Fund Expenditures for Fiscal Year 2013-2014, as required under Government Code section 77209(i) (January)"
+    },
+    {
+      "path": "/reports/0355.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period January 1 through June 30, 2014 as required by Public Contract Code section 19209 (January)"
+    },
+    {
+      "path": "/reports/0356.html",
+      "title": "Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for Fiscal Year 2013-2014, as required by Government Code section 68086(f) (January)"
+    },
+    {
+      "path": "/reports/0357.html",
+      "title": "The Need for New Judgeships in the Superior Courts: 2014 Update of the Judicial Needs Assessment, as required under Government Code section 69614(c)(1)and(3) (December)"
+    },
+    {
+      "path": "/reports/0358.html",
+      "title": "Statewide Collection of Delinquent Court-Ordered Debt: FY 2013–14, as required under Penal Code section 1463.010 (December)"
+    },
+    {
+      "path": "/reports/0359.html",
+      "title": "California Parolee Reentry Court Program Evaluation, as required under Penal Code section 3015 (December)"
+    },
+    {
+      "path": "/reports/0360.html",
+      "title": "Local Courthouse Construction Funds, as required under Government Code section 70403(d) (December)"
+    },
+    {
+      "path": "/reports/0361.html",
+      "title": "Allocations and Reimbursements to the Trial Courts for Fiscal Year 2013­–2014, as required under Government Code section 77202.5(a) (October)"
+    },
+    {
+      "path": "/reports/0362.html",
+      "title": "Superior Court of Orange County’s Mandatory E-Filing Pilot Project, as required under Code of Civil Procedure section 1010.6(d)(2) (September)"
+    },
+    {
+      "path": "/reports/0363.html",
+      "title": "Status of Judicial Branch Courthouse Construction Program, as required under Government Code section 70371.8 (September)"
+    },
+    {
+      "path": "/reports/0364.html",
+      "title": "Procurement of Courthouse Capital-Outlay Projects through the Design-Build Delivery Method from January 2009 to December 2013, as required under Government Code section 7039.17(h) (September)"
+    },
+    {
+      "path": "/reports/0365.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period January 1 through June 30, 2014 as required by Public Contract Code section 19209 (August)"
+    },
+    {
+      "path": "/reports/0366.html",
+      "title": "Notification of Vacancies and Allocation of Conversion of Subordinate Judicial Officer Positions, as required under Government Code section 69615 (August)"
+    },
+    {
+      "path": "/reports/0367.html",
+      "title": "Criminal Justice Realignment: Court Realignment Data—Calendar Year 2013, as required under Penal Code section 13155 (August)"
+    },
+    {
+      "path": "/reports/0368.html",
+      "title": "Governor George Deukmejian Courthouse: Evaluation of Cost Effectiveness, as required under Senate Bill 75 (June)"
+    },
+    {
+      "path": "/reports/0369.html",
+      "title": "California Community Corrections Performance Incentives Act of 2009: Findings from the SB 678 Program, as required under Penal Code section 1232 (June)"
+    },
+    {
+      "path": "/reports/0370.html",
+      "title": "Supplementary Schedule of Operating Expenses and Equipment for Fiscal Year 2013–2014 (May)"
+    },
+    {
+      "path": "/reports/0371.html",
+      "title": "Purchase or Lease of Electronic Recording Equipment by Superior Courts (July 1–December 31, 2013), as required by Government Code section 69958 (April)"
+    },
+    {
+      "path": "/reports/0372.html",
+      "title": "Allocation of the 2 Percent Set-Aside in the Trial Court Trust Fund for FY 2013–2014, as required by Government Code section 68502.5(c)(2)(C) (April)"
+    },
+    {
+      "path": "/reports/0373.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2012–2013, as required by the Budget and funding Act of 2012 (Stats. 2012, ch. 21) (February)"
+    },
+    {
+      "path": "/reports/0374.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period July 1, 2013 through December 31, 2013 as required by Public Contract Code section 19209 (February)"
+    },
+    {
+      "path": "/reports/0375.html",
+      "title": "Mandatory Education and Reporting Requirements, as required by Welfare and Institutions Code section 304.7 (February)"
+    },
+    {
+      "path": "/reports/0376.html",
+      "title": "Trial Court Revenue, Expenditure, and Fund Balance Constraints for Fiscal Year 2012–2013, as required by Government Code sections 68502.05(b) and 77202.5(b) (January)"
+    },
+    {
+      "path": "/reports/0377.html",
+      "title": "State Trial Court Improvement and Modernization Fund Expenditures for Fiscal Year 2012–2013, as required under Government Code section 77209(i) (January)"
+    },
+    {
+      "path": "/reports/0378.html",
+      "title": "Purchase or Lease of Electronic Recording Equipment by Superior Courts (January 1–June 30, 2014), as required under Government Code section 69958 (October)"
+    },
+    {
+      "path": "/reports/0379.html",
+      "title": "Standards of Timely Disposition Published in the 2013 Court Statistics Statewide Caseload Trends, as required under Government Code section 68604 (January)"
+    },
+    {
+      "path": "/reports/0380.html",
+      "title": "Local Courthouse Construction Funds, as required by Government Code section 70403(d) (January)"
+    },
+    {
+      "path": "/reports/0381.html",
+      "title": "Judicial Administration and technology Standards and Measures that Promote the Fair and Efficient Administration and technology of Justice, as required under Government Code section 77001.5 (October)"
+    },
+    {
+      "path": "/reports/0382.html",
+      "title": "Cash-Flow Loans Made to Trial Courts, as required under Government Code section 68502.6 in Fiscal Year 2013­–2014 (October)"
+    },
+    {
+      "path": "/reports/0383.html",
+      "title": "Implementation of an Open Meetings Rule (January)"
+    },
+    {
+      "path": "/reports/0384.html",
+      "title": "Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for Fiscal Year 2012–2013, as required by Government Code section 68086(c) (January)"
+    },
+    {
+      "path": "/reports/0385.html",
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant, as required under Penal Code section 1170.45 (December)"
+    },
+    {
+      "path": "/reports/0386.html",
+      "title": "Allocation of Funding in Fiscal Year (FY) 2013­–2014 for Support of New Judgeships Authorized in FY 2007–2008, as required under Provision 11 of the Budget and funding Act of 2007 (October)"
+    },
+    {
+      "path": "/reports/0387.html",
+      "title": "Status of the Court Case Management System and Phoenix Program, 2013 (December)"
+    },
+    {
+      "path": "/reports/0388.html",
+      "title": "Statewide Collection of Court-Ordered Debt: FY 2012-2013 (December)"
+    },
+    {
+      "path": "/reports/0389.html",
+      "title": "Judicial Administration and technology Standards and Measures That Promote the Fair and Efficient Administration and technology of Justice (December)"
+    },
+    {
+      "path": "/reports/0390.html",
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant (December)"
+    },
+    {
+      "path": "/reports/0391.html",
+      "title": "Amended Purchase or Lease of Electronic Recording Equipment by Superior Courts (July 1-December 30, 2012) (October)"
+    },
+    {
+      "path": "/reports/0392.html",
+      "title": "Purchase or Lease of Electronic Recording Equipment by Superior Courts (January 1-June 30, 2013) (October)"
+    },
+    {
+      "path": "/reports/0393.html",
+      "title": "Notification of Vacancies and Allocation of Conversion of Subordinate Judicial Officer Positions (October)"
+    },
+    {
+      "path": "/reports/0394.html",
+      "title": "Allocation of Funding in Fiscal Year (FY) 2012-2013 for Support of New Judgeships Authorized in FY 2007-2008 (October)"
+    },
+    {
+      "path": "/reports/0395.html",
+      "title": "Allocations and Reimbursements to the Trial Courts for Fiscal Year 2012-2013 (October)"
+    },
+    {
+      "path": "/reports/0396.html",
+      "title": "Trial Court Trust Fund Expenditures for Fiscal Year 2012–2013, 4th Quarter (September)"
+    },
+    {
+      "path": "/reports/0397.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period January 1 through June 30, 2013 (August)"
+    },
+    {
+      "path": "/reports/0398.html",
+      "title": "Default Prove Up Process in Collections Cases (August)"
+    },
+    {
+      "path": "/reports/0399.html",
+      "title": "Criminal Justice Realignment: Court Realignment Data—First Quarter 2013 (August)"
+    },
+    {
+      "path": "/reports/0400.html",
+      "title": "$60 Million Augmentation Report and Plans (August)"
+    },
+    {
+      "path": "/reports/0401.html",
+      "title": "Administrative Office of the Courts: Supplementary Schedule of Operating Expenses and Equipment for Fiscal Year 2012-2013 (June)"
+    },
+    {
+      "path": "/reports/0402.html",
+      "title": "Trial Court Trust Fund Expenditures and Encumbrances for Fiscal Year 2012–2013, 3rd Quarter (April)"
+    },
+    {
+      "path": "/reports/0403.html",
+      "title": "Lease of Electronic Recording Equipment by Superior Courts (July 1—December 31, 2012) (April)"
+    },
+    {
+      "path": "/reports/0404.html",
+      "title": "California Community Corrections Performance Incentives Act of 2009: Findings from the SB 678 Program (April)"
+    },
+    {
+      "path": "/reports/0405.html",
+      "title": "Allocation of the 2 Percent Set-Aside in the Trial Court Trust Fund (April)"
+    },
+    {
+      "path": "/reports/0406.html",
+      "title": "Potential Adjustments of Dollar Amounts of Homestead Exemptions (March)"
+    },
+    {
+      "path": "/reports/0407.html",
+      "title": "Trial Court Trust Fund Expenditures and Encumbrances for Fiscal Year 2012-2013, 2nd Quarter (February)"
+    },
+    {
+      "path": "/reports/0408.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2011-2012 (February)"
+    },
+    {
+      "path": "/reports/0409.html",
+      "title": "Semiannual Report on Contracts for the Judicial Branch for the Reporting Period June 30 through December 31, 2012 (February)"
+    },
+    {
+      "path": "/reports/0410.html",
+      "title": "2013 Demographic Data on Race, Ethnicity, and Gender of California State Justices and Judges (February)"
+    },
+    {
+      "path": "/reports/0411.html",
+      "title": "Trial Court Revenue, Expenditure, and Fund Balance Constraints for Fiscal Year 2011-2012, as required under Government Code sections 68502.5(b) and 77202.5(b) (January)"
+    },
+    {
+      "path": "/reports/0412.html",
+      "title": "2012 Juvenile Judicial Officer Training Survey (January)"
+    },
+    {
+      "path": "/reports/0413.html",
+      "title": "Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for Fiscal Year 2011-2012 (January)"
+    },
+    {
+      "path": "/reports/0414.html",
+      "title": "Tribal Customary Adoption as required by Welfare and Institutions Code section 366.24(f) (December 2012)"
+    },
+    {
+      "path": "/reports/0415.html",
+      "title": "Status of the California Court Case Management System and Phoenix Program, 2012 (December 2012)"
+    },
+    {
+      "path": "/reports/0416.html",
+      "title": "Statewide Amnesty Program, as required by Vehicle Code section 42008.7 (December 2012)"
+    },
+    {
+      "path": "/reports/0417.html",
+      "title": "Statewide Collection of Court-Ordered Debt, as required by Penal Code section 1463.010 (December 2012)"
+    },
+    {
+      "path": "/reports/0418.html",
+      "title": "Special Funds Expenditures for Fiscal Year 2011-2012, as required under Government Code section 77209 (December 2012)"
+    },
+    {
+      "path": "/reports/0419.html",
+      "title": "Judicial Branch Construction Procurement Practices (December 2012)"
+    },
+    {
+      "path": "/reports/0420.html",
+      "title": "Judicial Administration and technology Standards and Measures That Promote the Fair and Efficient Administration and technology of Justice (December 2012)"
+    },
+    {
+      "path": "/reports/0421.html",
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant as required under Penal Code section 1170.45 (December 2012)"
+    },
+    {
+      "path": "/reports/0422.html",
+      "title": "The Need for New Judgeships in the Superior Courts: 2012 Update of the Judicial Needs Assessment (November 2012)"
+    },
+    {
+      "path": "/reports/0423.html",
+      "title": "Local Courthouse Construction Funds, as Required by Government Code section 70403(d) (November 2012)"
+    },
+    {
+      "path": "/reports/0424.html",
+      "title": "Annual Report of Fiscal Year 2010-2011 Court Facilities and court construction Trust Fund Expenditures (November 2012)"
+    },
+    {
+      "path": "/reports/0425.html",
+      "title": "Allocations and Reimbursements to the Trial Courts for Fiscal Year 2011-2012, as required by Government Code section 77202.5(a) (November 2012)"
+    },
+    {
+      "path": "/reports/0426.html",
+      "title": "Report of Trial Court Trust Fund Expenditures and Encumbrances for Fiscal Year 2012–2013, 1st Quarter (October 2012)"
+    },
+    {
+      "path": "/reports/0427.html",
+      "title": "Actions taken by the Judicial Council to achieve a $4.0 million ongoing reduction in expenditures (October 2012)"
+    },
+    {
+      "path": "/reports/0428.html",
+      "title": "Purchase or Lease of Electronic Recording Equipment by Superior Courts (January 1-June 30, 2012) (August 2012)"
+    },
+    {
+      "path": "/reports/0429.html",
+      "title": "Judicial Branch Contracts as required under Public Contract Code section 19209 (August 2012)"
+    },
+    {
+      "path": "/reports/0430.html",
+      "title": "Court Security Plans Reviewed by the Judicial Council, as Required Under Government Code section 69925 (July 2012)"
+    },
+    {
+      "path": "/reports/0431.html",
+      "title": "Flood Control and Water Conservation Liability (May 2012)"
+    },
+    {
+      "path": "/reports/0432.html",
+      "title": "Actual and Projected Expenditure of FY 2011-2012 Funding for Workload Required by or Related to Criminal Justice Realignment (April 2012)"
+    },
+    {
+      "path": "/reports/0433.html",
+      "title": "California’s Access to Visitation Grant Program for Fiscal Years 2010–2011 and 2011–2012 as Required under Family Code section 3204(d) (March 2012)"
+    },
+    {
+      "path": "/reports/0434.html",
+      "title": "2012 Demographic Data Provided by Justices and Judges Relative to Gender and Race/Ethnicity Government Code section 12011.5(n) (March 2012)"
+    },
+    {
+      "path": "/reports/0435.html",
+      "title": "Status of the California Court Case Management System and Court Case Management System and Phoenix Program, 2011 (February 2012)"
+    },
+    {
+      "path": "/reports/0436.html",
+      "title": "Special Funds Expenditures for Fiscal Year 2010-2011 (Including Supplemental Information on Statewide Technology Infrastructure Funding and Expenditures) (February 2012)"
+    },
+    {
+      "path": "/reports/0437.html",
+      "title": "Purchase or Lease of Electronic Recording Equipment by Superior Courts (July 1–December 31, 2011) (February 2012)"
+    },
+    {
+      "path": "/reports/0438.html",
+      "title": "Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for Fiscal year 2010-2011 (February 2012)"
+    },
+    {
+      "path": "/reports/0439.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2010-2011 (February 2012)"
+    },
+    {
+      "path": "/reports/0440.html",
+      "title": "Trial Court Revenue, Expenditure, and Fund Balance Constraints for Fiscal Year 2010-2011 (January 2012)"
+    },
+    {
+      "path": "/reports/0441.html",
+      "title": "Local Courthouse Construction Funds, as Required by Government Code section 70403(d) (January 2012)"
+    },
+    {
+      "path": "/reports/0442.html",
+      "title": "Allocation of Funding in Fiscal Year (FY) 2010-2011 for Support of New Judgeships Authorized in FY 2007-2008 as Required by the Budget and funding Act of 2007 (January 2012)"
+    },
+    {
+      "path": "/reports/0443.html",
+      "title": "Statewide Collection of Court-Ordered Debt, as required by Penal Code section 1463.010 (December 2011)"
+    },
+    {
+      "path": "/reports/0444.html",
+      "title": "Special Assessment of the Need for New Judgeships in Family and Juvenile Law (December 2011)"
+    },
+    {
+      "path": "/reports/0445.html",
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant required by Penal Code section 1170.45 (December 2011)"
+    },
+    {
+      "path": "/reports/0446.html",
+      "title": "Allocations and Reimbursements to the Trial Courts for Fiscal Year 2010-2011 (October 2011)"
+    },
+    {
+      "path": "/reports/0447.html",
+      "title": "Transfer of $71.616 Million to the Trial Court Trust Fund to Offset Reductions to Trial Court Funding (September 2011)"
+    },
+    {
+      "path": "/reports/0448.html",
+      "title": "Annual Supplementary Schedule of Operating Expenses and Equipment for the Administrative Office of the Courts (September 2011)"
+    },
+    {
+      "path": "/reports/0449.html",
+      "title": "Purchase and Lease of Electronic Recording Equipment by Superior Courts, as Required Under Government Code section 69958 (August 2011)"
+    },
+    {
+      "path": "/reports/0450.html",
+      "title": "Notification of Vacancies and Allocation of Conversion of Subordinate Judicial Officer Positions as Required Under Government Code section 69615 (July 2011)"
+    },
+    {
+      "path": "/reports/0451.html",
+      "title": "Annual Report Summarizing Court Security Plans Reviewed by the Judicial Council (July 2011)"
+    },
+    {
+      "path": "/reports/0452.html",
+      "title": "2011 Demographic Data Provided by Justices and Judges Relative to Gender and Race/Ethnicity Government Code section 12011.5(n) (March 2011)"
+    },
+    {
+      "path": "/reports/0453.html",
+      "title": "Injuries Incurred by Skateboarders in Public Skateboard Parks or Facilities and court construction Mandated under Health and Safety Code 115800 (March 2011)"
+    },
+    {
+      "path": "/reports/0454.html",
+      "title": "Purchase and Lease of Electronic Recording Equipment by Superior Courts as Required Under Gov. Code section 69958 (February 2011)"
+    },
+    {
+      "path": "/reports/0455.html",
+      "title": "Mandatory Education and Reporting Requirements Under Welfare and Institutions Code section 304.7 (February 2011)"
+    },
+    {
+      "path": "/reports/0456.html",
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant required by Penal Code section 1170.45 (February 2011)"
+    },
+    {
+      "path": "/reports/0457.html",
+      "title": "Trial Court Revenue Expenditure and Fund Balance Designation for Fiscal Year 2009-2010 (January 2011)"
+    },
+    {
+      "path": "/reports/0458.html",
+      "title": "Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for Fiscal Year 2009-2010 (January 2011)"
+    },
+    {
+      "path": "/reports/0459.html",
+      "title": "County Reporting on Local Courthouse Construction Funds (January 2011)"
+    },
+    {
+      "path": "/reports/0460.html",
+      "title": "Allocation of Funding in Fiscal Year 2009-2010 for Support of New Judgeships Authorized in Fiscal Years 2006-2007 and 2007-2008 as Required by Budget and funding Acts of 2006 and 2007 (January 2011)"
+    },
+    {
+      "path": "/reports/0461.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2009-2010 (December 2010)"
+    },
+    {
+      "path": "/reports/0462.html",
+      "title": "Statewide Collection of Court-Ordered Debt (December 2010)"
+    },
+    {
+      "path": "/reports/0463.html",
+      "title": "Independent Project Oversight Reports for the California Court Case Management System as Required by Government Code section 68511.8(b) (December 2010)"
+    },
+    {
+      "path": "/reports/0464.html",
+      "title": "Allocations and Reimbursements to the Trial Courts for Fiscal Year 2009-2010 (December 2010)"
+    },
+    {
+      "path": "/reports/0465.html",
+      "title": "The Need for New Judgeships in the Superior Courts: 2010 Update of the Judicial Needs Assessment (October 2010)"
+    },
+    {
+      "path": "/reports/0466.html",
+      "title": "Electronic Recording Equipment Purchased and Leased by the Superior Courts, as Required Under Government Code section 69958 (September 2010)"
+    },
+    {
+      "path": "/reports/0467.html",
+      "title": "2010 Court Statistics Statewide Caseload Trends, Statewide Caseload Trends 1999-2000 Through 2008-2009(August 2010)"
+    },
+    {
+      "path": "/reports/0468.html",
+      "title": "Notification of Vacancies and Allocation of Conversion of Subordinate Judicial Officer Positions as Required Under Government Code section 69615 (May 2010)"
+    },
+    {
+      "path": "/reports/0469.html",
+      "title": "Allocation of Funding for Support of New Judgeships Authorized in FY 2006-2007 and FY 2007-2008 as Required by the 2006 and 2007 Budget and funding Acts (April 2010)"
+    },
+    {
+      "path": "/reports/0470.html",
+      "title": "2009 Status of the California Court Case Management System and the Court Case Management System and Phoenix Program (April 2010)"
+    },
+    {
+      "path": "/reports/0471.html",
+      "title": "2010 Demographic Data Provided by Justices and Judges Relative to Gender and Race/Ethnicity Government Code section 12011.5(n) (March 2010)"
+    },
+    {
+      "path": "/reports/0472.html",
+      "title": "Judicial Administration and technology Standards and Measures as Required by Government Code section 77001.5 (March 2010)"
+    },
+    {
+      "path": "/reports/0473.html",
+      "title": "Electronic Recording Equipment Purchased and Leased by the Superior Courts, Required by Government Code section 69958 (March 2010)"
+    },
+    {
+      "path": "/reports/0474.html",
+      "title": "California's Access to Visitation Grant Program for Fiscal Year 2009-2010 (March 2010)"
+    },
+    {
+      "path": "/reports/0475.html",
+      "title": "County Reporting on Local Courthouse Construction Funds (February 2010)"
+    },
+    {
+      "path": "/reports/0476.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2008-09: Report to Legislature (January 2010)"
+    },
+    {
+      "path": "/reports/0477.html",
+      "title": "Statewide Collection of Court-Ordered Debt as Required by Penal Code section 1463.010 (January 2010)"
+    },
+    {
+      "path": "/reports/0478.html",
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant (January 2010)"
+    },
+    {
+      "path": "/reports/0479.html",
+      "title": "County Reporting on Local Courthouse Construction Funds (January 2010)"
+    },
+    {
+      "path": "/reports/0480.html",
+      "title": "Annual Report of Fiscal Year 2008-2009 Court Reporter Fees (January 2010)"
+    },
+    {
+      "path": "/reports/0481.html",
+      "title": "Historical Analysis of Disparities in Judicial Benefits (December)"
+    },
+    {
+      "path": "/reports/0482.html",
+      "title": "Report of Trial Court Revenue Expenditure and Fund Balance Designation for FY 2008-09 (December 2009)"
+    },
+    {
+      "path": "/reports/0483.html",
+      "title": "Report of Allocations and Reimbursements to the Trial Courts for Fiscal Year 2008-2009 (December 2009)"
+    },
+    {
+      "path": "/reports/0484.html",
+      "title": "Annual Report of Special Funds' Expenditures for Fiscal Year 2008-2009 (December 2009)"
+    },
+    {
+      "path": "/reports/0485.html",
+      "title": "Notification of Vacancies and Allocation of Conversion of Subordinate Judicial Officer Positions as Required Under Government Code section 69615 (Sept 2009)"
+    },
+    {
+      "path": "/reports/0486.html",
+      "title": "Electronic Recording Equipment Purchased and Leased by the Superior Courts, Required by Government Code section 69958 (August 2009)"
+    },
+    {
+      "path": "/reports/0487.html",
+      "title": "Judicial Administration and technology Standards and Measures that Promote the Fair and Efficient Administration and technology of Justice (May 2009)"
+    },
+    {
+      "path": "/reports/0488.html",
+      "title": "Unlawful Detainer Pilot Program (April 2009)"
+    },
+    {
+      "path": "/reports/0489.html",
+      "title": "Mandatory Education and Reporting Requirements Pursuant to Welfare and Institutions Code section 304.7 (March 2009)"
+    },
+    {
+      "path": "/reports/0490.html",
+      "title": "Electronic Recording Equipment Purchased and Leased (revised March 2009)"
+    },
+    {
+      "path": "/reports/0491.html",
+      "title": "2009 Demographic Data on Race, Ethnicity, and Gender of California State Justices and Judges (Gov. code section 12011.5(n)) (March 2009)"
+    },
+    {
+      "path": "/reports/0492.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2007-2008 (February 2009)"
+    },
+    {
+      "path": "/reports/0493.html",
+      "title": "Electronic Recording Equipment Purchased and Leased (February 2009)"
+    },
+    {
+      "path": "/reports/0494.html",
+      "title": "Annual Report of Fiscal Year 2007-2008 Court Reporter Fees Collected and Expenditures for Court Reporter Services (February 2009)"
+    },
+    {
+      "path": "/reports/0495.html",
+      "title": "Court Statistics Annual Report, Statewide Caseload Trends 1997-1998 through 2006-2007 (2008)"
+    },
+    {
+      "path": "/reports/0496.html",
+      "title": "Trial Court Information for Fiscal Year 2007-2008 (January 2009)"
+    },
+    {
+      "path": "/reports/0497.html",
+      "title": "2008 Status of the California Court Case Management System and the Phoenix Project (January 2009)"
+    },
+    {
+      "path": "/reports/0498.html",
+      "title": "Report on Purchase and Lease of Electronic Recording Equipment January - June 2008 required by Gov. Code section 69958 (August 2008)"
+    },
+    {
+      "path": "/reports/0499.html",
+      "title": "Notification of Vacancies and Allocation of Conversion of Subordinate Judicial Officer Positions as Required Under Government Code section 69615 (May 2008)"
+    },
+    {
+      "path": "/reports/0500.html",
+      "title": "Dependency Counsel Caseload Standards: A Report to the California Legislature (April 2008)"
+    },
+    {
+      "path": "/reports/0501.html",
+      "title": "2007 Status of California Case Management System and the Phoenix Project (April 2008)"
+    },
+    {
+      "path": "/reports/0502.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2006-2007 (March 2008)"
+    },
+    {
+      "path": "/reports/0503.html",
+      "title": "2008 Demographic Data on Race, Ethnicity, and Gender of California State Justices and Judges (Gov. Code section 12011.5 (n)) (March 2008)"
+    },
+    {
+      "path": "/reports/0504.html",
+      "title": "Report on Study Measuring Court Effectiveness in Conservatorship Cases (February 2008)"
+    },
+    {
+      "path": "/reports/0505.html",
+      "title": "Mandatory Education and Reporting Requirements under Welf. and Inst. Code section 304.7 (February 2008)"
+    },
+    {
+      "path": "/reports/0506.html",
+      "title": "Annual Report of Special Funds Expenditures for Fiscal Year 2006-2007 (February 2008)"
+    },
+    {
+      "path": "/reports/0507.html",
+      "title": "Annual Report of Fiscal Year 2006-2007 Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings, as Required by Government Code section 68086 (February 2008)"
+    },
+    {
+      "path": "/reports/0508.html",
+      "title": "Annual Report of Fiscal Year 2006-2007 Court Facilities and court construction Trust Fund Expenditures, as Required by Government Code section 70352 (February 2008)"
+    },
+    {
+      "path": "/reports/0509.html",
+      "title": "Report to the Legislature Pursuant to Penal Code section 1170.45: The Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant (2007)"
+    },
+    {
+      "path": "/reports/0510.html",
+      "title": "Court Statistics Annual Report, Statewide Caseload Trends 1996-1997 through 2005-2006 (2007)"
+    },
+    {
+      "path": "/reports/0511.html",
+      "title": "Trial Court Information for Fiscal Year 2006-2007 (January 2008)"
+    },
+    {
+      "path": "/reports/0512.html",
+      "title": "Annual Report of Trial Court Expenditures for Fiscal Year 2006-2007 as Required by Government Code section 69502.5 (January 2008)"
+    },
+    {
+      "path": "/reports/0513.html",
+      "title": "Allocation of FY 2006-2007 New Judgeship Funding as Required by the 2006 Budget and funding Act, Item 0250-101-0932, Provision 10 (January 2008)"
+    },
+    {
+      "path": "/reports/0514.html",
+      "title": "Report to the Legislature Pursuant to Penal Code section 1170.45: The Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant (2008)"
+    },
+    {
+      "path": "/reports/0515.html",
+      "title": "Implementation of Sentencing Reform Under Senate Bill 40 (December 2007)"
+    },
+    {
+      "path": "/reports/0516.html",
+      "title": "County Reporting on Local Courthouse Construction Funds for the Periods January 1998 to December 2005 and January 2006 to June 2007 (December 2007)"
+    },
+    {
+      "path": "/reports/0517.html",
+      "title": "Reporting of Approved Trial Court Allocations and Policy Governing Trial Court Reserves (October 2007)"
+    },
+    {
+      "path": "/reports/0518.html",
+      "title": "Electronic Recording Equipment Purchased and Leased by the Superior Courts Gov. Code section 69958 (September 2007)"
+    },
+    {
+      "path": "/reports/0519.html",
+      "title": "Flood Control and Water Conservation Liability (July 2007)"
+    },
+    {
+      "path": "/reports/0520.html",
+      "title": "Drug and Alcohol Testing in Child Custody Cases: Implementation of Family Code section 3041.5 (July 2007)"
+    },
+    {
+      "path": "/reports/0521.html",
+      "title": "California Courts Self-Help Centers (June 2007)"
+    },
+    {
+      "path": "/reports/0522.html",
+      "title": "Annual Report of Trial Court Expenditures for Fiscal Year 2005-2006 (June 2007)"
+    },
+    {
+      "path": "/reports/0523.html",
+      "title": "Unlawful Detainer Pilot Program (April 2007)"
+    },
+    {
+      "path": "/reports/0524.html",
+      "title": "Uniform Civil Fees and Standard Fee Schedule Act of 2005 (February 2007)"
+    },
+    {
+      "path": "/reports/0525.html",
+      "title": "Trial Court Interpreters Program Expenditure Report for Fiscal Year 2005-2006 (February 2007)"
+    },
+    {
+      "path": "/reports/0526.html",
+      "title": "Report on Purchase and Lease of Electronic Recording Equipment July to December 2006 required by Gov. Code section 69958 (February 2007)"
+    },
+    {
+      "path": "/reports/0527.html",
+      "title": "2007 Demographic Data on Race, Ethnicity, and Gender of California State Justices and Judges (Gov. Code section 12011.5 (n)) (February 2007)"
+    },
+    {
+      "path": "/reports/0528.html",
+      "title": "Report to the Legislature Pursuant to Penal Code section 1170.45: The Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant (2006)"
+    },
+    {
+      "path": "/reports/0529.html",
+      "title": "Jury Sanctions Procedure (Code of Civil Procedure section 209(b)) (2006)"
+    },
+    {
+      "path": "/reports/0530.html",
+      "title": "Court Statistics Annual Report, Statewide Caseload Trends 1995-1996 through 2004-2005 (2006)"
+    },
+    {
+      "path": "/reports/0531.html",
+      "title": "Reporting of Approved Trial Court Allocations and Policy Governing Trial Court Reserves (January 2007)"
+    },
+    {
+      "path": "/reports/0532.html",
+      "title": "Annual Report of Special Funds Expenditures for Fiscal Year 2005-2006 (January 2007)"
+    },
+    {
+      "path": "/reports/0533.html",
+      "title": "Annual Report of Fiscal Year 2005-2006 Court Reporter Fees Collected and Expenditures for Court Reporter Services (January 2007)"
+    },
+    {
+      "path": "/reports/0534.html",
+      "title": "Electronic Recording Equipment Purchased and Leased by the Superior Courts During April - December 2005 (December 2006)"
+    },
+    {
+      "path": "/reports/0535.html",
+      "title": "Electronic Recording Equipment Purchased and Leased by the Superior Courts During January - June 2006 (August 2006)"
+    },
+    {
+      "path": "/reports/0536.html",
+      "title": "Trial Court Interpreter Expenditures for Fiscal Year 2004-2005 (April 2006)"
+    },
+    {
+      "path": "/reports/0537.html",
+      "title": "Mandatory Education and Reporting Requirements Under Welfare and Institution Code section 304.7 (March 2006)"
+    },
+    {
+      "path": "/reports/0538.html",
+      "title": "Access to Visitation Grant Program: Fiscal Years 2004-2005 and 2005-2006 (March 2006)"
+    },
+    {
+      "path": "/reports/0539.html",
+      "title": "2005 Language Need and Interpreter Use Study (February)"
+    },
+    {
+      "path": "/reports/0540.html",
+      "title": "Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings for Fiscal Year 2004-2005 (January 2006)"
+    },
+    {
+      "path": "/reports/0541.html",
+      "title": "Report to the Legislature Pursuant to Penal Code section 1170.45: The Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant (2005)"
+    },
+    {
+      "path": "/reports/0542.html",
+      "title": "Court Statistics Annual Report, Statewide Caseload Trends 1994-1995 through 2003-2004 (2005)"
+    },
+    {
+      "path": "/reports/0543.html",
+      "title": "Superior Court Purchase and Lease of Electronic Recording Equipment (June 2005)"
+    },
+    {
+      "path": "/reports/0544.html",
+      "title": "CAPs and Traffic Violator Fees Report (May 2005)"
+    },
+    {
+      "path": "/reports/0545.html",
+      "title": "Annual Report of Fiscal Year 2003-04 Court Reporter Fees Collected and Expenditures for Court Reporter Services in Superior Court Civil Proceedings (May 2005)"
+    },
+    {
+      "path": "/reports/0546.html",
+      "title": "Access to Visitation Grant Program: Fiscal Years 2003-2004 and 2004-2005 (March 2005)"
+    },
+    {
+      "path": "/reports/0547.html",
+      "title": "Model Self Help Pilot Program (March 2005)"
+    },
+    {
+      "path": "/reports/0548.html",
+      "title": "Equal Access Fund (March 2005)"
+    },
+    {
+      "path": "/reports/0549.html",
+      "title": "Annual Report of Special Funds Expenditures for Fiscal Year 2003-2004 (February 2005)"
+    },
+    {
+      "path": "/reports/0550.html",
+      "title": "Superior Court Purchase and Lease of Electronic Recording Equipment (November 2004)"
+    },
+    {
+      "path": "/reports/0551.html",
+      "title": "Use and Cost of References in General Civil Cases (August 2004)"
+    },
+    {
+      "path": "/reports/0552.html",
+      "title": "Access to Visitation Grant Program: Fiscal Year 2002-2003 and 2003-2004 (March 2004)"
+    },
+    {
+      "path": "/reports/0553.html",
+      "title": "Findings of Pilot Program on Civil Settlement Offers and Attorney Fees Conducted in the Superior Court of Riverside County (December 2004)"
+    },
+    {
+      "path": "/reports/0554.html",
+      "title": "Family Law Information Centers: An Evaluation of Three Pilot Programs (March 2003)"
+    },
+    {
+      "path": "/reports/0555.html",
+      "title": "Use of Interpreters in the California Courts (December 2003)"
+    },
+    {
+      "path": "/reports/0556.html",
+      "title": "Report to the Legislature Pursuant to Penal Code section 1170.45:The Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant (2003)"
+    },
+    {
+      "path": "/reports/0557.html",
+      "title": "Use of Interpreters in the California Courts (December 2002)"
+    },
+    {
+      "path": "/reports/0558.html",
+      "title": "Report to the Legislature Pursuant to Penal Code section 1170.45:The Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant (May 2002)"
+    },
+    {
+      "path": "/reports/0559.html",
+      "title": "Effectiveness of the Temporary Laws Clerk Program In Reducing the Appellate Workload Backlog: Final Report (May 2002)"
+    },
+    {
+      "path": "/reports/0560.html",
+      "title": "Skateboarding Injuries in Public Skateboard Parks or Facilities and court construction - HandS 115800 (March 2002)"
+    },
+    {
+      "path": "/reports/0561.html",
+      "title": "Report to the Legislature Pursuant to Penal Code section 1170.45 The Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant (May 2001)"
+    },
+    {
+      "path": "/reports/0562.html",
+      "title": "Civil Settlement Offers and Attorney's Fees in Riverside and San Bernardino Counties, CCP 1021.1 (April 2001)"
+    },
+    {
+      "path": "/reports/0563.html",
+      "title": "Effectiveness of the Temporary Laws Clerk Program In Reducing the Appellate Workload Backlog (March 2001)"
+    },
+    {
+      "path": "/reports/0564.html",
+      "title": "Unlawful Detainer Pilot Project, HandS 11571.1 (February 2001)"
+    },
+    {
+      "path": "/reports/0565.html",
+      "title": "Court Interpreters Program Interpreter Usage (December 2001)"
+    },
+    {
+      "path": "/reports/0566.html",
+      "title": "Summary of the Evaluations of Six California Victim Offender Reconciliation Programs (May 2000)"
+    },
+    {
+      "path": "/reports/0567.html",
+      "title": "Court Statistics Annual Report, Statewide Caseload Trends 1989-90 through 1998-99 (2000)"
+    },
+    {
+      "path": "/reports/0568.html",
+      "title": "Court Statistics Annual Report, Statewide Caseload Trends 1988-89 through 1997-98 and Caseload Data for Individual Courts 1996-97 and 1997-98 (1999)"
+    },
+    {
+      "path": "/reports/0569.html",
+      "title": "Task Force on Trial Court Employees Final Report (December 1999)"
+    },
+    {
+      "path": "/reports/0570.html",
+      "title": "Court Statistics Annual Report, Volume 1 - Statewide Workload Trends 1987-88 through 1996-97 and Workload Data for Individual Courts 1995-96 and 1996-97 (1998)"
+    },
+    {
+      "path": "/reports/0571.html",
+      "title": "Report on the Efficiency and Effectiveness of the Court Appointed Counsel Program (February 1997)"
+    },
+    {
+      "path": "/reports/0572.html",
+      "title": "Statewide Judgeship Need (June 1995)"
+    },
+    {
+      "path": "/reports/0573.html",
+      "title": "Trial Court Improvement Fund Allocation: Superior Court of San Joaquin County Supplemental Funding Request for Urgent Needs (December 2011)"
+    },
+    {
+      "path": "/reports/0574.html",
+      "title": "Collaborative Justice Project: Substance Abuse Focus Grant Funding Allocation Recommendations for Fiscal Year 2011-2012 (October 2011)"
+    },
+    {
+      "path": "/reports/0575.html",
+      "title": "Allocation of Security Related Funding (October 2011)"
+    },
+    {
+      "path": "/reports/0576.html",
+      "title": "Trial Court Improvement Fund Allocation: Emergency Funding Request for Fiscal Year 2011-2012 (August 2011)"
+    },
+    {
+      "path": "/reports/0577.html",
+      "title": "Trial Court Allocations: Personal Computer/Printer Replacement Funding (August 2011)"
+    },
+    {
+      "path": "/reports/0578.html",
+      "title": "Criminal Justice Realignment: Allocations for FY 2011-2012 (August)"
+    },
+    {
+      "path": "/reports/0579.html",
+      "title": "Special Funds: Allocations for Fiscal Year 2011-2012 (July 2011)"
+    },
+    {
+      "path": "/reports/0580.html",
+      "title": "Trial Court Budget and funding: Allocations for Fiscal Year 2011-2012 (July 2011)"
+    },
+    {
+      "path": "/reports/0581.html",
+      "title": "Alternative Dispute Resolution: Use of Remaining Fiscal Year 2010-2011 Judicial Administration and technology Efficiency and Modernization Fund Allocation for ADR Projects (June 2011)"
+    },
+    {
+      "path": "/reports/0582.html",
+      "title": "Budget and funding: Allocation of $17.862 Million in 2010 Budget and funding Act Funding for Trial Court Employee Benefits (June 2011)"
+    },
+    {
+      "path": "/reports/0583.html",
+      "title": "Special Funds: Allocations for Fiscal Year 2010-2011 (December 2010)"
+    },
+    {
+      "path": "/reports/0584.html",
+      "title": "Allocation of Special Fund Monies for Court System Projects and Programs in Fiscal Year 2009-2010 (October 20, 2009)"
+    },
+    {
+      "path": "/reports/0585.html",
+      "title": "Trial Court Budget and funding: Allocation of Trial Court Funding for FY 2010-2011 (October 2010)"
+    },
+    {
+      "path": "/reports/0586.html",
+      "title": "Recommendations Regarding Possible Reduction Adjustments for Severely Under Resourced Courts (August 12, 2009)"
+    },
+    {
+      "path": "/reports/0587.html",
+      "title": "Judicial Council meeting minutes for October 10, 2008"
+    },
+    {
+      "path": "/reports/0588.html",
+      "title": "Allocation of Trial Court Funding, Including Allocation of New Funding, a One-Time Reduction, and Other Adjustments (October 8, 2008)"
+    },
+    {
+      "path": "/reports/0589.html",
+      "title": "Judicial Council meeting minutes for August 31, 2007"
+    },
+    {
+      "path": "/reports/0590.html",
+      "title": "Judicial Council meeting minutes for August 25, 2006"
+    },
+    {
+      "path": "/reports/0591.html",
+      "title": "Judicial Council meeting minutes for July 25, 2005"
+    },
+    {
+      "path": "/reports/0592.html",
+      "title": "Fiscal Year 2005-2006 Trial Court Budget and funding Allocations"
+    },
+    {
+      "path": "/cal-policy-lab-resources.html",
+      "title": "Cal Policy Lab public resources"
+    }
+  ]
+}
