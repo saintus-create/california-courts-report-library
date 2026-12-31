@@ -1,0 +1,582 @@
+Title: Flood Control and Water Conservation Liability (May 2012)
+Report ID: 0431
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/flood_control_and_water_conservation_liability.pdf
+Extraction method: Native selectable text extracted from the source PDF
+NOTICE: Text is a reading aid and may not preserve the source PDF layout. The linked source PDF is authoritative.
+
+--- TRANSCRIPT TEXT ---
+455 Golden Gate Avenue  . San Francisco, California 94102-3688
+                                    Telephone 415-865-4200 . Fax 415-865-4205 . TDD 415-865-4272
+
+TANI G. CANTIL-SAKAUYE                                                                                            JODY PATEL
+   Chief Justice of California                                                                       Interim Administrative Director of the Courts
+  Chair of the Judicial Council
+                                                                                                              CURT SODERLUND
+                                                                                                            Interim Chief Deputy Director
+
+          Report title:           Report on Flood Control and Water Conservation Liability
+
+          Statutory citation:     Assembly Bill 193, Government Code Sections 831.8 and 831.9
+
+          Date of report:         May 23, 2012
+
+          The Judicial Council is submitting the enclosed report to the Legislature in accordance with
+          Assembly Bill 1903 and Government Code sections 831.8 and 831.9.
+
+          The following summary of the report is provided under the requirements of Government Code
+          section 831.8.
+
+          In accordance with Assembly Bill 1903, the Los Angeles Department of Public Works has
+          maintained records of any injuries sustained by members of the public, and the results of any
+          civil actions ensuing from such injuries, in the unlined flood control channels and adjacent
+          groundwater recharge spreading grounds in Los Angeles County. Qualifying injuries include
+          those that occur during groundwater recharge activities, while records of civil actions include all
+          civil claims that are paid or unpaid arising from such incidents.
+
+          The Department of Public Works reports that no qualifying incidents were reported nor related
+          civil actions filed during the reporting period of January 1, 2007, through December 31, 2011.
+
+                                  Judicial Council Members
+                                             As of April 19, 2012
+
+Hon. Tani G. Cantil-Sakauye                             Hon. Teri L. Jackson
+Chief Justice of California and                         Judge of the Superior Court of California,
+ Chair of the Judicial Council                           County of San Francisco
+
+Hon. Judith Ashmann-Gerst                               Hon. Ira R. Kaufman
+Associate Justice of the Court of Appeal                Assistant Presiding Judge of the
+ Second Appellate District, Division Two                Superior Court of California,
+                                                         County of Plumas
+
+Hon. Stephen H. Baker
+Judge of the Superior Court of California,              Ms. Miriam Aroni Krinsky
+ County of Shasta                                       UCLA School of Public Affairs
+                                                        (Lecturer)
+
+Hon. Marvin R. Baxter
+Associate Justice of the Supreme Court                  Ms. Edith R. Matthai
+                                                        Attorney at Law
+                                                        Robie & Matthai
+Ms. Angela J. Davis
+Assistant United States Attorney
+                                                        Hon. Douglas P. Miller
+                                                        Associate Justice of the Court of Appeal
+Hon. Emilie H. Elias                                     Fourth Appellate District, Division Two
+Judge of the Superior Court of California,
+ County of Los Angeles
+                                                        Hon. Mary Ann O'Malley
+                                                        Judge of the Superior Court of California,
+Hon. Noreen Evans                                        County of Contra Costa
+Member of the California State Senate
+
+                                                        Mr. Mark P. Robinson, Jr.
+Hon. Mike Feuer                                         Attorney at Law
+Member of the California State Assembly                 Robinson Calcagnie Robinson
+                                                        Shapiro Davis, Inc
+
+Hon. James E. Herman
+Judge of the Superior Court of California,              Hon. Kenneth K. So
+ County of Santa Barbara                                Judge of the Superior Court of California,
+                                                         County of San Diego
+
+Hon. Harry E. Hull, Jr.
+Associate Justice of the Court of Appeal                Hon. David S. Wesley
+ Third Appellate District                               Assistant Presiding Judge of the
+                                                        Superior Court of California,
+                                                         County of Los Angeles
+
+                                Judicial Council Members
+                                             As of April 19, 2012
+
+Hon. Erica R. Yew                                       Hon. David M. Rubin
+Judge of the Superior Court of California,              Judge of the Superior Court of California,
+ County of Santa Clara                                   County of San Diego
+
+                                                        Ms. Kim Turner
+                                                        Court Executive Officer
+                                                        Superior Court of California,
+ADVISORY MEMBERS                                         County of Marin
+
+Hon. Sue Alexander
+Commissioner of the                                     Mr. David H. Yamasaki
+Superior Court of California,                           Court Executive Officer
+ County of Alameda                                      Superior Court of California,
+                                                         County of Santa Clara
+
+Mr. Alan Carlson
+Chief Executive Officer
+Superior Court of California,
+ County of Orange                                       ADMINISTRATIVE OFFICE OF THE
+                                                        COURTS
+
+Hon. David F. De Alba                                   Ms. Jody Patel
+Judge of the Superior Court of California,              Interim Administrative Director of the Courts
+ County of Sacramento                                     and Secretary of the Judicial Council
+
+Hon. Terry B. Friedman (Ret.)
+
+Hon. Robert James Moss
+Judge of the Superior Court of California,
+ County of Orange
+
+Mr. Frederick K. Ohlrich
+Clerk of the California Supreme Court
+
+Hon. David Rosenberg
+Presiding Judge of the
+Superior Court of California,
+ County of Yolo
+
+Flood Control
+and Water
+Conservation
+Liability
+2012 REPORT TO THE LEGISLATURE
+UNDER ASSEMBLY BILL 193,
+GOVERNMENT CODE SECTIONS 831.8
+AND 831.9
+
+Judicial Council of California
+Administrative Office of the Courts
+Office of Court Research
+Court Programs and Services Division
+455 Golden Gate Avenue
+San Francisco, California 94102-3688
+
+This report has been prepared and submitted to the California Legislature as required under
+Government Code sections 831.8 and 831.9.
+
+This report is also available on the California Courts website at
+www.courts.ca.gov.
+
+Printed on recycled paper.
+
+  JUDICIAL COUNCIL OF CALIFORNIA
+ADMINISTRATIVE OFFICE OF THE COURTS
+
+           Hon. Tani G. Cantil-Sakauye
+           Chief Justice of California and
+            Chair of the Judicial Council
+
+                    Jody Patel
+    Interim Administrative Director of the Courts
+
+                  Curt Soderlund
+           Interim Chief Deputy Director
+
+COURT PROGRAMS AND SERVICES DIVISION
+
+                    Chad Finke
+                     Director
+
+                   Dag MacLeod
+                     Manager
+
+                  Primary Author
+                   David Smith
+              Senior Research Analyst
+
+                                                    CONTENTS
+
+Report to the Legislature...................................................................................................1
+
+Appendix A: Government Code Sections 831.8 and 831.9 ................................................3
+
+Appendix B: Los Angeles County Liability Claims Report, 2007–2011 ...........................6
+
+Appendix C: Advisory Sign Location Maps, Los Angeles County ...................................7
+
+                   Flood Control and Water Conservation Liability
+                                 Report to the Legislature
+                                    Assembly Bill 1903
+                          Government Code Sections 831.8 and 831.9
+
+Background
+Government Code section 831.8 provides that neither a public agency that operates flood control
+and water conservation facilities nor its employees shall be liable for injuries caused by the
+condition or use of unlined flood control channels or adjacent groundwater recharge spreading
+grounds under prescribed conditions.
+
+Assembly Bill 1903 (Hernandez; Stats. 2008, ch. 633) amended Government Code section 831.8
+to extend the operative date of that section through January 1, 2013, and added and repealed
+section 831.9 in order to continue requiring annual reports on the subject to the Judicial Council
+and for the council to report to the Legislature (see Appendix A).
+
+Assembly Bill 1903 requires the Los Angeles County Department of Public Works to maintain a
+record of injuries incurred by the public—and the results of any ensuing civil actions—in the
+unlined flood control channels or adjacent groundwater recharge spreading grounds during
+groundwater recharge activities. The county must file a copy of that record with the Judicial
+Council. This report summarizes that record in compliance with the statute.
+
+Summary of Findings
+The Administrative Office of the Courts has received a report from the County of Los Angeles
+covering the calendar years 2007 through 2011, pursuant to the requirements of Government
+Code section 831.8 (see Appendix B). This report and documentation presented in Appendix C
+indicates that the department has undertaken the following preventative actions designed to
+ensure the safety of the public:
+
+       Warning signs have been posted in multiple locations to inform and caution the public of
+       any increase in water-flows in unlined flood control channels and adjacent spreading
+       grounds (see Appendix C for a map of channels and sign locations).
+
+       A reporting procedure has been implemented for all of the county’s Department of Public
+       Works field personnel.
+
+The results of the monitoring and recording process implemented by Los Angeles County
+indicate the following:
+
+Claims or Lawsuits
+ There is no record of any claims or lawsuits that involved injuries or deaths in unlined flood
+control channels or adjacent spreading grounds having been filed against the Department of
+Public Works during calendar years 2007 to 2011.
+
+Injuries and Fatalities
+There were no recorded injuries or deaths in unlined flood control channels in Los Angeles
+County during the calendar years 2007 to 2011.
+
+Independent Verification of Accidents and Claims
+
+Filings and disposition data received by the Administrative Office of the Courts do not allow the
+identification of civil cases related to injuries or deaths in the types of facilities specified by
+Government Code section 831.8. A search of the Westlaw and Lexis databases revealed no case
+filings in California involving injuries or deaths in unlined flood control channels in Los Angeles
+or any other California county. The report submitted by the Los Angeles Department of Public
+Works is assumed to constitute the record of accident and case activity related to the reporting
+requirements of AB 1903 and Government Code sections 831.8 and 831.9.
+
+                                           APPENDIX A
+
+                          Government Code Sections 831.8 and 831.9
+                           (as modified in 2008 by Assembly Bill 1903)
+
+831.8. (a) Subject to subdivisions (d) and (e), neither a public entity nor a public employee is
+liable under this chapter for an injury caused by the condition of a reservoir if at the time of the
+injury the person injured was using the property for any purpose other than that for which the
+public entity intended or permitted the property to be used.
+
+(b) Subject to subdivisions (d) and (e), neither an irrigation district nor an employee thereof nor
+the state nor a state employee is liable under this chapter for an injury caused by the condition
+of canals, conduits, or drains used for the distribution of water if at the time of the injury the
+person injured was using the property for any purpose other than that for which the district or
+state intended it to be used.
+
+(c) Subject to subdivisions (d) and (e), neither a public agency operating flood control and water
+conservation facilities nor its employees are liable under this chapter for an injury caused by the
+condition or use of unlined flood control channels or adjacent groundwater recharge spreading
+grounds if, at the time of the injury, the person injured was using the property for any purpose
+other than that for which the public entity intended it to be used, and, if all of the following
+conditions are met:
+
+  (1) The public agency operates and maintains dams, pipes, channels, and appurtenant
+  facilities to provide flood control protection and water conservation for a county whose
+  population exceeds nine million residents.
+  (2) The public agency operates facilities to recharge a groundwater basin system which is the
+  primary water supply for more than one million residents.
+  (3) The groundwater supply is dependent on imported water recharge which must be
+  conducted in accordance with court-imposed basin management restrictions.
+  (4) The basin recharge activities allow the conservation and storage of both local and
+  imported water supplies when these waters are available.
+  (5) The public agency posts conspicuous signs warning of any increase in waterflow levels of
+  an unlined flood control channel or any spreading ground receiving water.
+
+(d) Nothing in this section exonerates a public entity or a public employee from liability for injury
+proximately caused by a dangerous condition of property if all of the following occur:
+
+  (1) The injured person was not guilty of a criminal offense under Article 1 (commencing with
+  Section 552) of Chapter 12 of Title 13 of Part 1 of the Penal Code in entering on or using the
+  property.
+  (2) The condition created a substantial and unreasonable risk of death or serious bodily harm
+  when the property or adjacent property was used with due care in a manner in which it was
+  reasonably foreseeable that it would be used.
+  (3) The dangerous character of the condition was not reasonably apparent to, and would not
+  have been anticipated by, a mature, reasonable person using the property with due care.
+
+  (4) The public entity or the public employee had actual knowledge of the condition and knew
+  or should have known of its dangerous character a sufficient time prior to the injury to have
+  taken measures to protect against the condition.
+
+(e) Nothing in this section exonerates a public entity or a public employee from liability for injury
+proximately caused by a dangerous condition of property if all of the following occur:
+
+  (1) The person injured was less than 12 years of age.
+  (2) The dangerous condition created a substantial and unreasonable risk of death or serious
+  bodily harm to children under 12 years of age using the property or adjacent property with
+  due care in a manner in which it was reasonably foreseeable that it would be used.
+  (3) The person injured, because of his or her immaturity, did not discover the condition or did
+  not appreciate its dangerous character.
+  (4) The public entity or the public employee had actual knowledge of the condition and knew
+  or should have known of its dangerous character a sufficient time prior to the injury to have
+  taken measures to protect against the condition.
+
+(f) Nothing in subdivision (c) exonerates a public agency or public employee subject to that
+subdivision from liability for injury proximately caused by a dangerous condition of public
+property if all of the following occur:
+
+  (1) The person injured was 16 years of age or younger.
+  (2) The dangerous condition created a substantial and unreasonable risk of death or serious
+  bodily harm to children 16 years of age or younger using the property or adjacent property
+  with due care in a manner in which it was reasonably foreseeable that it would be used.
+  (3) The person injured did not discover the condition or did not appreciate its dangerous
+  character because of his or her immaturity.
+  (4) The public entity or public employee had actual knowledge of the condition and knew or
+  should have known of its dangerous character a sufficient time prior to the injury to have
+  taken measures to protect against the condition.
+
+(g) Subdivisions (c) and (f) shall become inoperative on and after January 1, 2013.
+
+831.9. (a) The County of Los Angeles Department of Public Works shall maintain a record of all
+known or reported injuries incurred by the public in the unlined flood control channels or
+adjacent groundwater recharge spreading grounds during the activities of groundwater
+recharge. The County of Los Angeles Department of Public Works shall also maintain a record
+of all claims, paid and not paid, including any civil actions or proceedings and their results,
+arising from those incidents, that were filed against the county. Copies of these records shall be
+filed annually, no later than January 1 of each year, with the Judicial Council, which shall then
+submit a report to the Legislature on or before January 31, 2012, on the incidences of injuries
+incurred, claims asserted, and the results of any civil action or proceeding filed by persons
+injured at these facilities.
+
+(b) This section shall remain in effect only until January 1, 2013, and as of that date is repealed,
+unless a later enacted statute, that is enacted before January 1, 2013, deletes or extends that
+date.
+
+                                   APPENDIX B
+
+           Report by County of Los Angeles Department of Public Works:
+Liability Related to Injuries, Deaths, and Claims in Unlined Channels and Spreading
+                         Grounds—Calendar Years 2007–2011
+
+                     APPENDIX C
+
+Los Angeles County: Maps of Advisory Sign Locations for
+  Unlined Channels and Adjacent Spreading Facilities
+
+                      Sheet 1 of 5                                                                               AB2023 LIABILITY COMPLIANCE PLAN
+           Data co nta ined in this map was produced in whole
+           or part from the Loti Angclt::ti Counly Departmenl
+           of Public Works '           datBbuse.
+                                                                                                                                         ADVISORY SIGN LOCATION MAP
+            Datil c<lntained in thl,, map itt produced in whole or pan
+            fTOru the TboiJ'lU      Maptt® digita l dntabus e. Thi a
+            ru.tp ia copyrighted, and reproduce d with pt...-misHion
+            gr11nlt!d, by Thomu BmR. Mapst!J. All righta r'l!Baved.                        FOR UNLINED CHANNELS AND ADJACENT SPREADING FACILITIES
+
+                                                     LEGEND
+                                       Canyon                                      Sign
+                                       River Advisory Sign
+
+<::
+"'
+E
+
+J
+""
+
+i,
+i:;
+"§ 'I
+
+5""'                                                                                                                                                                                                                                       NOTE: All sign locations were field located
+£::?
+!!!
+v;
+                                                                                                                                                                                                                                                 by Global Positioning System (GPS).
+                            - ,    UALtN                   n __!!,_Jg    e<l   r-TSTl          II      rnv v 1   0<    I ll   •••"" ..   1 •y /   JUij 11   1 'I'   1   1 11: 1   Ul   2.1"" I ::< 1 :<i looesONb I   l;:,..   ,<>/   ll                                                 '   1
+
+<>:                           -
+
+        Date plot tile created: 17 Apr 07 13:12:39 Tuesday               FORM: s:/arcspacelaml dir/torm dir/torm std. am!
+
+                         Sheet 2 of 5                                                               AB2023 LIABILITY COMPLIANCE PLAN
+            Dat a c ontained in thl :i m ap wus produce d in who le
+            or pa rt from the Los Ange les County Department
+            of Public Works' precise datab ase.
+                                                                                                              ADVISORY SIGN LOCATION MAP
+            D atn contAined in thi,, map ia produc ed in whole or part
+            from          T h omu       M • p "® d ig it• I dftt a b ne . Thi a
+            map i s copyriahled, and r eproduc ed with (l\!flni !lll ion
+                                                                                    FOR UNLINED CHANNELS AND ADJACENT SPREADING FACILITIES
+
+                         -.
+            g rau l.c d, by Tito m.u Bnu. M apa ®. All righu                    .
+
+                     .
+
+            "<?                                             LEGEND
+
+          •
+                             _6. Canyon Advisory Sign
+                                            River Advisory Sign 1 L{
+
+ 1::
+
+"t>
+
+Q::
+
+E
+!
+El
+
+-'<I:
+
+II§                                                                                                                                        NOTE: All sign locations were field located
+                                                                                                                                                 by Global Positioning System (GPS).
+
+        Date plot file created: 17 Apr 07 13:45:32 Tuesday FORM: s:/arcspace/aml dirlform dir/form std. am!
+
+                     Sheet 3 of5
+       loata co ntained in this ffifiP w1u; produced in whole
+                                                                                               AB2023 LIABILITY COMPLIANCE PLAN
+            part from the Lo s A ngcle t> County D epartment
+         l) f
+         of Public Work!' preci se databnrse.
+
+          Data contmined in thi, map i., produced in whole or pMt
+                                                                                                         ADVISORY SIGN LOCATION MAP
+          fTom the Tho lll.U Droll. Map11® dig ita l dallbu c, T hi •
+
+                                                                                       .FOR UNLINED CHANNELS AND ADJACENT SPREADING FACILITIES
+          1uap i a c o pyrighte d , and reprod u ced with po.'Tmi &Y io n
+          gn.nt..!d,byThomu Broa. Maps® .A ll righli rea aved.
+                                                                                                                                                               0
+
+                                                      LEGEND
+                         •             Canyon Advisory Sign
+                                       River Advisory Sign 2b
+
+E'
+
+                                                                                                                                               NOTE: Al l sign locations were fie ld located
+                                                                                                                                                     by Global Positioning System (GPS).
+                                                  //                        '-   AI.     r                                              " -'                                                   'II
+     Date plot file created: 17 Apr 0714:07:34 Tuesday FORM: s:/arcspace/aml dir/form dir/form std.aml
+
+                       Sheet4 of5
+             Data           in th i s map   produced in who le
+                                                                                                                    AB2023 LIABILITY COMPLIANCE PLAN
+             or part from the Los Angde:; County Departmcnl
+             of Publ_ic Works' precise database.
+                                                                                                                                              ADVISORY SIGN LOCATION MAP
+             Data contained in 1hi., DlAP is produced in whole or pArt
+             from the Thom.u Bro il.         digital datab.w.ae. Tbi&
+
+                                                                                            FOR UNLINED CHANNELS AND ADJACENT SPREADING FACILITIES
+             map ill copyrighted, and reproduced with
+             grant.:d, byThoma1 Bms. Maps ® .All righta reserved.
+                                                                                                                                                                                                                                                              0   MILES   0.379
+
+                                                                                                                                                                                                                        7
+                                                       LEGEND
+                           A Canyon Advisory Sign
+                           e River Advisory Sign JJ
+                           •
+          ________.
+
+          NISH C
+
+                                                                                                                                                                                                                                         I--
+                                                                                                                                                                                                                                         V)
+
+                                                                                                                                                                                                                                                I
+
+                                                                                                                                                              SANTE FE FLOOD CONTROL
+
+                                                                                                                                                                                                                                   _   _]
+                                                                                                                                                                                                                                          1 AliYISDALE AV
+                                                                                                                                                                                                                                          2    APPlECRDSSAV
+                                                                                                                                                                                                                                          S    FlEtTWElL AV
+                                                                                                                                                                                                                                          4    RUE DE VALLE
+                                                                                                                                                                                                                                          5    MMVANNCT
+
+ :%
+ ::::
+:!g
+..,
+Q::
+E§
+
+,,
+i;
+-I
+ E:
+.!l1
+ <:::
+
+i                                                                                                                                                                                                                                      NOTE: All sign locations were field located
+
+i                                                                                                                                                                                                                                            by Global Position ing System (GPS) .
+.!l1
+
+        I • "·'                nrorl:-             I      I      I       "'   I   wlo   I   ll'i   OELGATE   ;c- g •tLbA" I renn   00   I ----- -·   I uo I     <Ill                   - .   r   +   , .. r ..uoonr   M l   <i'o                                                     'I
+        Date plot file created: 17 Apr 07 14:36:33 Tuesday FORM: s:/arcspace/aml dirltorm dir/torm std. ami
+
+                     Sheet 5 of 5
+           Data conta ined in this mnp was produced in whole
+                                                                                                      AB2023 LIABILITY COMPLIANCE PLAN
+           or p art from th e lot>          County Department
+           of Public WorJa;. • prec ise datAbase.
+                                                                                                                   ADVISORY SIGN LOCATION MAP
+           Dlto. contained in thi.,nl4p ill produced in wholc(lrpart
+           from th e Thomu BroM. Maps ® d ig ital databue. Thi a
+
+                                                                                         FOR UNLINED CHANNELS AND ADJACENT SPREADING FACILITIES
+           map i• copyrighted , and reproduced wit.h permi !Ui ion
+           grank d , by Thoma&Bros. Maps ® . AU ri&h Ui reserved.
+                                                                                                                                                                                                                 0         MILES   0.379
+
+                                                                                   3:!
+
+                                                   LEGEND
+                         .._ Canyon Advisory Sign 3
+
+                         e River Advisory Sign {,                                                                                                                                                                                            !1
+                         + Spreading Ground                                                                                                                                                                   '/Y
+                                                                                                                                                                                                             v       (\
+                                                                                                                                                                                                                                           \cl           I
+                                                                                                                                                                                                                     •"'-7 ···
+                                                                                                               J                                                                                                       )
+
+                                                                          /                                                                           ,.-'
+
+                                                                                                                                                                                                    I
+                                                                                                                                                                                                                                                 (
+                                                                                                                                                      IMP_9RTED _V!'A TER 9_UTL'$:
+
+                                                              ,.-J
+                                                                       r--1                                                                   I
+                                                                                                                                              I
+                                                                                                                                                  I
+
+                                                                                                      L __ .
+                                                            \
+                                                                                                                                                                                                                                             1
+                                                                                                                           I'
+
+                                                                                                                                    rJ
+
+c::                                                                                                                                                                                                                                              a:
+                                                                                                                                                                                                                                                 0
+                                                                                                                                                                                                                                                 .....
+t::                                                                                                                                                                                                                                              :z
+                                                                                                                                                                                                                                                 0
+                                                                                                                                                                                                                                                 :::;;
+
+"'
+i
+:t
+                                                                                                                                                                                                                                                 c
+g                                                                                                 E   SIERRA       MADRE
+'EI
+                                                                                           17730
+i
+i
+                                                                                                                    FOXG LOVE
+
+i              ..                                                             >I                               j                I
+                                                                                                                                                                                                  NOTE: All sign locations were field located
+                                                                                           Cl
+                                                                                           a:
+                                                                                           ...J                                     ,,.,,gj   IL-dl          . . ., w COMSTOCK AV   300
+                                                                                                                                                                                          z   <         by Global Positioning System (GPS).
+
+      Date plot tile crea ted: 17 Apr 07 15:00:20 Tuesday FORM: s:/arcspace/aml dirlto rm dirltorm std. am/

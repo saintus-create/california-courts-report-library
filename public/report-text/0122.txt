@@ -1,0 +1,769 @@
+Title: Report on Remote Civil Proceedings, as required under Code of Civil Procedure section 367.8 (December)
+Report ID: 0122
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2022-report-on-remote-civil-proceedings-as-required-under-code-of-civil-procedure-section-367.8.pdf
+Extraction method: Native selectable text extracted from the source PDF
+NOTICE: Text is a reading aid and may not preserve the source PDF layout. The linked source PDF is authoritative.
+
+--- TRANSCRIPT TEXT ---
+J UDICIAL C OUNCIL OF C ALIFORNIA
+
+455 Golden Gate Avenue                    December 15, 2022
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+TDD 415-865-4272
+Fax 415-865-4205                          Ms. Cara L. Jenkins
+www.courts.ca.gov
+                                          Legislative Counsel
+                                          1021 O Street, Suite 3210
+HON. TANI G. CANTIL-SAKAUYE               Sacramento, California 95814
+Chief Justice of California
+Chair of the Judicial Council
+                                          Ms. Erika Contreras
+HON. MARSHA G. SLOUGH                     Secretary of the Senate
+Chair, Executive and Planning Committee
+                                          State Capitol, Room 305
+HON. DAVID M. RUBIN                       Sacramento, California 95814
+Chair, Judicial Branch Budget Committee
+Chair, Litigation Management Committee
+                                          Ms. Sue Parker
+HON. MARLA O. ANDERSON
+Chair, Legislation Committee
+                                          Chief Clerk of the Assembly
+                                          State Capitol, Room 319
+HON. CARIN T. FUJISAKI                    Sacramento, California 95814
+Chair, Rules Committee
+
+HON. KYLE S. BRODIE                       Re: Report on Remote Civil Proceedings, as required under Code of Civil
+Chair, Technology Committee               Procedure section 367.8
+Hon. Maria Lucy Armendariz
+Hon. Richard Bloom                        Dear Ms. Jenkins, Ms. Contreras, and Ms. Parker:
+Hon. C. Todd Bottke
+Hon. Kevin C. Brazile
+Hon. Jonathan B. Conklin
+Hon. Carol A. Corrigan
+                                          Attached is the Judicial Council report required under Code of Civil
+Hon. Samuel K. Feng                       Procedure section 367.8 on the use of remote technology in civil
+Mr. David D. Fu
+Hon. Brad R. Hill
+                                          proceedings by the trial courts.
+Ms. Rachel W. Hill
+Hon. Harold W. Hopp
+Hon. Ann C. Moorman                       If you have any questions related to this report, please contact
+Ms. Gretchen Nelson                       Mr. Nicholas Armstrong, Senior Analyst in the Office of Court Research,
+Mr. Maxwell V. Pritt
+Hon. Thomas J. Umberg                     at 415-865-7829 or Nicholas.Armstrong@jud.ca.gov.
+
+                                          Sincerely,
+ADVISORY MEMBERS
+Hon. Judith K. Dulcich
+Ms. Rebecca J. Fleming
+Mr. Shawn C. Landry
+Hon. Kimberly Merrifield
+Hon. Glenn Mondo
+Hon. David Rosenberg
+Mr. David H. Yamasaki
+
+MR. MARTIN HOSHINO                        Martin Hoshino
+Administrative Director                   Administrative Director
+Judicial Council
+                                          Judicial Council
+
+Ms. Cara L. Jenkins
+Ms. Erika Contreras
+Ms. Sue Parker
+December 15, 2022
+Page 2
+
+MH/NA
+Attachment
+cc: Eric Dang, Counsel, Office of Senate President pro Tempore Toni G. Atkins
+    Alf Brandt, General Counsel, Office of Assembly Speaker Anthony Rendon
+    Shaun Naidu, Policy Consultant, Office of Assembly Speaker Anthony Rendon
+    Anita Lee, Principal Fiscal and Policy Analyst, Legislative Analyst’s Office
+    Gabriel Petek, Legislative Analyst, Legislative Analyst’s Office
+    Jessie Romine, Budget Analyst, Department of Finance
+    Margie Estrada, Chief Counsel, Senate Judiciary Committee
+    Mary Kennedy, Chief Counsel, Senate Public Safety Committee
+    Eric Csizmar, Consultant, Senate Republican Policy Office
+    Morgan Branch, Consultant, Senate Republican Policy Office
+    Alison Merrilees, Chief Counsel, Assembly Judiciary Committee
+    Sandy Uribe, Chief Counsel, Assembly Public Safety Committee
+    Jennifer Kim, Consultant, Assembly Budget Committee
+    Lyndsay Mitchell, Consultant, Assembly Republican Office of Policy & Budget
+    Gary Olson, Consultant, Assembly Republican Office of Policy & Budget
+    Daryl Thomas, Consultant, Assembly Republican Office of Policy & Budget
+    Amy Leach, Minute Clerk, Office of Assembly Chief Clerk
+    Cory T. Jasperson, Director, Governmental Affairs, Judicial Council
+    Jenniffer Herman, Administrative Coordinator, Governmental Affairs, Judicial Council
+
+                                          J UDICIAL C OUNCIL OF C ALIFORNIA
+
+455 Golden Gate Avenue                     Report title: Report on Remote Civil Proceedings
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+TDD 415-865-4272                           Statutory citation: Code of Civil Procedure section 367.8
+Fax 415-865-4205
+www.courts.ca.gov
+                                           Date of report: January 1, 2023
+
+HON. TANI G. CANTIL-SAKAUYE
+                                           The Judicial Council has submitted a report to the Legislature in
+Chief Justice of California                accordance with Code of Civil Procedure section 367.8. The following
+Chair of the Judicial Council
+                                           summary of the report is provided under the requirements of
+HON. MARSHA G. SLOUGH                      Government Code section 9795.
+Chair, Executive and Planning Committee
+
+HON. DAVID M. RUBIN
+                                           Code of Civil Procedure section 367.8 requires the Judicial Council to
+Chair, Judicial Branch Budget Committee    submit a report to the Legislature and the Governor by January 1,
+Chair, Litigation Management Committee
+                                           2023, on the use of remote technology in civil actions by the trial
+HON. MARLA O. ANDERSON                     courts. The report provides county-specific data that includes the
+Chair, Legislation Committee               following: (1) the number of proceedings conducted with use of
+HON. CARIN T. FUJISAKI                     remote technology, (2) technology issues affecting remote
+Chair, Rules Committee                     proceedings, (3) any relevant expenditure information related to
+HON. KYLE S. BRODIE
+                                           remote proceedings, (4) the impact of remote proceedings on court
+Chair, Technology Committee                users’ ability to access the courts, (5) the impact of the use of remote
+Hon. Maria Lucy Armendariz
+                                           proceedings on case backlogs as a result of the COVID-19 pandemic,
+Hon. Richard Bloom                         (6) information regarding court workers’ and court users’ experience
+Hon. C. Todd Bottke
+Hon. Kevin C. Brazile                      using remote technology, and (7) any other information necessary to
+Hon. Jonathan B. Conklin
+Hon. Carol A. Corrigan
+                                           evaluate the use of remote proceedings by the courts.
+Hon. Samuel K. Feng
+Mr. David D. Fu
+Hon. Brad R. Hill
+                                           The attached report, responsive to section 367.8, relied on multiple
+Ms. Rachel W. Hill                         data sources to fulfill the specified requirements. The data was
+Hon. Harold W. Hopp
+Hon. Ann C. Moorman                        collected from the trial courts through various methods, including:
+Ms. Gretchen Nelson
+Hon. Thomas J. Umberg
+                                              •   Survey data;
+ADVISORY MEMBERS                              •   Trial court case management system data; and
+Hon. Judith K. Dulcich
+Ms. Rebecca J. Fleming                        •   Judicial Branch Statistical Information System data.
+Mr. Shawn C. Landry
+Hon. Kimberly Merrifield
+Hon. Glenn Mondo                           The full report is available at www.courts.ca.gov/7466.htm. A printed
+Hon. David Rosenberg
+Mr. David H. Yamasaki                      copy of the report may be obtained by calling 415-865-7829.
+MR. MARTIN HOSHINO
+Administrative Director
+Judicial Council
+
+Report on
+Remote Civil
+Proceedings
+REPORT TO THE LEGISLATURE
+REQUIRED UNDER CODE OF CIVIL
+PROCEDURE SECTION 367.8
+
+JANUARY 2023
+
+JUDICIAL COUNCIL OF CALIFORNIA
+        Hon. Tani G. Cantil-Sakauye
+        Chief Justice of California and
+        Chair of the Judicial Council
+
+             Martin Hoshino
+           Administrative Director
+              Judicial Council
+
+OPERATIONS AND PROGRAMS DIVISION
+
+               Robert Oyung
+           Chief Operating Officer
+
+ BUSINESS MANAGEMENT SERVICES
+
+           Leah Rose-Goodwin
+          Manager, Court Research
+
+             Kristin Greenaway
+ Supervising Research Analyst, Court Research
+
+            Nicholas Armstrong
+   Senior Research Analyst, Court Research
+          Primary Author of Report
+
+        INFORMATION SERVICES
+
+             Andrae Randolph
+            IT Principal Manager
+
+               Juan Ambriz
+       Senior Business Systems Analyst
+
+                Emily Chirk
+       Senior Business Systems Analyst
+
+                 David Scott
+           Senior Technical Analyst
+
+        Executive Summary
+
+        Assembly Bill 177 (Stats. 2021, ch. 257, § 4) requires the Judicial Council to submit a report to
+        the Legislature and the Governor by January 1, 2023, on the use of remote technology in civil
+        actions by the trial courts. The report must contain county-specific data that includes but is not
+        limited to the following: (1) the number of proceedings conducted with use of remote
+        technology, (2) technology issues affecting remote proceedings, (3) any relevant expenditure
+        information related to remote proceedings, (4) the impact of remote proceedings on court users’
+        ability to access the courts, (5) the impact of the use of remote proceedings on case backlogs as a
+        result of the COVID-19 pandemic, (6) information regarding court workers’ and court users’
+        experience using remote technology, and (7) any other information necessary to evaluate the use
+        of remote proceedings by the courts. This report fulfills the legislative reporting requirement.
+
+        While courts have conducted hearings remotely for more than twenty years, starting in 1998 with
+        telephonic appearances 1 and expanding to video remote proceedings during the COVID-19
+        pandemic with the passage of emergency rules 3 and 5 of the California Rules of Court, this
+        report only includes data on remote appearances in civil cases for a seven-month period from
+        March 2022 through September 2022. 2
+
+        Background
+
+        Senate Bill 241 (Stats. 2021, ch. 214) authorizes a party to appear remotely for a court
+        conference, hearing, proceeding, and trial in civil cases through use of remote technology until
+        July 1, 2023. Assembly Bill 177 adds section 367.8 to the Code of Civil Procedure to require the
+        Judicial Council to submit a report to the Legislature and Governor by January 1, 2023, on the
+        use of remote technology in civil actions by trial courts. This report is responsive to the reporting
+        requirements specified in section 367.8.
+
+        Reporting Requirements
+
+        Code of Civil Procedure section 367.8 requires the Judicial Council to provide county-specific
+        data that includes the following:
+
+                 (1) The number of proceedings conducted with use of remote technology.
+                 (2) Technology issues affecting remote proceedings.
+                 (3) Any relevant expenditure information related to remote proceedings.
+                 (4) The impact of remote proceedings on court users’ ability to access the courts.
+                 (5) The impact of the use of remote proceedings on case backlogs as a result of the
+                     COVID-19 pandemic.
+                 (6) Information regarding court workers’ and court users’ experience using remote
+                     technology.
+1
+ See California Rule of Court 3.670(c).
+2
+ While we do not have totals from all of the courts, preliminary data from 17 courts in the 18 months leading up to
+March 2022 shows more than 1.2 million remote proceedings, including at least 651,000 civil proceedings and
+315,000 criminal proceedings were conducted (see the August 1, 2022 Assembly Appropriations Committee
+analysis, page 3). See also the June 10, 2022 letter to the Assembly Judiciary Committee for more detail.
+                                                                  1
+
+         (7) Any other information necessary to evaluate the use of remote proceedings by the
+             courts.
+
+Requirement 1: The number of proceedings conducted with use of remote technology.
+The operational definition of civil remote proceedings used in this reporting contains the
+following elements:
+
+    •    Civil proceeding. A hearing or event in civil limited, civil unlimited, probate, small
+         claims, landlord-tenant, civil mental health, juvenile dependency, juvenile delinquency,
+         and family law matters connected to a court filing.
+
+    •    Remote technology. Video, telephone, and/or audio technology used to connect at least
+         one user to a proceeding. Any combination of in-person and remote appearances by
+         parties are counted as a remote proceeding (i.e., entirely remote and hybrid proceedings
+         were both counted as remote proceedings).
+
+Monthly data collection began in March 2022 and continued through September 2022. A total of
+51 courts submitted data regarding remote proceedings in civil cases consistent with the
+operational definition above. Table 1 displays the count of civil remote proceedings 3 by
+reporting courts. It shows the total count of proceedings; specifies the number of months a court
+submitted data; calculates the monthly average of civil remote proceedings based on the total
+count of proceedings and the number of months reported. The final column displays the
+percentage of civil filings each court represents of the total statewide filings based on three-year
+average data (fiscal years 2019–20, 2020–21, and 2021–22). The submitting courts represent
+approximately 96 percent of total statewide civil filings.
+
+3
+ The Superior Court of Los Angeles County gave summary data on remote proceedings. For juvenile and mental
+health case types, the Los Angeles court captures data at the participant level, not the event level. These counts are
+not included in table 1. Los Angeles reported 188,439 total participants in these case types for a monthly average of
+26,920 participants in juvenile and mental health case type proceedings
+
+                                                          2
+
+Table 1. Civil Remote Proceedings by Reporting Courts, March to September 2022
+
+                    Total Remote                        Monthly Average
+                                      Number of
+                         Civil                           of Remote Civil   % of Statewide
+      Court                            Months
+                     Proceedings                          Proceedings       Civil Filings
+                                      Reported
+                      Reported                              Reported
+
+ Alameda                   18,297                   7              2,614              3.1
+ Alpine*                       34                   5                  7              0.0
+ Amador                       464                   7                 66              0.1
+ Butte                      2,459                   7                351              0.5
+ Calaveras                    225                   7                 32              0.1
+ Colusa                       114                   7                 16              0.0
+ Contra Costa              17,310                   7              2,473              2.0
+ Del Norte*                     -                   -                  -              0.1
+ El Dorado                  1,712                   7                245              0.4
+ Fresno                    15,277                   7              2,182              2.6
+ Glenn                        208                   7                 30              0.1
+ Humboldt                   4,227                   6                705              0.3
+ Imperial                     602                   7                 86              0.4
+ Inyo                         353                   7                 50              0.0
+ Kern                      11,051                   7              1,579              2.4
+ Kings                      2,449                   7                350              0.4
+ Lake                       2,549                   7                364              0.2
+ Lassen                       293                   7                 42              0.1
+ Los Angeles†             252,249                   7             36,036             32.3
+ Madera                     3,875                   7                554              0.5
+ Marin*                         -                   -                  -              0.4
+ Mariposa*                      -                   -                  -              0.0
+ Mendocino                    428                   7                 61              0.2
+ Merced                     9,322                   7              1,332              0.7
+ Modoc                         42                   7                  6              0.0
+ Mono                         376                   7                 54              0.0
+ Monterey                   6,298                   7                900              0.8
+ Napa                       2,878                   7                411              0.3
+ Nevada*                      174                   7                 25              0.2
+ Orange                    57,497                   7              8,214              7.0
+ Placer                     5,045                   7                721              0.8
+ Plumas                         -                   -                  -              0.0
+ Riverside*                16,598                   7              2,371              6.1
+ Sacramento                 4,185                   7                598              5.6
+ San Benito                   251                   7                 36              0.1
+
+                                                3
+
+                         Total Remote                                 Monthly Average
+                                                 Number of
+                              Civil                                    of Remote Civil          % of Statewide
+       Court                                      Months
+                          Proceedings                                   Proceedings              Civil Filings
+                                                 Reported
+                           Reported                                       Reported
+
+ San Bernardino                   17,677                          7                  2,525                     6.6
+ San Diego                        35,222                          6                  5,870                     7.3
+ San Francisco*                         -                         -                      -                     2.1
+ San Joaquin                       5,103                          7                    729                     2.0
+ San Luis Obispo                   8,228                          7                  1,175                     0.5
+ San Mateo                         9,207                          7                  1,315                     1.2
+ Santa Barbara                     9,404                          7                  1,343                     0.8
+ Santa Clara‡                      5,107                          7                    730                     2.9
+ Santa Cruz                        4,813                          7                    688                     0.4
+ Shasta*                                -                         -                      -                     0.5
+ Sierra                              117                          7                     17                     0.0
+ Siskiyou                            287                          6                     48                     0.1
+ Solano*                                -                         -                      -                     1.1
+ Sonoma                            4,717                          7                    674                     0.9
+ Stanislaus                        6,259                          7                    894                     1.4
+ Sutter                              386                          7                     55                     0.3
+ Tehama                              948                          7                    135                     0.2
+ Trinity                             311                          7                     44                     0.0
+ Tulare                            4,207                          7                    601                     1.2
+ Tuolumne                            222                          7                     32                     0.1
+ Ventura                           3,078                          7                    440                     1.7
+ Yolo                              2,422                          7                    346                     0.4
+ Yuba                              1,657                          7                    237                     0.2
+ Total                           556,214                          -                 80,407                 100.0%
+
+ * Courts transitioning case management systems during data collection and either unable to collect relevant data or
+   reported incomplete data.
+ † Mental health and juvenile case types not included.
+ ‡ Due to technical issues during data collection, counts may be underestimated.
+
+Figure 1 displays the proportion of specific civil case types for reporting courts. Thirty-five
+percent of reported proceedings were general civil, including small claims. Thirty-two percent of
+proceedings were family law case types, including domestic violence. Sixteen percent of
+proceedings were juvenile case types. Fifteen percent of proceedings were probate case types.
+One percent of proceedings were mental health case types, along with one percent constituting
+an unknown case type.
+
+                                                              4
+
+Figure 1. Civil Case Type Breakdown From Reporting Courts, March to September 2022
+
+                                     1% 1%
+                                                                         Civil Unlimited/Limited/Small Claims
+                              15%
+                                                                         Family
+                                                       35%
+                                                                         Juvenile
+                       16%
+                                                                         Probate
+
+                                                                         Mental Health
+
+                                                                         Unknown
+                                      32%
+
+Note: Excludes reporting from the Superior Court of Los Angeles County because mental health and juvenile case
+types were captured at the participant level instead of the event level.
+
+Requirement 2: Technology issues affecting remote proceedings.
+Judicial Council staff collected survey feedback data from users of the Zoom virtual meeting
+platform for remote proceedings, which is widely used throughout California courts. Fifty courts
+use Zoom for at least some court proceedings. To collect this data, each participant in a
+proceeding using the Zoom platform received a short survey about their remote experience. An
+initial question asked if the user had a negative or positive experience. If the participant indicated
+a negative experience, they were encouraged to give more specific information about the issue.
+
+This feedback form was initially only available to court employees 4 because of added security in
+the government version of the Zoom platform. An identical survey instrument was created and
+implemented by Judicial Council staff for external court users (i.e., nonemployees of the judicial
+branch) at a later date. The data collection for court employees began in March 2022, while data
+collection for all other court users started in August 2022. More data was collected from court
+workers (any participant with a court email address) compared to external court users because of
+this difference in data collection duration.
+
+Audio and visual technical issues were the most common complaints reported. Table 2 shows the
+percentage of respondents who had either an audio or visual issue during the remote proceeding.
+Audio issues included the participant unable to hear, others unable to hear the participant,
+disruptive noises (e.g., static noises, echoes, etc.), or sound cutting in and out. Visual issues
+included the participant unable to see things on the screen, others unable to see the participant,
+frozen images, different views not working, and poor lighting. The next most common
+
+4
+    Court employees are any individual with a court email address.
+
+                                                             5
+
+complaints were issues logging in for a proceeding (including issues in transferring from a
+virtual waiting room) and internet connectivity. These were reported at a rate of 0.5 percent and
+0.3 percent, respectively.
+
+Table 2. Percentage of Respondents Reporting an Audio or Visual Technical Issue, March to
+October 2022
+                                                 % Reporting           % Reporting
+                            Number of
+        Court                                      an Audio              a Visual
+                            Responses
+                                                Technical Issue       Technical Issue
+ Alameda                             5,768                     1.3                   0.4
+ Alpine                                 61                     0.0                   0.0
+ Amador                                 46                    13.0                   8.7
+ Butte                                 103                     1.9                   3.9
+ Calaveras                               2                     0.0                   0.0
+ Colusa                                 36                    11.1                   0.0
+ Contra Costa                        1,437                     2.1                   0.3
+ Del Norte                               9                    11.1                  11.1
+ El Dorado                               5                     0.0                   0.0
+ Fresno                                 27                     3.7                   0.0
+ Humboldt                               98                     0.0                   0.0
+ Imperial                               38                     0.0                   0.0
+ Inyo                                   10                    10.0                   0.0
+ Kern                                  200                     1.0                   1.0
+ Kings                                   8                     0.0                   0.0
+ Lake                                  328                     0.0                   0.0
+ Lassen                                 54                     1.9                   1.9
+ Madera                                  3                     0.0                   0.0
+ Marin                               1,828                     1.1                   0.5
+ Mariposa                              363                     1.7                   1.1
+ Mendocino                             474                     3.2                   1.7
+ Merced                              1,642                     1.2                   0.5
+ Modoc                                  22                     0.0                   0.0
+ Mono                                   42                     9.5                   2.4
+ Monterey                            1,153                     2.3                   0.8
+ Napa                                  529                     1.7                   0.9
+ Nevada                                305                     1.6                   1.0
+ Orange                              3,469                     1.9                   0.5
+ Placer                                 24                     0.0                   0.0
+ Plumas                                  6                     0.0                   0.0
+ Riverside                           3,512                     2.7                   0.7
+
+                                                 6
+
+                                               % Reporting           % Reporting
+                           Number of
+        Court                                    an Audio              a Visual
+                           Responses
+                                              Technical Issue       Technical Issue
+ Sacramento                         3,610                    1.9                   1.1
+ San Benito                             8                    0.0                   0.0
+ San Bernardino                       553                    2.7                   1.6
+ San Diego                             10                    0.0                   0.0
+ San Francisco                        421                    5.0                   2.4
+ San Joaquin                           39                    0.0                   0.0
+ San Luis Obispo                    1,034                    1.1                   0.4
+ San Mateo                          1,173                    1.3                   0.5
+ Santa Barbara                      1,534                    1.1                   0.3
+ Santa Clara                           34                    0.0                   5.9
+ Santa Cruz                           521                    3.3                   1.2
+ Sierra                               109                    0.0                   2.8
+ Siskiyou                             188                    4.3                   0.5
+ Solano                             1,135                    1.5                   0.5
+ Sonoma                                 6                    0.0                   0.0
+ Stanislaus                           559                    0.9                   0.2
+ Sutter                                 7                    0.0                   0.0
+ Tehama                                 1                    0.0                   0.0
+ Trinity                                1                    0.0                   0.0
+ Tulare                               877                    0.7                   0.9
+ Tuolumne                              19                    0.0                  10.5
+ Yolo                                 319                    2.2                   0.9
+ Yuba                                 262                    0.4                   1.9
+ Unspecified Court                    353                    5.9                   3.7
+   Total                           34,375                    1.8                   0.7
+
+The Superior Court of Los Angeles County uses a custom-built remote technology platform
+called LA Court Connect (LACC) for remote proceedings in most case types. The Los Angeles
+court was able to provide separate summary statistics on the rate of technical issues experienced
+through this widely used platform. LACC employs a call center to handle any technical or
+informational issues court users may have. From January through September of 2022, the LACC
+service desk received an average monthly call volume of approximately 3 percent of all remote
+participants. From this call volume, typically 10 percent were technical in nature (e.g., issues
+relating to equipment, browser compatibility, downloading software, etc.). The vast majority of
+service desk calls were for general, procedural, and training information.
+
+                                                7
+
+Requirement 3: Any relevant expenditure information related to remote proceedings.
+The Budget Act of 2020 and the Budget Act of 2021 appropriated funding for judicial branch
+technology modernization. Based on recommendations by the Judicial Council’s Technology
+Committee, the council approved allocations intended to modernize court operations through
+technology. The allocations support projects that align with the judicial branch’s technology
+goals while allowing individual courts to expand their use of technology to best meet their
+particular needs. Many, though not all courts, used these funds to update remote technology.
+Approved allocations included funds for hardware, software, and licensing that supported remote
+proceedings. However, courts may have spent monies from other funds on remote technology
+not captured in this table.
+
+Table 3. Court Technology Modernization Fund Expenditures on Remote Technology
+                                               FY 2022-23
+     Court         FY 2020–21   FY 2021–22       (As of        Total
+                                              10/31/2022)
+ Alpine               $36,201            $0             $0      $36,201
+ Amador                     0             0            571          571
+ Butte                      0             0              0            0
+ Colusa                   453        79,423              0       79,876
+ Contra Costa         102,330       298,616              0      400,946
+ Del Norte             51,964        34,790          4,497       91,251
+ Imperial                 209         2,520              0        2,729
+ Kern                  34,405       106,348         72,886      213,639
+ Kings                      0         4,239              0        4,239
+ Lassen                42,621         1,819              0       44,440
+ Los Angeles          543,387       719,636        260,130    1,523,153
+ Madera                24,970        44,570              0       69,540
+ Mariposa              41,488        13,670              0       55,158
+ Merced                57,728        70,519              0      128,247
+ Modoc                  7,942         2,058              0       10,000
+ Mono                  15,600             0              0       15,600
+ Monterey              66,493       314,463              0      380,955
+ Orange                   931       298,381         63,656      362,969
+ Placer                78,986           271         80,902      160,159
+ Sacramento           660,551       116,837        178,061      955,448
+ San Bernardino       146,052        −1,901              0      144,151
+ San Diego            301,074        45,000              0      346,074
+ San Luis Obispo            0             0          8,933        8,933
+ Santa Clara          136,535             0              0      136,535
+ Santa Cruz             6,009        45,679         35,339       87,027
+
+                                               8
+
+                                                 FY 2022-23
+       Court       FY 2020–21     FY 2021–22       (As of         Total
+                                                10/31/2022)
+ Sierra                 46,184         19,116              0        65,300
+ Solano                      0         99,832         34,165       133,997
+ Stanislaus            136,766         69,783              0       206,549
+ Sutter                      0         37,494        −1,792         35,703
+ Trinity                57,000          −350               0        56,650
+ Tulare                 33,099              0              0        33,099
+ Tuolumne               17,163        202,572              0       219,735
+ Yolo                   21,424         57,944              0        79,368
+ Yuba                       22          3,165              0         3,186
+    Total           $2,667,585     $2,686,495      $737,348     $6,091,428
+
+Requirement 4: The impact of remote proceedings on court users’ ability to access
+the courts.
+Assembly Bill 177 also added section 367.9 to the Code of Civil Procedure to require the
+Judicial Council to form a working group to recommend a statewide framework for remote civil
+court proceedings addressing equal and fair access to justice. The council convened the Code of
+Civil Procedure Section 367.9 Working Group—consisting of judges, court executive officers,
+attorneys, court reporters, court interpreters, legal aid organizations, and court-appointed
+dependency counsel, as required by the law—and the working group met six times in 2022.
+
+The working group gathered information from different constituents, court users, and
+stakeholders regarding their ability to access the courts—including the appropriateness and
+effectiveness of remote technology used in different proceeding types, case types, and roles in
+the court. Through various information-gathering methods, the working group found themes
+regarding the impact of remote proceedings on court users’ ability to access the courts. It should
+be emphasized that this information is qualitative and does not address the prevalence or
+magnitude of these themes.
+
+The following issues were identified as benefits to increasing the availability of remote
+proceedings:
+
+   •    Reduced travel time and costs for court users;
+   •    Increased likelihood of court users appearing for scheduled proceedings;
+   •    More precise scheduling and efficient use of time (i.e., less waiting); and
+   •    Increased feelings of well-being and safety for certain court users.
+
+The working group found there were challenges as well, including:
+
+   •    Court users’ lack of access to technology for remote proceedings;
+
+                                                 9
+
+    •    Additional effort for language interpreters and court reporters;
+    •    Technology platform limitations; and
+    •    Enforcing courtroom decorum in a virtual environment.
+
+A report describing the efforts of the Code of Civil Procedure Section 367.9 Working Group,
+including the recommendations it considered, can be found on the “Legislative Reports” page of
+the California Courts website at www.courts.ca.gov/7466.htm.
+
+Requirement 5: The impact of the use of remote proceedings on case backlogs as a
+result of the COVID-19 pandemic.
+Patterns in trial court filings and dispositions from March 2020 to June 2022 (the most recent
+period for which the data are validated) help demonstrate the impact of the use of remote
+proceedings on case backlogs. On average, before the pandemic, there were about 500,000 total
+filings per month in California courts. Filings (see figure 2, red line) dropped by nearly half in
+April 2020 at the start of the pandemic. Starting in June 2020, some case types moved back
+toward pre-pandemic levels while others remained lower than their pre-pandemic filing rates.
+There was a dip in winter 2020–21 corresponding to new shelter-in-place restrictions as the
+number of COVID-19 cases surged. Filings increased in spring 2021, possibly a sign of
+previously suppressed demand corresponding to increased access to vaccines, schools reopening,
+and more movement of people.
+
+Case dispositions 5 should, in general, follow the same trajectory as filings. Caseload clearance, a
+measure of court workflow, measures how well courts keep up with workload by comparing the
+number of incoming cases (i.e., filings) to the number of outgoing cases (i.e., dispositions) in any
+given period. Periods in which filings exceed dispositions can be an indicator of backlog.
+
+Statewide dispositions are shown in figure 2 as the green line. The gap between the red and green
+lines is an indicator of the backlog that developed due to physical distancing requirements and
+other capacity limits that slowed case processing, particularly in the early part of the pandemic.
+
+5
+ A case disposition is a final settlement or determination in a case. Rules for counting and reporting dispositions
+mirror those for filings, although a case filed in one year may be disposed of by the court in a subsequent year.
+
+                                                          10
+
+Figure 2. Statewide Filings and Dispositions, March 2020 to June 2022
+
+Building on foundations laid by previous technology investments, the judicial branch quickly
+implemented a number of measures to maintain the public’s access to its services and, in turn,
+access to justice. Among the investments was support for remote hearing capacity. Before the
+pandemic, 13 courts reported having the technology to offer video remote hearings for at least
+one or more case types. By November 2020, all courts implemented additional remote hearing
+capacity. Currently all courts have the capacity to hold remote hearings.
+
+Remote technology was added at the same time that other technological updates were made, such
+as e-filing capability; meanwhile courts reconfigured their spaces to accommodate new physical
+distancing requirements. With so many co-occurring factors at play, it is impossible to isolate the
+impact of remote hearings on court backlog. However, the data clearly indicate that remote
+hearings, in combination with other changes to the service delivery model in courts, helped
+maintain access to justice in the time since the initial onset of the pandemic. Those trends can be
+seen when looking at the change in the distance between the red and green lines in figure 2; over
+time, the distance between the lines shrunk, an indicator of lessening backlog.
+
+The trend is further substantiated when looking at the trajectory of California COVID-19 cases
+over the same time period (figure 3). Surges in COVID-19 cases did not affect court filings and
+disposition counts to the same extent as during the initial pandemic period. For example, during
+the second wave of COVID-19 cases, from approximately November 2020 to January 2021,
+
+                                                 11
+
+statewide filings and dispositions dipped slightly, but not to the same extent as during the April
+2020 time frame.
+
+Figure 3. California COVID-19 Cases, March 2020 to June 2022
+
+Source: CA.gov COVID-19: California Case Statistics (downloaded Sept. 12, 2022),
+https://public.tableau.com/app/profile/ca.open.data/viz/COVID-19CasesDashboardv2_0/CaseStatistics.
+
+Requirement 6: Information regarding court workers’ and court users’ experience using
+remote technology.
+Table 4 displays the total feedback data collected throughout California for courts using the
+Zoom platform. As stated previously, there were more feedback surveys collected from court
+workers than from external court users because of technical limitations in deploying the feedback
+survey to external users. An identical survey for external users was created and deployed at a
+later date. As a result, there is a difference in the volume of data collected between the two
+groups. Of the total number of feedback responses, 7,546 were external court user responses and
+26,829 were court worker responses. Data was collected from March to October 2022 for court
+workers, and August to October 2022 for external users.
+
+Table 4. Count and Percentages of Positive vs. Negative Remote Proceedings Experiences, March to
+October 2022
+
+   Remote Proceedings
+      Experience                    Court Users                 Court Workers                        Total
+       Response
+
+  Positive                               6,864 (91.0%)               26,180 (97.6%)                  33,044 (96.1%)
+  Negative                                  682 (9.0%)                   649 (2.4%)                    1,331 (3.9%)
+   Total                                 7,546 (100%)                26,829 (100%)                   34,375 (100%)
+
+                                                          12
+
+Figure 4 visually depicts the proportion of positive to negative experiences for both court users
+and court workers. The negative experiences reported were mostly technical issues (e.g., audio,
+visual, etc.), with a few respondents noting business process challenges (e.g., lack of general
+information, lack of protocol, etc.). Around 9 percent of court users surveyed reported a negative
+experience with their remote proceedings; 91 percent of court users reported a positive
+experience. Similarly, around 2 percent of internal court workers surveyed reported a negative
+experience with their remote proceedings; 98 percent of court workers reported a positive
+experience.
+
+Figure 4. Positive vs. Negative Experiences Reported by Court Users and Court Workers, March to
+October 2022
+
+                 Court Users                                      Court Workers
+      Negative                                         Negative
+        682                                              649
+        9%                                               2%
+
+                        Positive                                        Positive
+                         6,864                                          26,180
+                          91%                                            98%
+
+Court users reported slightly higher rates of audio and visual technical issues compared to
+internal court workers. Figure 5 presents external court users reporting audio and visual technical
+issues at a 3.3 percent and 1.5 percent rate, respectively. Internal court workers reported slightly
+lower rates of audio and visual technical issues, at 1.4 percent and 0.5 percent, respectively.
+
+                                                 13
+
+Figure 5. Prevalence of Audio and Visual Technical Issues—External Court Users Compared to
+Internal Court Workers, March to October 2022
+
+    4%
+
+                   3.3%
+
+    3%
+
+    2%
+                               1.5%                          1.4%
+
+    1%
+                                                                        0.5%
+
+    0%
+                External Court Users                    Internal Court Workers
+
+                                       Audio      Visual
+
+Overall, a very small percentage of negative experiences was reported. Compared to court
+workers, external court users reported a higher rate of negative experiences. However, external
+users’ experiences are subject to a host of issues that are outside of a court’s control, such as
+device type, internet connection, user error, environmental noise, and the like. As users become
+more familiar with remote technology, both in courts and in other venues, it is likely that the
+number of negative experiences will decrease over time.
+
+Requirement 7: Any other information necessary to evaluate the use of remote
+proceedings by the court.
+A companion report mandated under Assembly Bill 177 contains recommendations from the
+Code of Civil Procedure Section 367.9 Working Group for a statewide framework for remote
+civil court proceedings that addresses equal and fair access to justice. 6 The report details multiple
+recommendations under different substantive areas relating to remote proceedings in the courts.
+
+6
+ Judicial Council of Cal., Assembly Bill 177 Remote Civil Court Proceedings: Code of Civil Procedure Section
+367.9 Working Group Final Recommendations to the Legislature, www.courts.ca.gov/7466.htm.
+
+                                                       14

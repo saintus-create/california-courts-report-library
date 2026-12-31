@@ -1,0 +1,2684 @@
+Title: Statewide Judgeship Need (June 1995)
+Report ID: 0572
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/judgeship-need.pdf
+Extraction method: Tesseract OCR (English; generated from rendered PDF pages)
+NOTICE: This is machine-generated OCR, not an official transcript. Recognition errors and layout loss are possible. Verify quotations, figures, and legal citations against the official PDF.
+
+--- TRANSCRIPT TEXT ---
+[Page 1]
+Report to the Legislature
+on
+Statewide Judgeship Need
+Prepared by
+the
+Judgeship Needs
+Standing Advisory Committee
+Approved by the
+Judicial Council of California
+on
+June 13, 1995
+Distributed by the
+Administrative Office of the Courts
+303 - 2nd Street, South Tower
+San Francisco, CA 94107
+
+[Page 2]
+[No text recognized]
+
+[Page 3]
+Judicial Council
+Judgeship Needs
+Standing Advisory Committee
+Hon. Thomas F. Nuss, Chair
+Judge of the Superior Court (Ret.)
+tos Angeles County
+Mr. Todd H. Berton Ms. Rosalie Marquez
+Court Executive Officer Clerk/Administrative Officer
+Kings County Consolidated Courts North Santa Barbara County Municipal Court
+Hon. Janice Rogers Brown Mr. Kevin McGee
+Associate Justice Assistant District Attorney
+Court of Appeal Ventura County
+Third Appellate District
+Hon. David L Minning
+Hon. Rick S. Brown Judge of the Municipal Court
+Judge of the Municipal Court Los Angeles Municipal Court
+North Santa Barbara County Municipal Court
+Mr, Glen Mowrer
+Mr. Alan Carlson Public Defender
+Chief Executive Officer Santa Barbara County
+San Francisco Superior Court
+Mr. D. Kent Pedersen
+Mr. Dwight E. Dickerson Court Administrator
+Managing Attorney San Diego Municipal Court
+Legal Aid Society of Alameda County
+Hon. James L. Roeder
+Mr. James A. Fox Presiding Judge of the Superior Court
+District Attorney Placer County
+San Mateo County
+Mr. Aian Slater
+Mr. Dallas Holmes Executive Officer
+Attorney Orange County Superior Court
+Best, Best & Krieger
+Hon. Sandra A. Thompson
+Hon. Phil Isenberg Judge of the Municipa! Court
+Member of the Assembly South Bay Municipal Court
+Hon. Joe 0. Littlejohn Mr, Ken Torre
+Judge of the Superior Court Executive Officer/Clerk
+San Diego County San Mateo County Superior Court
+Hon. Bill Lockyer Ms. Betty Wentworth Trotter
+Member of the Senate Consultant
+League of Women Voters of California
+Consultant
+Mr. William Poos (HWP Consulting}
+AOC Staff
+Mr. William C. Vickrey, Executive Director
+Mr. Martin Moshier, Manager, Court Program Services
+Ms. Denise Friday, Project Manager
+Mr. Adam Byer
+Ms. Vicki Muzny
+Ms. Jennifer Chow
+
+[Page 4]
+i
+
+[Page 5]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED
+TABLE OF CONTENTS
+PAGE NO.
+|. EXECUTIVE SUMMARY 4
+ll. SUMMARY OF JUDGESHIP NEED 9
+lil. RANKING OF SEVERITY BY NEED 13
+IV. JUDGESHIP NEEDS REPORTS
+Alameda County Superior Court 15
+Livermore-Pieasanton-Dublin Municipal Court 16
+Amador County Superior and Justice Courts 47
+Butte County Superior Court 48
+Contra Costa County Superior Court . 19
+Del Norte County Superior Court 20
+El Dorado County Municipal Court 21
+El Dorado County Superior Court 22
+Fresno County Superior Court 23
+Consolidated Fresno Municipal Court 24
+Humboldt County Superior Court 25
+Imperial County Superior and Municipal Courts 26
+Kem County Superior Court 27
+East Kem Municipal Court 28
+North Kern Municipal Court 29
+South Kern Municipal Court 30
+Kings County Consolidated Courts 31
+Lassen County Courts 32
+Los Angeles County Superior Court 33
+inglewood Municipal Court 34
+Malibu Municipal Court 35
+6/15/95
+
+[Page 6]
+| |
+
+[Page 7]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED
+TABLE OF CONTENTS
+PAGE NO.
+Beverly Hills Municipal Court 36
+Citrus Municipal Court 37
+Glendale Municipal Court 38 .
+Whittier Municipal Court 39
+Madera County Superior Court 40
+Mendocino County Unified Courts 41
+Merced County Superior Court 42
+Orange County Superior Court 43
+Placer County Superior Court 44
+Placer County Municipal Court 45
+Piumas Justice Court 46
+Consolidated Courts of Riverside County 47
+Three Lakes Municipal Court 48
+Sacramento County Superior and Municipal Courts 49
+San Bemardino County Courts 50
+San Diego County Superior Court 51 :
+North County Municipa! Court 52
+San Francisco County Superior and Municipal Courts 53
+San Joaquin County Superior Court 54
+San Luis Obispo County Superior Court 55
+San Mateo County Superior Court 56
+San Mateo County Municipal Court 57
+Santa Maria Municipal Court 58
+Solvang Justice Court 60
+Santa Cruz County Superior Court 61
+Shasta County Courts 62
+Siskiyou County Superior Court 63
+Solano County Superior Court 64
+Sonoma County Superior and Municipal Courts 65
+6/15/95
+
+[Page 8]
+[No text recognized]
+
+[Page 9]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED
+TABLE OF CONTENTS
+PAGE NO.
+Stanislaus County Superior Court 66
+Stanislaus County Municipal Court 67
+Ventura County Superior and Municipal Courts 68
+Appendix 69
+6/15/95
+
+[Page 10]
+[No text recognized]
+
+[Page 11]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 1
+Foi lth haan
+
+i. EXECUTIVE SUMMARY
+Background
+In November 1987 the Judicial Council directed the Administrative Office of the
+Courts (AOC) to study altemative methods of determining judgeship needs. In
+4988 an ad hoc committee was created to examine alternative judgeship needs
+methodologies. The ad hoc committee reviewed a number of methodologies,
+reviewed prototype models, and provided direction on the substantive
+characteristics a judgeship needs model should incorporate. The ad hoc
+committee concluded its work in 1989 by recommending the creation of a formal
+advisory committee to develop a new methodology to replace the weighted
+caseload approach.
+In March 1990 the Court Profiles Advisory Committee (the present Judgeship
+Needs Advisory Committee) was created to develop a new methodology to
+replace the weighted caseload approach. The advisory committee determined
+that the most appropriate method for assessing judgeship needs in California
+was one based on a quantitative measure of the amount of judicial time needed
+to hear and resolve the issues in a case. in addition, the method should also be
+sensitive to other factors affecting the time available, or needed, for hearing and
+deciding a case.
+As a starting point the committee established the following definition of
+judgeship needs to be used as a guideline for measuring a court's need for
+judicial resources:
+
+A court needs additional judgeships when the efficient use
+
+of available resources cannot meet demand in a just and
+
+timely manner.
+In addition, the advisory committee considered three approaches for assessing
+judicial needs: (1) the use of raw data based on several factors, e.g.,
+unweighted filings, total pending cases, jury trial rates, etc. The distinguishing
+feature of the approach is that the information about a court's workload would
+not be subject to a quantitative calculation, as is done with the weighted
+caseload methodology; (2) modifications to the weighted caseload
+methodology, with other supplemental factors; and (3) use of simulation
+techniques and quantitative models other than weighted caseload to
+mathematically model the court process and calculate the need for judicial
+resources.
+After reviewing the alternatives, the advisory committee chose the third
+approach which it believed best met its criteria and definition of judgeship
+needs.
+in November 1992 the Judicial Council approved the advisory committee’s
+conceptual model for identifying the need for new permanent judgeship
+positions in trial courts.
+6/18/95
+
+[Page 12]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 2 i
+Judaeship needs methodology {
+The judgeship needs methodology is based on a combination of quantitative
+and qualitative factors. The quantitative factors are derived from an analysis of ,
+actual trial court data that have been found to affect the need for judicial i
+resources. This information will be analyzed using a model that simulates a :
+court's operation to determine judgeship needs, based on data gathered on (1)
+the number and composition of case filings; (2) case processing and disposition
+pattems; (3) typical times spent by a judge hearing proceedings within a case;
+
+(4) applicable case processing time standards and statewide benchmarks; and
+(5) acceptable pending caseload leveis. :
+The qualitative information includes those factors that might be quantified but
+were excluded from the quantitative mode! due to the high cost of data {
+collection or imprecise effects on judgeship needs. Hl
+The simulation mode!
+Simulation is a powerful too! that a wide variety of industries use to address
+complex problems. Using simulation to determine judgeship needs affords the
+opportunity to build a complex model that can account for factors that may not
+° exist in every court, but may affect judgeship need. For example, by adjusting :
+the certified plea component, the modei could account for a superior Court's not
+having to sentence felony cases in which the defendant pleads guilty and is
+sentenced in the municipal court.
+‘The first step in developing the simulation methodology is to build a model. The
+advisory committee chose the criminal court process as the prototype to :
+represent the concepts and components of a more comprehensive judgeship
+needs model. The mode! built for the criminal court system, and subsequent -
+case types, was a schematic developed by diagramming the flow of criminal
+cases through the court system. There are various stages to the process and at
+any stage a variety of court events or activities can occur. The process was ,
+broken down into four stages: (1) first appearance; (2) pretrial; (3) trial, and (4) :
+sentencing. Simulation puts the schematic model into action by simulating the
+flow of a large number of cases through the court system. The model is a
+tepresentation of the dynamic process, while the simulation is a representation
+of the process in action. Simulation puts the operations of the court system into
+action over time by processing cases through the various stages in their natural
+order, based upon “live” or historical data from a sample of cases. }
+Use of the mode! /
+In order to use the simulation model to estimate judgeship needs in a particular
+court, it is necessary to run several simulations. Each simulation represents a
+possible scenario of events in a court over a period of time. The outputs from a
+“simulation run” are estimates of case-processing times, pending caseload, and
+the proportion of cases that meet statutory time requirements and statewide
+benchmarks. These results, or outputs, are influenced by the inputs, which
+include projected filings by case type, estimated disposition patterns, and J
+variables such as the typical judicial time spent on each phase of a case, e.g.
+jury selection. Another input is the number of judges available to process
+ee
+6/45/95
+
+[Page 13]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 3
+cases. This differs from the weighted caseload model in which the number of
+judges required is the output of the analysis rather than an input.
+
+The methodology identifies judgeship needs by identifying the minimum number
+of judges necessary to satisfy case processing standards assuming the efficient
+use of available resources as established by the advisory committee. For
+example, if a simulation run with seven judges indicates that a court would not
+be able to meet case processing standards for a given caseload, but runs with
+eight judges indicates that the court would be able to meet the standards, then
+the quantitative methodology would indicate a need for eight judges. Therefore,
+it is necessary to run several simulations, each with a different number of
+judgeships, in order to estimate judgeship needs in a particular court.
+Besides estimating judgeship needs, simulation can also justify need in other
+practical terms that decision-makers can understand. For example, a simulation
+may predict that with seven judges only 70 percent of general civil cases will be
+processed in less than one year, compared to the standard of 90 percent.
+While no methodology can precisely compute the judicial time necessary to
+process cases in a just, yet efficient manner, the judgeship needs methodology
+uses estimates of necessary judicial time to predict the number of judges
+needed to meet demand in a timely manner.
+Use of statewide benchmarks
+The Judgeship Needs Advisory Committee has determined that the use of
+statewide benchmarks is necessary in order to establish the credibility of the
+model, The mode! has been designed so as to avoid determining needs based
+on status quo operation. The statewide benchmarks are intended to reflect
+effective and efficient operations, as opposed to averages across courts.
+However, it is also recognized that courts are unique and that there are many
+relevant differences for which a court could be penalized or rewarded by the
+exclusive use of statewide benchmarks, Therefore, initial determination of
+judgeship needs will be based on statewide benchmarks for specific variables.
+If a court appeals the initial evaluation, the model will be rerun for courts, at the
+discretion of the advisory committee, using court-specific data (if available) in
+
+2 lieu of the benchmarks.
+Source and type of data
+Quantitative data used by the model is gathered by participating courts on a
+continuous sampling basis and reported to the AOC for analysis. These data
+serve as the basis of input for the model for court-specific values and, generally,
+for the derivation of statewide benchmark values. Court-specific data include
+variables that are beyond the court’s control and which vary from court to court,
+such as the number and composition of filings, as well as other variables like
+time spent on jury selection and the number of events per case.
+Court-specific data is actual data from the trial courts relating to a particular
+case type, e.g., criminal, and is reported either as “live” or historical data:
+6/15/95
+
+[Page 14]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 4 |
+hide dernbetiiniiadihataietaleinaennnnmanieiscincanineniat laa aisiaetianee ee
+e In “live” data collection the courtroom clerk records specific events and the i
+time to complete the event, relating to randomly selected cases from filing
+through disposition of the case, as well as any post-disposition activity. In ;
+addition, 100 percent of all trials are tracked from motions in limine through i
+the rendering of the verdict. Also, for all tracked cases, including trials, the
+judge is requested to provide information about off-bench time spent on the ;
+case. (
+¢ Historica! data collection involves recording data about a sample of cases :
+that are closed or inactive. i
+Data collection ;
+All trial courts participating in the data collection program so far have done so :
+voluntarily. Currently, there are 11 different trial courts participating in live data
+collection in the following areas: 7 criminal; 7 civil; 6 family iaw; and 4 juvenile.
+A historical data collection program was conducted in Summer 1994 to collect H
+data on civil cases in nine superior and municipal courts; and in seven superior
+courts for both family law and juvenile case types. In historical data collection, .
+a information was collected from a minimum of 275 closed or inactive case files
+for the specified case type.
+. Data collection by sampling, as opposed to snapshot studies or collecting data [
+on every case, improves the accuracy of the data and reduces the burden of its
+collection. Ongoing collection will become a routine part of court activities and
+will require less training. it is contemplated that the data would be analyzed H
+annually to update the model and calculate the benchmark and court-specific ;
+variable values. In addition, procedures have been established for the auditing
+of the data reported. {
+Process for requesting judicial positions ‘
+In July 1994, in order to comply with the Trial Court Budget Commission's L
+request for a recommendation for statewide judicial positions, the Judgeship
+Needs Advisory Committee informed trial courts of the procedural steps for |
+requesting new judicial positions. Trial courts with a need for additional judicial H
+positions were asked to:
+e Report the existing number and type of authorized judicial officers in the ij
+court, and indicate the number of filed and vacant positions.
+e Indicate the number of requested judicial positions for which the court could f
+. provide facilities and support staff. (Due to this caveat, in some instances :
+the number requested was less than the court's estimated judicial needs.)
+e Compiete a questionnaire providing qualitative information about the court. :
+This information will be used in conjunction with quantitative factors to :
+provide the basis for the initial determination of judgeship needs. ,
+in response, initial judicial needs requests were received from 61 superior and '
+municipal courts, requesting a total of 203.75 judicial positions 2
+:
+6/15/95
+
+[Page 15]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 5
+Process for determining judicial need
+in February 1995 two omnibus judgeship bills were introduced in the Senate
+and the Assembly: Senate Bill No. 874 and Assembly Bill No. 1818,
+
+respectively. In order to meet legislative deadlines, an intensive effort was
+
+undertaken to collect the type of data needed to run the simulation model for the
+
+quantitative analysis. Therefore, trial courts requesting additional judicial
+positions were encouraged to provide historical data collection to supplement
+the live and historical data previously collected. Of the 61 trial courts requesting
+judicial positions, 28 courts submitted historical data for one or more of the four
+case types.
+
+An ad hoc committee of judges was assembled to develop the benchmarks for
+
+the simulation model. The ad hoc committee used the trial court data where
+
+available. However, since this data was limited, a Delphi approach was also
+used to develop the benchmarks.
+
+The Administrative Office of the Courts (AOC) contracted with a consulting firm
+
+to provide temporary technical assistance in data analysis and running the
+
+simulations using the benchmarks and trial court data. However, as the work
+
+progressed, it became apparent that due to the nature of the model, which is
+: data driven, it would not be feasible to use the simulation model to determine
+3 judgeship needs this year for several reasons:
+
+4. One of the essential advantages of the new judgeship needs methodology is
+the use of court-specific information about the mix of cases relevant to
+judgeship needs. Although trial courts requesting judicial positions were
+‘asked to submit the data, it was not available for ail courts requesting
+judgeships.
+
+2. Another advantage of the new judgeship needs methodology is the use of
+court-specific case processing and disposition patterns that affect judge
+need. Again, sufficient data was not available from each court requesting
+judges to perform this analysis.
+
+3, The use of benchmarks produced anomalous results for courts where court-
+specific case mix and disposition pattern data were not available.
+
+4. Additional time was needed to further validate the model prior to running the
+simulation. The validation process is necessary to ensure that the results
+the model would produce are consistent with reality.
+
+Due in part to the limitations of the data, the advisory committee decided not to
+
+use the simulation aspect of the methodology this year, and instead based its
+
+recommendations on the qualitative information submitted by the courts, and
+the statistical information reported to the AOC by the trial courts.
+
+It is important to note that the advisory committee did not reject the use of the
+
+simulation model altogether; in fact, when run with court-specific data and
+
+benchmarks, the simulation model proved to accurately predict the actual
+experience of the courts simulated. However, more court-specific data is
+needed to determine judgeship needs.
+ne
+6/45/95
+
+[Page 16]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 6 i
+ee
+Judicial needs evaluation /
+The advisory committee held meetings in February and April to review the
+qualitative reports submitted by the trial courts, and to assess each courts’ i
+judicial needs. In reviewing the information, the committee focused on several
+primary sources:
+4. Workload indicators - included analysis of five-year filing trend reports and
+workload comparisons between courts of similar size.
+2. Judicial position equivalents - actual judge usage was reviewed in
+. relationship to vacancies and workload indicators to evaluate whether the i
+court's judicial needs request was supported by its use of judicial resources
+in the recent past.
+‘ 3. Coordination - the extent of coordination between courts was considered,
+particularly in the area of judicial coordination. Trial courts that were
+coordinated were viewed more favorably than those that were not, unless it
+was apparent that a court had a judicial need regardless of its coordination toe
+status.
+4. Use of pro tems - the extent of pro tem use was considered, particularly as 4
+* relates to the type of work performed, such as hearing small claims and
+= traffic matters in municipal court; settlement conferences and short matters
+in superior court, and to cover judicial vacancies in either court.
+These sources were expanded into working principles, or guidelines, to facilitate !
+the consistent evaluation of judicial needs across courts. The working principles
+are included in the appendix to this report. )
+The advisory committee's preliminary recommendations based upon the
+analysis of a court’s request and workioad data were detailed in the Preliminary :
+Report on Statewide Judgeship Needs. The preliminary report was distributed :
+: to the members of the Judicial Council for consideration at their May meeting
+Judicial Council consideration
+On May 11, 1995, the Judicial Council approved the Judgeship Needs Advisory 3
+Committee's recommendation for the creation of 61 new superior and municipal |
+court judgeships. The council also approved the committee's methodology
+and the ranking of these courts based upon the severity of need. Approval,
+however, was given with the provision that while trial courts would be allowed to :
+appeal the advisory committee's recommendation, the total number of judicial .
+positions should not exceed the original recommendation of 61 judges.
+Appeals process
+Copies of the Preliminary Report on Statewide Judgeship Needs were |
+distributed in mid-May to the presiding judge and court executive officer of each
+court submitting a judgeship needs request. A memo accompanied the report
+detailing the procedures to be used for the appeal process and the deadline for
+submitting an appeal.
+a i
+6/15/95
+
+[Page 17]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 7
+ccc eC a le OAS
+Appeals for additional judgeships were received from 16 trial courts. In addition,
+7 courts submitted statements to the advisory committee to either appeal or
+solidify their positions in the ranking by severity of need.
+The Judgeship Needs Advisory Committee met in early June to review and
+consider the trial court appeals, In reviewing the appeals, the advisory
+committee focused on the following areas:
+« whether the court provided additional information that was significantly
+different from that provided in its original request;
+* whether the additional information demonstrated a clear and critical need for
+judicial positions; and
+« the court's statements on its current level of judicial coordination and, where
+available, review of the court's quarterly coordination report submitted by
+June 1, 1995.
+At the completion of the appeal process, the advisory committee approved, for
+recommendation to the Judicial Council, one new judgeship for the Butte
+Superior Court and the conversion of a commissioner to a judgeship for the
+North Santa Barbara County Municipal Court
++ Since these new judgeships do not exceed the preliminary recommendation of
+# 61 new judgeships,’ and because the procedure for ranking would take place
+after the meeting, the advisory committee took no action regarding courts’
+requests for consideration of their position in the ranking schedule. Following
+the meeting, a new ranking by severity of need was generated to include the
+Butte Superior Court and Santa Maria Municipal Court (North Santa Barbara
+County Municipal Court).
+Judicial Council approval of recommendation on appeal
+: On June 12, 1995, a conference call was held with Executive Committee of the
+Judicial Council and AOC staff to review the recommendations of the Judgeship
+Needs Advisory Committee. These recommendations were to:
+
+(1) approve the final judgeship needs recommendation for 61 new
+judgeships for submission to the Judicial Councii by circulating
+order, and
+
+{2) approve the final ranking by severity of need for submission to
+the Judicial Council by circulating order.
+
+The executive committee unanimously approved the recommendations of the
+advisory committee.
+
+‘ the original recommendation of 61 judges inadvertently contained a judgeship each for two courts that did not request
+Kaiges. Kings County Consolidated Courts’ snd Maiibu Municipal Court's requests related to commissioner positions. This
+‘caused the recommendation made by the advisory committee to continue to be 61 new judgeships.
+
+6/15/95
+
+[Page 18]
+~ REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 8 :
+aa Sane
+Following the decision of the executive committee, a circulating order was sent
+to all members of the Judicial Council requesting their approval of the
+recommendations of the Judgeship Needs Advisory Committee. The order was
+signed by a majority of council members and became effective June 13, 1995. :
+This Report to the Legislature on Statewide Judgeship Need is submitted to the
+f Legislature as a proposed amendment to Senate Bill No. 874 and Assembly Bill :
+No. 1818.
+The table on pages 9-11 is a summary of judgeship needs as recommended by
+the advisory committee. :
+. :
+i i i RR
+6/15/95
+
+[Page 19]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 9
+ei a a a alec
+i SUMMARY OF JUDGESHIP NEEDS
+Judicial Positions
+Authorized Judicial Judiciat Positions Requested by Recommensied by
+Positions by Type Type Type
+dune 30, 1894
+Court by County Commis.
+sioners &
+Relerees
+ALAMEDA
+Alameda Superior 340 20
+Livermore-Pieasanton- 20 1.07
+Dublin Municipal
+‘AMADOR
+Amador Superior”
+Amador Justice
+a PP
+Butte Superio
+CONTRA COSTA lo |
+Corin comm Suter | 170 |2o | o | > | a | 2 |
+DEL NORTE
+Del Norte Superior 1.0
+EL DORADO
+E! Dorado Superior
+EI Dorado Municipal
+: FRESNO
+Fresno Superior 47.0 $5.0 0
+Consolidated Fresno 10.0 40 0
+Municipal!
+Humboiet Superior
+IMPERIAL
+imperia} Superior 3.0 ° 1.0 1.0
+imperial Municipal 40 2 1.0 10
+KERN
+Kem Superior 18.0 20 1.0 o ° ° °
+East Kern Municipal 20 1.0 40 0 ° Q 0
+North Kern Municipal 20 ° 1.0 1.0 r) 1.0 0
+South Kem Municipal 20 ° 10 ° ° 1.0 °
+LASSEN
+Lassen Superior
+Lassen Justice
+LOS ANGELES
+Administratively Unified :
+Cours: .
+Los Angeles Superior _ 238.0 60.0 0 ° ° 10.0 Q
+Inglewood Moc - 60 20 2.0 tC) ° Q )
+Malibu Municipal 10 20 0 1.0 ° ° °
+Eastem Unified Courts:
+Whittier Municipal 40 20 20 Cy) ° ° CY)
+Non-Unified Courts:
+Beverly Hills Municipal 30 10 ° 1.0 Q t) °
+Citus Municipal 70 20 2.0 9 r) 1.0 ry
+Glendale Municipa! 20 20 Lo 2 o 9 °
+2 Conversion af 1/3 commissioner to 1.0 full-time judgeship
+J amador Superior and Amador Justice Court submitted a combined judgeship needs report
+‘the E! Dorado Superior Coun is requesting conversion of 1.7 commissioner positions to 2.0 judgeships.
+etme Lassen Superior Court and Lassen Justice Court submitted a combined judgeship needs repert,
+‘The Malibu Municipal Court is requesting conversion of 1.0 commissioner to 1.0 judgeship.
+6/15/95
+
+[Page 20]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 10
+sKidicial Positions
+Authorized Judicial Judicial Positions Requested by Recommended by
+Potitione by Type Type Type ‘|
+June 30, 1994 :
+(oe a |
+Searles a |
+a re a
+Merced Superio 4
+ae 4
+Mendocino Superior
+(Bee Le as te | —
+Orange Superior 7.0 7
+PLACER H
+ee lela! re
+Placer Municipal 3.0
+ Tpumaet Tse To | |. |
+Plumas Justice” i
+RIVERSIDE i
+Riverside Superior® 24.0 70 10.0 ° 0 5.0 o
+Desert Municipal 7.0 1.0 3.0 ° ° 0 °
+Thee Lakes Municipai 20 o 20 o 9 0 0 4
+Western Riverside 8.0 5.0 $0 Q o oO o
+€ Municipal . .
+SACRAMENTO
+Sacramento Superior” 32.0 A
+Sacramento Municipal 16.0 4
+SAN BERNARDINO © f
+San Bernardino 26.0 70
+‘Superior
+San Bernardino 26.0 °
+Municipal 4
+SAN DIEGO
+‘San Diege Superior 71.0 10.0
+North Municipal 110 3.0
+eee | ae | ue | ae | Pal |
+San Francisco Superior 11.0 20"
+eee ee te pe De le fe Te |
+San Joaquin Superior 20 1.9
+SAN LUIS OBISPO
+San. Luis Obispo
+sperior
+SAN MATEO
+f= elelelii:lele!
+San Mateo Municipal 9.0 $.0 20
+TS a oe ARRON CSNGERNAE Fs es eee, :
+ee
+7 The Plumas Justice Court is requesting an increase in home court workdoad for the current justice court judge. ‘This issue
+Hee been addressed by the Assignments Unit, and is beyond the scope of the Judgeship Needs Advisory Committee.
+‘The Consolidated Courts of Riverside submitted a combined judgeship needs report: Riverside ‘Supenor, Desert Municipal,
+and Wester Riverside Municipal.
+5 the Sacramento Superior and Municipal courts submited a combined judgeship needs reper.
+10 rhe trai courts of San Bemardine submitted a combined judgeship needs report,
+"1 the San Francisco Superior Court is requesting conversion of 1.0 commissioner to 1.0 judgeship,
+a
+6/15/95
+
+[Page 21]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 11
+pots BA le eh aan: 9 ee
+Judicial Positions
+Authorized Judicial dudiciel Positions Raqueeted by Recommended by
+Positions by Type Type Type
+June 30, 19394
+Court by County Commis.
+Judges | sioners & Commis- Judges
+Referees sioners,
+‘SANTA BARBARA
+Santa Maria 20 10
+Municipal"?
+Sotvang Justice 1.0 2
+i re
+Bens Graz Serer [| |
+Ee ee so |
+a re a
+[ieee | ro | ao | so | o | « | 2 | o |
+Sotano Superior 7.0
+pe a ee Pe
+Sonome Superior
+eee we te Pe De 1 | to |
+Stanislaus Superior,
+VENTURA
+Ventura Superior 10
+Ventura Municipal 10
+: [Wsso7s Pao P20 feo fl
+em
+2 The Lompoc Municipal, Santa Maria Municipal and Solvang Justice courts are now consolidated as the North Santa Barbara
+‘Municipal Court, However, the Santa Maria Municipal Court and the Solvang Justice Court submitted separate judgeship
+needs reports prior to the consolidation.
+; "2 tye Ventura courts submitted a combined judgeship needs report.
+i nt se
+6/15/95
+
+[Page 22]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 12 :
+
+Bids dl aa cS se
+The advisory committee is recommending creation of 55 superior court i
+
+. judgeships and 6 municipal court judgeships. Also, of the 61 recommended
+judgeships, 3 represent conversion of existing commissioner positions to 7
+judgeships.“* ; :
+These recommendations are not intended to reflect absolute total need for any
+court requesting judicial positions, rather the recommendations represent the .
+advisory committee’s evaluation of apparent and critical needs given the 4
+information available.
+4
+“the foliowing courts requested conversion of commissioner positions te judgeships. Livermore-Pieasanton-Dublin
+Municipal, £1 Dorado County Superior, Malibu Municipai, San Francisco Superior and Santa Maria Municipal
+6/15/95
+
+[Page 23]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 13
+tell Rr hla eT RS
+tt. RANKING BY SEVERITY OF NEED
+In order to allocate new judgeships to courts, some measure of the comparative
+severity of need among courts is necessary. The advisory committee explored
+several possible methods for measuring need, and reviewed several allocation
+~ methods:
+* priority to the court with the greatest current need;
+priority to the court with the highest probability of fully utilizing an additional
+judge; or
+« equalization of workload among the judges throughout the state.
+After reviewing the alternatives, the advisory committee determined that giving a .
+priority ranking to the court with the greatest current need was the most
+appropriate measure of severity of need among courts.
+The greatest current need was determined by dividing the number of authorized
+judicial positions for each court by the recommended number of judicial
+positions to calculate the ratio, or ranking factor. The smaller the ratio, the
+: greater a court’s need relative to other courts. The ratio changes each time a
+¥ judge is given to the court.
+It should be noted that the method chosen tends to favor smaller courts
+because the shortage, or addition, of one judge creates a larger change in the
+need ratio when the number of judges in @ court is small at the outset.
+The table on the next page is the recommended allocation of judges by severity
+of need. The first column, rank, allocates the recommended judgeships to the
+court listed in column two based upon greatest current need. The third column,
+judicial positions, reflects a court's authorized judicial positions, and increases
+each time a judgeship is allocated. Column four, recommended judicial needs,
+represents the total judicial needs of the court as recommended by the advisory
+committee. The fina! column, ranking factor, represents the ratio of judicial
+positions to recommended judicial need after adding an additional judge to the
+court.
+i et nr
+6/45/95
+
+[Page 24]
+i REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 14
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED OO’
+; RANKING BY SEVERITY OF NEED :
+a A PT CSS
+[xe] sot pat] posrmons | bieuaznees | racron ;
+“NE i
+CL a |
+A a eS
+ee a
+a
+EP a NN NT =|
+ee Ta RT
+A a
+A ET i
+a :
+Ce eT CN ND
+[iJon comeseneg ee ;
+a
+a |
+[a owersoses ee eae |
+a
+[Tr Teen Benaane Goreme es se
+[is |aecamenb Gometenies se :
+A ea
+[longs Super t
+Se a TT :
+F [2 Terence Comsicned se
+E [pS lenteranvetenatiee
+: [oT Tessanere ceresenea [ar
+ae ,
+[Tae Tonnage Seong a 4
+[i [sen Semarine Gonmianes er :
+[anaes Conmouaniee | ee
+A a
+a a :
+[31 lanes Superer es :
+ET
+eae a VS a CT |
+ae |
+a =
+a | !
+[a Teenbep Sewer ee
+[ae Torenes Serge ;
+a
+eae EO :
+[Tate Arwen Sopenge  eae
+[Tar ecnnene Comotahing ee
+[shes anaes Seen eee :
+ee a a
+|
+a ee |
+[er funn Gye Sennett are
+a a a |
+eee GO :
+a
+a
+[Terence consent)
+a i
+a WT
+[ETH sews Conca eee
+a TT
+a a A
+a a
+ene gente ae tee
+[en gen See te
+[Eis agen Some ee
+a a
+i
+6/45/95
+
+[Page 25]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 15
+Vv. JUDGESHIP NEEDS REPORTS
+ALAMEDA COUNTY :
+Alameda County Superior Court
+Summary of Request
+8/30/94 as of 6/30/94 Positions by Type
+Bec eee | Judges Commissioners & | Judges | Commis~ |
+ae Pan, 3 RES a Tea Referees sioners.
+Alameda County Superior Court uses a combination of paid and pro bono pro
+tem judges to heip handie the court's caseload. The shortage of judgeship
+positions, coupled with the current vacancy is being mitigated on a day to day
+basis through a complex system of pro bono, intercourt, and compensated pro
+tem judge support. Pro tem attomeys provide the equivalent of .50 judicial
+position support to help handle court caseload in the probate, civil, and family
+law areas.
+Judicial Needs Evaluation
+In evaluating Alameda County Superior Court's request for 9.0 new judgeships,
+the advisory committee considered the following:
+e Workload indicators support the court's request for additional judgeships
+e Judicial position equivalents indicate the court is using 3.4 judicial positions
+above that authorized by statute.
+e There was not enough information provided to consider the court's judicial
+coordination.
+: » The report did not provide sufficient information to clearly demonstrate a
+critical need beyond the advisory committee's recommendation.
+Recommendation
+Approve the creation of 2.0 new judgeships for the Alameda Superior Court.
+Appeal
+The court filed an appeal that the committee reevaluate its request for 9.0
+judgeships. tn evaluating the court’s appeal, the committee considered the
+items listed above. The commitiee determined that the additional information
+provided by the court did not demonstrate a ciear and critical need for judicial
+positions beyond the 2.0 already approved. The committee’s recommendation
+is for no additional judgeships on appeal.
+6/15/95
+
+[Page 26]
+® REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 16 ‘.
+REPORT TONNE EGISLOIUR Ol Gk re \
+Livermore-Pieasanton-Dublin Municipal Court :
+Summary of Request Z
+dudiciai Position Equivaient as of ‘Authorized Judicial Positions by Type Number of Requested Judicial :
+, 604 es of 6/30/04 Positions by Type !
+eR TET RE SOAR, Judges | Commasioners & | vuages = .
+RS ,
+The Livermore-Pleasanton-Dublin Municipal Court is requesting 1.0 new i
+judgeship and conversion of 1/3 commissioner to 1.0 full-time judgeship.
+The court utilizes temporary judges for a variety of traffic, civil, and small claims /
+calendars. In addition, pro tem judges are used to cover the commissioner's
+calendar when the commissioner is needed to hear civil trials of more than one ;
+half day. : :
+For the immediate past year temporary judge use was 650 hours. For the ;
+preceding year, pro tem judge use totaled 760 hours. During this same period a £
+* part-time commissioner was used a total of 764 hours for the immediate past :
+year, and 600 hours for the previous year. The combined use of the part-time
+commissioner and pro tems is significantly more than one full-time judicial ‘
+position. H
+Judicial Needs Evaluation {
+In evaluating the Livermore-Pieasanton-Dublin Municipal Court's request for 1.0 ®
+new judgeship, the advisory committee considered the foliowing: (
+, « Workload indicators support the court’s request for a new judgeship.
+e The court has an active coordination program, particularly felony sentencing.
+e The court’s case management practices are innovative, and indicate the 4
+court is using best practices and “doing the right things right.”
+Recommendation
+Approve the conversion of the court's commissioner to 1.0 full-time judgeship. |
+Appeal :
+The court did not appeal the committee’s recommendation. :
+eg tte er
+6/15/95 4
+
+[Page 27]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 17
+ee ae nen aaron re ie
+AMADOR COUNTY
+Amador County County Superior and Justice Courts
+Summary of Request
+ers0re4 8 of 6/30/94 Positions by Type
+Ree rece eee ‘Commissioners & | Judges | Commis-
+The court is requesting an additional commissioner to be used jointly by both
+courts, or to be shared with a neighboring county (i.e., Calaveras). (It should
+be noted that the Calaveras court has not requested a commissioner.) The
+court has indicated that the county is unwilling to fund a new commissioner and
+is, therefore, requesting state funding for the position.
+Judiciat Needs Evaluation ;
+
+. In evaluating Amador County Superior and Justice Court's request for 1.0 new
+commissioner, (.50 of which might be shared with a neighboring county), the
+advisory committee considered the foliowing
+* The advisory committee's policy is not to recommend partial subordinate
+
+judicial positions.
+Recommendation :
+Do not approve the Amador County Superior and Justice Court's request for 1.0
+new commissioner.
+Appeal
+The court did not appeal the committee’s recommendation.
+8/15/95
+
+[Page 28]
+~ REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 18 |
+aE
+BUTTE COUNTY i
+Butte County Superior Court
+Summary of Request :
+6/30/B4 es of 6/30/54 Positions by Type
+is ARES OSes oe Commissioners & ) Judges | Commis- |
+ee ee | Referees sionens
+The court is requesting 2.0 new judgeships. The court's calendar is set at 1
+8:00 a.m., and settlement conferences are scheduled at 5:00 p.m. Therefore,
+each day is in excess of eight hours. All judges handle ali types of cases in
+accordance with yearly assignments and as necessary to cover vacation, sick
+leave, and challenges. :
+Judicial Needs Evaluation i
+In evaluating the Butte County Superior Court's request for 2.0 new judgeships, :
+the advisory committee considered the following: |
+« Workload indicators do not appear to support the court's request for new
+judgeships. {
+* Judiciat position equivalents indicate the court is using .60 judicial positions
+above that authorized by statute.
+«The court is in the process of administratively coordinating. It is too soon to
+assess the affect of coordination on the court’s judgeship needs.
+«The report did not provide sufficient information to clearly demonstrate a
+critical need beyond the advisory committee's recommendation.
+» The report did not adequately indicate the adverse consequences to the 2
+court of not adding a judgeship.
+Recommendation
+Do not approve the Butte County Superior Court's request for 2.0 new
+judgeships.
+Appeal
+The court appealed the committee's recommendation of no new judgeships. In Hl
+evaluating the court’s appeal, the committee considered the items listed above.
+The committee determined that the additional information provided by the court i
+demonstrated a clear and critical need for an additional judgeship. The i
+committee’s recommendation is to approve 1.0 new judgeship for the court.
+:
+6/48/95
+
+[Page 29]
+. REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 19
+sth) tnt 3.2 oe Chee me
+
+CONTRA COSTA COUNTY
+
+Contra Costa County Superior Court
+
+Summary of Request
+G3084 es of 6/30/04 Positions by Type
+
+OER gaa SEO ay SR dudges Commissioners &
+LO
+
+The court is requesting 2.0 new judgeships. For the past several years the
+
+court has operated the Trials On Time (TOT) Program. One to two civil cases of
+
+five days or less are scheduled for trial per month with a date certain before a
+
+stipulated pro tem judge. Last year 12 cases were resolved in this manner,
+
+utilizing approximately 50 days of pro bono judicial assistance. The court
+employs an attorney full-time who is designated as a Discovery Referee. This
+attorney presides over a daily calendar hearing discovery motions on all civil
+cases. This practice has been in effect for seven years.
+
+Judicial Needs Evaluation
+
+In evaluating the Contra Costa County Superior Court's request for 2.0 new
+
+judgeships, the advisory committee considered the following:
+
+« Workload indicators support the court's request for new judgeships.
+
+« Judicial position equivalents indicate the court is using 4.2 judicial positions
+above that authorized by statute.
+
+« The court has a coordination program with three municipal courts whereby
+the municipal court judges sit as superior court trial judges and superior
+court judges handle the early disposition program in the municipal court.
+
+Recommendation
+
+Approve the creation of 2.0 new judgeships for the Contra Costa County
+
+Superior Court.
+
+Appeal
+
+The court filed an appeal that the committee reevaluate its request for 4.0
+
+judgeships. In evaluating the court's appeal, the committee considered the
+
+items listed above. The committee determined that the additional information
+provided by the court did not demonstrate a clear and critical need for judicial
+positions beyond that already approved. The committee recommendation is for
+no additional judgeships beyond the 2.0 already approved
+
+6/15/95
+
+[Page 30]
+* REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 20
+DEL NORTE COUNTY i
+Del Norte County Superior Court
+Summary of Request
+6730/84 es of 6/30/94 Positions by Type i
+oe SS ST Judges Commissioners & | Judges | Commis- { Referees
+Judiciat Needs Evaluation
+In reviewing the Del Norte County Superior Court’s request for 1.0 new
+judgeship, the advisory committee considered the following: :
+« Workload indicators do not appear to support the court's request, particularly
+when compared to other courts of similar size.
+. « The superior court has cross-assignments with the justice court. E
+- « The report did not provide sufficient information to clearly demonstrate a :
+critical need for new judgeships i
+e The report did not adequately indicate the adverse consequences to the :
+court of not adding a judgeship.
+Recommendation
+Do not approve Del Norte County Superior Court's request for 1.0 new \
+judgeship. :
+Appeal i
+* The court did not appeal the committee's recommendation. :
+Bt |
+6/15/95
+
+[Page 31]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 21
+Poe Dt A cee aM emer
+
+EL DORADO COUNTY
+
+El Dorado County Municipa! Court
+
+Summary of Request
+ers0784 as of 530/04 Positions by Type
+
+a ae | Referees: seners:
+
+Judicial Needs Evaluation :
+
+in evaluating the El Dorado County Municipal Court's request for 1.0 judge and
+
+4.0 commissioner, the advisory committee considered the following:
+
+e There does not appear to be any coordination between the superior and
+municipal court.
+
+* The report did not provide sufficient information to clearly demonstrate a
+critical need beyond the advisory committee's recommendation.
+
+e The report did not adequately indicate the adverse consequences to the
+court of not adding a judgeship.
+
+Recommendation
+
+Do not approve the El Dorado County Municipal Court's request for 1.0 new
+
+judgeship and 1.0 new commissioner.
+
+Appeal
+
+The court did not appeal the committee’s recommendation.
+
+ec i ie mt ern
+
+6/15/95
+
+[Page 32]
+F REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 22
+EL DORADO COUNTY
+£} Dorado County Superior Court 4
+Summary of Request
+6/3084 as of 6/30/94 Positions by Type
+Zz oo | ‘Commissioners & | Judges ‘Commis- |
+Pee ee Referees tsioners
+The court is requesting conversion of 1.7 commissioners to 2.0 new judgeships.
+The court uses pro tems at the Placerville branch to hear ail fast-track status |
+conferences. In addition, pro tem judges conduct voluntary settlement
+conferences in those personal injury cases where parties have agreed to
+participate in the pilot alternative dispute resolution program.
+The court has applied to the board of supervisors for an additional .30
+commissioner for fiscal year 1994-95. This increase was approved by the Trial
+6 Court Budget Commission.
+Judicial Needs Evaluation i
+in evaluating the El Dorado County Superior Court's request for conversion of
+4.7 commissioners to 2.0 judgeships, the advisory committee considered the
+following:
+« There does not appear to be any coordination between the superior and
+municipal court.
+« The report did not provide sufficient information to clearly demonstrate a
+critical need beyond the advisory committee’s recommendation.
+« The report did not adequately indicate the adverse consequences to the
+court of not adding a judgeship.
+Recommendation
+Do not approve the E! Dorado County Superior Court’s request to convert 1.7 |
+commissioners to 2.0 new jucgeships.
+Appeal
+The court appealed the committee's recommendation for no new judgeships. in :
+evaluating the court's appeal, the committee considered the items listed above. if
+The committee determined that the additional information provided by the court
+did not demonstrate a clear and critical need for an additional judgeship. The
+committee's recommendation is for no new judgeships. i
+a i
+6/15/95 : :
+
+[Page 33]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 23
+Sedan chet teh a
+FRESNO COUNTY
+Fresno County Superior Court
+Summary of Request
+63084 as of 6/30/04 Positions by Type
+ec ae eee | dudges Commissioners & | Judges | Commis- | Referees
+a
+Judicial Needs Evaluation
+In evaluating the Fresno County Superior Court’s request for 5.0 judgeship and
+4.0 referee, the Judgeship Needs Advisory Committee considered the following:
+e Workload indicators do not appear to support the court's request for new
+judicial positions.
++ «The court's judicial position equivalent is consistent with its authorized
+judicial positions.
+e The report did not provide sufficient information to clearly demonstrate a
+critical need beyond the advisory committee's recommendation.
+* The report did not adequately indicate the adverse consequences to the
+. court of not adding a judgeship.
+Recommendation
+z Do not approve the Fresno County Superior Court's request for 5.0 new
+judgeships and 1.0 new referee.
+Appeal
+The court appealed the committee’s recommendation for no new judgeships
+and no new referee. in reviewing the court's appeal, the committee considered
+the items listed above. The committee determined that while the additional
+information provided by the court was significantly different, the court did not
+demonstrate a clear and critical need for additional judicial positions. The
+committee’s recommendation is for no new judgeships.
+ere
+8/95/95
+
+[Page 34]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 24 —
+ih Dec ch Rh cherie ae ee oe
+Consolidated Fresno Municipal Court f
+Summary of Request ‘
+604 9s of 6/30/94 Positions by Type
+PARCCRU ee §=—— Judges Commissioners & | vudges | Commis- | Referees :
+ee oe | Referees tioners :
+The court uses .14 pro tems approximately two momings per week, 10 cases ‘
+per session in small claims. Pro tems also cover some traffic assignments.
+Judicial Needs Evaluation
+in reviewing the Consolidated Fresno Municipal Court's request for 4.0 : q
+judgeships, the advisory committee considered the following:
+e Workload indicators do not appear to support the court’s request for new }
+judgeships.
+© There is no apparent coordination with the Fresno County Superior Court. ,
+« The judicial position equivalent is consistent with the authorized judicial :
+positions.
+e The report did not provide sufficient information to clearly demonstrate a i
+critical need beyond the advisory committee's recommendation. :
+« The report did not adequately indicate the adverse consequences to the ‘
+court of not adding a judgeship. ;
+Recommendation :
+Do not approve the Consolidated Fresno Municipal Court’s request for 4.0 new
+judgeships.
+Appeal
+The court did not appeal the committee’s recommendation. The committee
+considered the appeal of the Fresno County Superior Court which was filed
+jointly with this court and denied the appeal.
+ENED oy
+6/15/95
+
+[Page 35]
+» REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 25
+HUMBOLDT COUNTY
+Humboidt County Superior Court
+Summary of Request
+‘Judicial Postion Equivaient as of ‘Authorized Judicial Posttions by Type Number of Requested Judicial
+6730/04 as of 6/30/04 Positions by Type
+ne pee SE SS Commissioners & | Judges | Commis-
+SERSREE TSA Referees sioners
+The court does not use temporary or pro tem judges.
+Judicial Needs Evaluation
+in reviewing the Humboldt County Superior Court's request for 1.0 new .
+judgeship, the advisory committee considered the following:
+« Workload indicators do not appear to support the court's request fora new
+, judgeship.
+e There is no apparent coordination with another court.
+e The court's judicial position equivalent is consistent with the authorized
+judicial positions.
+e The report did not provide sufficient information to clearly demonstrate a
+critical need beyond the advisory committee's recommendation,
+* ‘The report did not adequately indicate the adverse consequences to the
+court of not adding a judgeship.
+Recommendation
+Do not approve the Humboldt County Superior Court's request for 1.0 new
+judgeship.
+Appeal
+‘The court appealed the commitiee’s recommendation of no new judgeships. in
+evaluating the court's appeal, the committee considered the items listed above.
+The committee determined that the additional information provided by the court
+did not demonstrate a clear and critical need for a new judgeship. The
+committee's recommendation is for no new judgeships.
+ne enn
+6/15/95
+
+[Page 36]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 26 ;
+IMPERIAL COUNTY : ,
+Imperial! County Superior and Municipal Courts |
+Summary of Request /
+
+er301e4 es of 6/3004 Positions by Type :
+ce ister erie Judges ‘Commissioners & Commis. | Referees i
+Pa ee ct ee | Referees a Sem
+LO
+The court has a limited pro tem judges program that accounts for 60 to 70 hours
+ayear. Referees are used 3/4 of the time in small claims and traffic.
+Judicial Needs Evaluation |
+in reviewing the Imperial County Superior and Municipal Court's request for 1.0
+new judgeship each, the advisory committee considered the foliowing
+* * Workload indicators support the courts’ request for new judgeships.
+» The courts have limited coordination. :
+¢ The courts judicial position equivalents support the request for new :
+judgeships.
+Recommendation
+Approve the creation of 1.0 new judgeship for the Imperial County Superior
+Court.
+Approve the creation of 1.0 new judgeship for the Imperial County Municipai
+Court.
+Appeal
+Both courts filed appeals to solidify their positions in the ranking. However, .
+since the total number of judgeships approved due to the appeals did not
+exceed the preliminary recommendation of 61 new judgeships, and because the
+procedure for ranking would take place after the meeting, the advisory :
+committee took no action on courts’ requests for consideration of their position
+in the ranking schedule.
+i
+6/15/95 :
+
+[Page 37]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 27
+PO ech eh eae cL ne
+KERNCOUNTY
+Kem County Superior Court
+Summary of Request
+‘Jodicial Position Equivalent as of ‘Authorized Judicial Positions by Type Number of Requested Judicial
+6/30/04 18s of 6/30/04 Positions by Type
+ea ee Judges Commissioners & | Judges | Gommis-
+ee ee ee | Referoes sioners
+‘a ees ee ee
+The court uses a pro tem in family law who does 1,500 cases per year. There is
+also minimal use of pro tems in the juvenile department.
+Judicial Needs Evaluation
+In evaluating Kem County Superior Court's request for 1.0 new judgeship, the
+advisory committee considered the following:
+F « Workload indicators support the court’s request for a new judgeship.
+« Judicial coordination with the municipal courts appears to be nonexistent.
+The court’s judicial need, specifically in criminal, might be reduced if there
+was judicial coordination.
+« The report did not provide sufficient information to clearly demonstrate a
+critical need beyond the advisory committee’s recommendation.
+* The report did not adequately indicate the adverse consequences to the
+court of not adding a judgeship.
+Recommendation
+Do not approve the Kern County Superior Court’s request for 1.0 new
+judgeship.
+Appeal
+The court filed an appeal to the committee's recommendation for no new
+judgeships. in evaluating the court's appeal, the committee considered the
+items listed above. The committee determined that the additional information
+provided by the court did not demonstrate a clear and critical need for an
+additional judgeship. The committee's recommendation is for no new
+judgeships.
+8/15/95
+
+[Page 38]
+£ REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 28
+East Kem Municipal Court ¢
+Summary of Request
+|
+30/84 ws of 6/30/94 Positions by Type
+ea oe aan Commissioners & | Judges | Commis- | Referees .
+Evaluation of Judgeship Needs Request :
+In evaluating the East Kern Municipal Court's request for 4.0 municipal court
+judge and 3.0 superior court judges, the advisory committee considered the E
+following:
+* Workload indicators do not appear to support the court's request for new
+judgeships. :
+e The municipal court is requesting 3.0 superior court judgeships to handle
+4 family law matters at a branch court. The superior court did not mention this :
+4 in its report. The advisory committee cannot recommend approval of the
+request as this appears to be a judicial coordination issue to be resolved by
+the East Kem Municipal Court and the Kem County Superior Court.
+« The court's judicial positions equivalent is consistent with its authorized
+judicial positions.
+« The report did not adequately indicate the adverse consequences to the
+court of not adding a judgeship.
+Recommendation
+Do nat approve the East Kern Municipal Court's request for 1.0 new municipal |
+court judge and 3.0 new superior court judges. i
+Appeal /
+The court did not appeal the committee’s recommendation.
+oe
+6/15/95
+
+[Page 39]
+° REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 29
+
+North Kem Municipal Court
+
+Summary of Request
+
+@30/84 as of 6/30/04 Positions by Type
+eee | Commasemern S| Hesoes a al
+RS, OG Reteres severe
+A
+
+Judicial Needs Evatuation
+
+In evaluating the North Kern Municipal Court's request for 1.0 new judgeship
+
+and 1.0 new commissioner, the advisory committee considered the following:
+
+« Workload indicators support the court's request for a new judgeship.
+
+« Judicial position equivalents indicate that the court is using .70 judicial
+
+position above that authorized by statute.
+- Recommendation
+
+Approve the creation of 1.0 new judgeship for the North Kem Municipal Court.
+Do not approve the court's request for 4.0 new commissioner.
+
+Appeal
+
+The court did not appeal the committee's recommendation
+
+nero
+
+6/15/95
+
+[Page 40]
+“s REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 30 :
+South Kern Municipal Court
+Summary of Request ;
+|
+Snore as of 6/30/96 Posttions by Type
+eee | = (Judges ‘Commissioners & | Judges | Commis- | :
+abate USSSA fee Referees sioners i
+ee
+Judicial Needs Evaluation
+In evaluating the South Kern Municipal Court’s request for 1.0 new judgeship,
+the advisory committee considered the following: }
+e Workload indicators support the court’s request for a new judgeship.
+e Judicial position equivalents indicate that the court is using .50 judicial |
+positions above that authorized by statute.
+e The court does not to appear to be judicially coordinated. However, based
+. upon workload statistics and information provided in the qualitative report,
+the request for 1.0 new judgeship is justified. :
+Recommendation
+Approve the creation of 1.0 new judgeship for the South Kern Municipa! Court.
+Appeal
+. The court did not appeal the committee’s recommendation.
+6/15/95 :
+
+[Page 41]
+© REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 31
+KINGS COUNTY
+Kings County Consolidated Courts
+Summary of Request
+8/30/04 as of 6/30/04 Positions oy Type
+REESE PT | Sudges «| Commissioners & | Judges | Commis |e |
+SEERA SE OU Referees sioners
+Judicial Needs Evaluation
+In evaluating the Kings County Consolidated Court's request for reclassification
+of 1.0 Family Commissioner to 1.0 County Commissioner, the advisory
+committee considered the foliowing:
+«This is beyond the scope of the advisory committee’s authority. However,
+based upon the court’s workload indicators, judicial position equivalent, and
+‘ use of coordination, the committee believes the request to be justified.
+Recommendation
+The Judgeship Needs Advisory Committee supports the Kings County
+Consolidated Court's request for reclassification of 1.0 Family Commissioner to
+4.0 County Commissioner.
+Appeal
+The court did not appeal the committee's recommendation.
+CI
+6/18/95
+
+[Page 42]
+> REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 32
+LASSEN COUNTY
+Lassen County Courts i
+Summary of Request
+6/30/94 as of 6/30/94 Positions by Type
+<2 RE Oa Commissioners & | Judges | Commis-
+aie | Referees toners
+The court does not have a pro tem judge program, nor do they use referees. .
+Judicial Needs Evaluation :
+In evaluating the Lassen County Court's request for 1.0 new judgeship, the i
+advisory committee considered the following:
+«© Workload indicators do not appear to support the court’s request for a new :
+é judgeship.
+« The Lassen superior and municipal courts are judicially coordinated. 7
+e Judicial position equivalents are consistent with the court's authorized :
+judicial positions.
+e The court’s request is based, in part, upon anticipated increase in workload :
+when a new prison opens in the county in Spring 1995. This is a projected A
+rather than current need. .
+i e The report did not adequately indicate the adverse consequences to the |
+‘ court of not adding a judgeship.
+Recommendation
+, Do not approve the Lassen County Court's request for 1.0 new judgeship. t
+Appeal
+The courts did not appeal the committee's recommendation. !
+i
+6/15/95 i
+
+[Page 43]
+= REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 33
+
+LOS ANGELES COUNTY
+
+Administratively Unified Courts of Los Angeles County:
+
+Los Angeles County Superior Court
+
+Summary of Request
+6/30/84 as of £/30/04 Positions by Type
+
+RR | tees | Commissioners | duges Eid
+ee ae Referees
+Po eo eee
+
+Judicial Needs Evaiuation
+
+In evaluating the Los Angeles County Superior Court’s request for 30.0 new
+
+Judgeships the advisory committee considered the following:
+
+‘ » The court indicates its request is based, in part, upon the estimated impact
+of “three strikes”, which is a projected rather than a current need.
+
+e Workload indicators support the court’s request for new judgeships,
+particularly as criminal filings are impacting civil caseload.
+
+« The court's level of judicial coordination is unclear, but it appears that judicial
+coordination with the municipal courts could reduce the court's judgeship
+need.
+
+« Judicial position equivalents indicate that the court is using 30.1 judicial
+positions above that authorized by statute. However, this does not include
+the court's 14.0 part-time referees.
+
+e The report did not provide sufficient information to clearly demonstrate a
+critical need beyond the advisory committee's recommendation.
+
+Recommendation
+
+Approve the creation of 10.0 new judgeships for the Los Angeles County
+
+Superior Court.
+
+Appeal
+
+The court appealed that the committee reevaluate its request for 30.0 new
+
+judgeships. In evaluating the court's appeal, the committee considered the
+
+items listed above. The committee determined that the additional information
+provided by the court did not demonstrate a clear and critical need for new
+judgeships beyond those already approved. The committee’s recommendation
+is not to approve any new judgeships beyond the 10.0 already approved.
+ee
+
+6/15/95
+
+[Page 44]
+= REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 34
+ahh tt rR
+Inglewood Municipal Court
+Summary of Request 7
+‘Aidhorized Judicial Positions by Type ‘Number of Requested Judicial
+6730/04 . as of 6/30/04 Posttions by Type
+eo) EES eases ae Commissioners & | Judges | Commis-
+a
+The court uses pro tem judges to handle small claims trials. :
+Judicial Needs Evaluation :
+In evaluating the Inglewood Municipal Court’s request for 2.0 new judgeships,
+the advisory committee considered the following: :
+e Workload indicators do not appear to support the court’s request for new :
+judgeships. :
+‘ « Judicial position equivalents are consistent with authorized judiciat positions. /
+* The report did not adequately indicate the adverse consequences to the :
+court of not adding a judgeship. ‘
+Recommendation /
+Do not approve the Inglewood Municipal Court's request for 2.0 new judgeships.
+Appeal
+The court did not appeal the committee's recommendation. :
+a .
+6/15/95 :
+
+[Page 45]
+= REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 35
+Malibu Municipal Court
+Summary of Request
+
+8/30/04 es of 6/20/04 Postions by Type
+
+Judicial Needs Evaluation
+in evaiuating the Malibu Municipal Court's request for conversion of 1.0
+commissioner to 1.0 full-time judgeship, the advisory committee considered the
+following:
+« Judicial position equivalents are consistent with authorized judicial positions.
+e Extent of judicial coordination is unclear. More information is needed
+
+Ol regarding coordination to evaluate the court's request.
+Recommendation
+The Judgeship Needs Advisory Committee has no recommendation regarding
+Malibu Municipal Cour''s request for conversion of 1.0 commissioner to a full-
+time judge at this time, pending additional information from the court regarding
+the extent of its judicial coordination.
+Appeal
+The court appealed the committee's recommendation not to approve conversion
+of a temporary position to an authorized commissioner. The committee
+reaffirmed its original decision not to recommend conversion.
+6/15/95
+
+[Page 46]
+_ REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 36
+ce tc Mk eee aia SS SEE
+Non-Unified Courts:
+Beverly Hills Municipal Court
+Summary of Request
+6730104 ts of 6/30/94 Positions by Type '
+CE Re gre pan cree Judges Commissioners & | Judges Referees
+ee
+Judicial Needs Evaluation
+in evaluating the Beverly Hills Municipal Court's request for 1.0 new i
+commissioner, the advisory committee considered the following: i
+« Workload indicators do not appear to support the court's request for a new
+judicial position. ‘
+: « Judicial position equivalents have declined from 5.8 in 1990 to 5.2 in 1994.
+© The court is judicially coordinated by way of cross-assignment with superior :
+court. :
+« The report did not provide sufficient information to clearly demonstrate a
+critical need beyond the advisory committee's recommendation. i
+e The report did not adequately indicate the adverse consequences to the
+court of not adding a judgeship. |
+i
+Recommendation /
+Do not approve the Beverly Hills Municipal Court’s request for 1.0 new
+commissioner.
+Appeal
+The court did not appeal the committee’s recommendation.
+een
+6/15/95
+
+[Page 47]
+* REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 37
+Ftd eae re Sr
+Citrus Municipal Court
+Summary of Request
+Judicial Position Equivalent es of Authorized Jusicial Positions by Type Number of Requested Judicial
+60/94 es of 6/30/84 Positions by Type
+eh, ERIC Loa Judges Commissioners & | Judges | Commis- “|
+Ee Relwrees alonare
+a
+Judicial Needs Evaluation
+In evaluating the Citrus Municipal Court’s request for 2.0 new judgeships, the
+advisory committee considered the following:
+« Workload indicators support the courts request for new judgeships.
+e Judicial position equivalents indicate the court is using 2.2 judicial positions
+above that authorized by statute. .
+: Recommendation
+Approve the creation of 1.0 new judgeship for the Citrus Municipal Court.
+Appeal
+The court filed an appeal to the committee requesting a reevaluation of the
+court’s request for 2.0 new judgeships. In evaluating the court's appeal, the
+committee considered the items listed above. The committee determined that
+the additional information provided by the court did not demonstrate a clear and
+critical need for an additional judgeship beyond that already approved. The
+committee’s recommendation is for no additional judgeships beyond the 1.0
+already approved.
+ee
+6/15/95
+
+[Page 48]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 38
+chsh ihe il iia ein ca em ec ‘
+Glendale Municipal Court
+Summary of Request
+Judicial Position Equivalent as of ‘Ruthorzed Judicial Postions by Type Number of Requested Judicial :
+630194 ‘ns of 6/30/94 Positions by Type
+wee = ne Commissioners & [ Judges | Commis- a
+The court uses pro tems extensively for entire small claims calendars and in.
+traffic to cover commissioner's vacations.
+Judicial Needs Evatuation
+in evaluating the Glendale Municipal Court's request for 1.0 new judgeship, the :
+advisory committee considered the following:
+; e Judicial! position equivalents are consistent with authorized judicial positions. i
+5 * Workload indicators do not appear to support the need for a new judgeship. :
+e The report did not adequately indicate the adverse consequences to the i
+court of not adding a judgeship. i
+Recommendation :
+Do not approve the Glendale Municipal Court's request for 1.0 new judgeship
+Appeal
+The court did not appeal the committee’s recommendation. i
+i
+6/15/95
+
+[Page 49]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 39
+Eastem Unified Courts:
+Whittier Municipal Court
+Summary of Request
+Judicial Position Equivalent as of ‘Authorized Judicial Positions by Type Number of Requested Judicial
+630/94 as of 6/30/94 Positions by Type
+RR ene] osees | Commanonersa Reierees
+UF RRS oe Referees
+The court does not have a pro tem program.
+Judicial Needs Evaluation
+In evaluating Whittier Municipal Court's request for conversion of 2.0
+commissioners to full-time judgeships, the advisory committee considered the
+following:
+. e Workload indicators do not appear to support the court’s request for new
+judgeships. .
+» Judicial position equivalent is consistent with authorized judicial positions.
+* The report did not provide sufficient information to clearly demonstrate a
+critical need for new judgeships
+* The report did not adequately indicate the adverse consequences to the
+court of not adding new judgeships.
+Recommendation
+Do not approve the Whittier Municipal Court’s request for conversian of 2.0
+commissioners to 2.0 new judgeships.
+Appeal
+The court did not appeal the committee’s recommendation.
+6/15/95
+
+[Page 50]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 40
+MADERA COUNTY :
+Madera County Superior Court é
+Summary of Request i
+B30/84 es of 6/30/54 Positions by Type
++ euuae gee aps oe ents eee GA ‘Judges ‘Commissioners & | Judges ‘Commis- a
+Judicial Needs Evaluation :
+in evaluating the Madera County Superior Court's request for 1.0 new ‘
+commissioner, the advisory committee considered the following: H
+e Judicial position equivalents are consistent with authorized judicial positions.
+r e Lack of information regarding judicial coordination. !
+_ * The report did not provide sufficient information to clearly demonstrate a
+critical need for new judgeships. H
+: e@ The report did not adequately indicate the adverse consequences to the
+court of not adding a judgeship :
+Recommendation
+Do not approve the Madera County Superior Court's request for 1.0 new i
+commissioner.
+Appeal
+The court did not appeal the committee’s recommendation.
+6/15/95
+
+[Page 51]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 44
+MENDOCINO COUNTY
+Mendocino County Unified Courts
+Summary of Request
+e304 ‘as of 6/30/94 Positions by Type
+1 gt URE OE Judges Commissioners & { Judges
+a
+The court uses pro tem judges on civil settlement conferences. They make
+occasional use of masters, and assigned judges are used about .50 annually.
+Judicial Needs Evaluation
+In evaluating the Mendocino County Unified Court's request for 1.0 new superior
+court judgeship, the advisory committee considered the following:
+« Proposition 191 resulted in the court's six justice courts becoming municipal
+courts. It is unclear how this impacts the superior court’s judgeship needs.
+Recommendation
+Dot not approve the Mendocino County Unified Court’s request for 1.0 new
+superior court judgeship.
+. Appeal
+The courts did not appeal the committee's recommendation.
+6/15/95
+
+[Page 52]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED _ PAGE 42
+MERCED COUNTY :
+Merced County Superior Court
+Summary of Request :
+|
+620/94 ws of 6/30/84 Positions by Type
+Judicial Needs Evaluation
+In evaluating the Merced County Superior Court's request for 41.0 new judgeship
+and 1.0 new commissioner, the advisory committee considered the following:
+e The court has no judicial coordination program.
+© Judicial position equivalent is consistent with authorized judicial positions
+. © The report did not provide sufficient information to clearly demonstrate a ‘
+« critical need beyond the advisory committee's recommendation.
+« The report did not adequately indicate the adverse consequences to the f
+court of not adding a judgeship.
+Recommendation :
+Do not approve the Merced County Superior Court's request for 1.0 new
+judgeship and 1.0 new commissioner.
+Appeal /
+The court appealed the committee's recommendation for no new judgeships
+and no new commissioner. In evaluating the court's appeal, the committee i
+considered the items listed above. The committee determined that the }
+additional information provided by the court did not demonstrate a clear and
+critical need for new judicial positions. The committee’s recommendation is for
+no new judicial positions. :
+nce TE
+6/18/95
+
+[Page 53]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 43
+
+Bnei! le apc aetna
+ORANGE COUNTY
+Orange County Superior Court
+Summary of Request
+
+8/30/04 as of 6/30/04 Posttions by Type
+ewe er | Judges Commissioners & | Judges | Commis-
+Tap PLS URGES | Referees sioners:
+
+Le DE 2
+The court uses 4 pro tems, and 7.5 retired judges. Since 1992 retired judge use
+has been approximately 7.5 full-time equivalents per month.
+Judicial Needs Evaluation
+In evaluating the Orange County Superior Court’s request for 16.0 new
+judgeships, the advisory committee considered the following:
+
+: « Workload indicators support the court's request for new judgeships
+« Judicial position equivalents indicate the court is using 10.4 judicial positions
+above that authorized by statute.
+
+* The court has a fully consolidated criminal calendar.
+Recommendation
+Approve the creation of 7.0 new judgeships for the Orange County Superior
+Court.
+Appeal
+The court did not appeal the committee’s recommendation.
+EEO
+6/15/95
+
+[Page 54]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 46 :
+oa ee a mC a
+PLACER COUNTY i
+Placer County Superior Court :
+Summary of the Request :
+|
+es0red 8s of 6/30/06 Positions by Type :
+meee Ree en Referees overs
+| SO, LT
+The court has a pro tem judges program which is used for settlement
+conferences, small claims, long cause trials, first case management i
+conferences, and juvenile and probate calendars on occasion. The court's
+report does not indicate the number of days of assistance provided by the pro i
+tems. The pro tem judges hear 72 percent of the mandatory settlement i
+conferences. The court received a commissioner in April 1992 and another one
+in January 1994. - :
+= i
+z
+c Judicial Needs Evaluation ‘
+{n evaluating Placer County Superior Court's request for a new judgeship, the
+advisory committee considered the following:
+e Workload indicators support the court's request for a new judgeship.
+e Judicial position equivalents indicate that the court is using .70 judicial :
+positions above that authorized by statute
+« The court is currently in the process of consolidating administratively with the
+municipal court. A single presiding judge assigns civil and criminal trials out
+* to municipal and superior court judges.
+Recommendation ‘
+Approve the creation of 1.0 new judgeship for the Placer County Superior Court.
+Appeal i
+The court did not appeal the committee's recommendation.
+6/15/95
+
+[Page 55]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 45
+4 $$$ $$
+
+PLACER COUNTY
+
+Placer County Municipal Court
+
+Summary of Request
+630/94 as of 6/30/04 Posltions by Type
+
+re ee edges | Communenen | duages | Commie
+oes Oa Referees sioners
+
+The court receives assistance from pro tems. Their pro tems provide an
+
+equivalent of 75 days, which is about 30 percent of the workload time.
+
+Judicial Needs Evaiuation
+
+In evaluating the Piacer County Municipal Court's request for a new judgeship,
+
+the advisory committee considered the following:
+
+5 e Workload indicators do not support the court's request, as two of the court's
+° branches are expected to be closed and these judges will be re-assigned to
+the central location in Auburn.
+
+e The court is consolidating administratively with the superior court. One
+presiding judge assigns civil and criminal cases for trial to municipal and
+superior court judges
+
+* The cours judicial position equivalent is consistent with authorized judicial
+positions.
+
+¢ The report did not provide sufficient information to clearly demonstrate a
+critical need beyond the advisory committee's recommendation.
+
+Recommendation
+
+Do not approve the Placer County Municipal Court's request for 1.0 new
+
+judgeship.
+
+Appeal
+
+The court did not appeal the committee's recommendation.
+
+te AS arent
+
+8/15/95
+
+[Page 56]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 46 :
+PLUMAS COUNTY |
+Plumas Justice Court
+Summary of Request
+Judicial Position Equivalent as of ‘Authorized Judicial Postions by Type Number of Requested Judicial
+6/30/84 as of 6/30/04 Positions by Type
+BL Se eee ee | Referees sioners
+The court is requesting that their judge, who is a part of the certified justice court i
+judge program, be made a full-time judge. :
+Judicial Needs Evaluation |
+« The Administrative Office of the Courts, Assignments Unit, has responded to
+the court's request for an increase in home court workload. j
+‘ i
+Recommendation i
+None. '
+Appeal
+The court did not appeal the committee’s recommendation.
+6/45/95
+
+[Page 57]
+- REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 47
+cleat ee RR
+RIVERSIDE COUNTY
+
+Consolidated Courts of Riverside County
+
+Summary of Request
+‘6730/04 8s of 6/30/04 Positions by Type
+
+Ss a ea bic ne Sosa Referees
+
+The court makes extensive use of pro tems in family law, civil, and juvenile
+
+ereas.
+
+Judicial Needs Evaluation
+
+In evaluating the Consolidated Courts of Riverside County's request for 10.0
+
+. superior court judges and 8.0 municipal court judges, the advisory committee
+considered the following:
+
+* Workload indicators support the court's request for additional superior court
+judges, but do not support the request for new municipal court judges.
+
+e The superior and municipal courts are judicially coordinated.
+
+» The court has been very innovative with their case management procedures
+and technology. There does not appear to be anything the committee could
+recommend to the court to help it meet the case processing time standards
+in civil other than to approve new judgeships.
+
+Recommendation
+
+Approve the creation of 5.0 new superior court judgeships for the Consolidated
+
+Courts of Riverside County.
+
+Do not approve the court's request for 8.0 new municipal court judgeships.
+
+Appeal
+
+The court filed an appeal to solidify its position in the ranking. However, since
+
+the total number of judgeships approved due to the appeals does not exceed
+
+the preliminary recommendation of 61 new judgeships, and because the
+
+procedure for ranking wouid take place after the meeting, the advisory
+
+committee took no action regarding courts’ requests for consideration of their
+position in the ranking schedule.
+. a
+ee
+8/15/95
+
+[Page 58]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 48 i
+Paha SR cl a ia hearer ease eae
+Three Lakes Municipal Court H
+Summary of Request f
+|
+e20/04 as of 6/30/04 Positions by Type
+Po SES ee Soi Une Judges. Commissioners & | Judges | oes | |
+Judicial Needs Evaluation
+In evaluation Three Lakes Municipal Court’s request for 2.0 new judgeships, the
+advisory committee considered the following: .
+* Workload indicators do not support the court's request for new judgeships. ;
+e Judicial position equivalents indicate the court is using 1.4 judicial positions
+above that authorized by statute.
+a e The court does not appear to be judicially coordinated with any other court in :
+the county. its need for judges might be reduced if it were to coordinate with
+other Riverside County courts. !
+» The report did not provide sufficient information to clearly demonstrate a
+critical need beyond the advisory committee’s recommendation. i
+« The report did not adequately indicate the adverse consequences to the :
+court of not adding a judgeship.
+Recommendation .
+The Judgeship Needs Advisory Committee does not recommend approval of the :
+Three Lakes Municipal Court's request for 2.0 new judgeships
+Appeal
+The court appealed the committee’s recommendation for no new judgeships. In t
+evaluating the court's appeal, the committee considered the items listed above.
+The committee determined that the additional information provided by the court
+did not demonstrate a clear and critical need for additional judgeships. The
+committee’s recommendation is for no new judgeships. :
+ee :
+6/15/95
+
+[Page 59]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 49
+A A Ne ee NR EN ch
+SACRAMENTO COUNTY ;
+Sacramento County Superior And Municipal Courts
+Summary of Request
+6730/84 28 of 6/30/64 Positions by Type
+Renee ere gore | Judges Commissioners & | Judges Referees
+a Referees
+Ee ee
+The courts use 14.2 equivalent pro tems. Their assigned judge program is fairly
+heavy. They have a mandatory arbitration program using assistance from a
+substantial list of attorneys that they indicate is the equivalent of about 9.0
+judicial officers.
+Judicial Needs Evaluation
+In evaluating Sacramento County Superior and Municipal Court's request for 8.0
+; judges, the advisory committee considered the following:
+« Workload indicators support a request for additional superior court
+judgeships, but do not support additional municipal court judges.
+* Judicial position equivalent indicate the court is using 8.4 judicial positions
+above that authorized by statute.
+e The superior and municipal court are judicially coordinated,
+. Recommendation
+Approve the creation of 5.0 new superior court judgeships for the Sacramento
+County Superior and Municipal Courts
+Appeal
+The courts appealed the recommendation of the committee requesting a
+reevaluation of its request for 8.0 new judgeships. In evaluating the courts’
+appeal, the committee considered the items listed above, The committee
+determined that the additional information provided by the courts did not
+demonstrate a clear and critical need for additional judgeships beyond that
+number already approved. The committee's recommendation is for no
+additional judgeships beyond the 5.0 already approved.
+6/18/95
+
+[Page 60]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 50
+eae eh Rh yn
+SAN BERNARDINO COUNTY ;
+San Bernardino County Courts
+Summary of Request
+|
+6730/04 as of 6/90/94 Positions by Type :
+ee ee dudges Commissioners & | Judges
+eee ee | Referees :
+Judicial Needs Evaluation :
+In evaluating the San Bermardino County Court's request for 20.0 superior court
+judges and 5.0 municipal! court judges, the advisory committee considered the
+following:
+e Workload indicators have gone up substantially to support the request for
+additional superior court judges. :
+# e Workload indicators do not support the request for new municipal court
+jucgeships. ‘
+* The superior, municipal, and justice courts in San Bernardino County are
+highly coordinated.
+Recommendation
+Approve the creation of 7.0 new superior court judicial positions for the San i
+Bemardino County Courts. ‘
+Appeal
+The court did not appeal the committee’s recommendation.
+6/15/95
+
+[Page 61]
+_ REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 54
+
+SAN DIEGO COUNTY
+
+San Diego County Superior Court
+
+Summary of Request
+
+‘Judicial Position Equivalent as of ‘Authorized Judicial Posttions by Type Number of Requested Judicial
+63084 @s of 6/30/04 Poeltions by Type
+DOMES reos a ee | Judges Commissioners & | Judges | Commis-
+|
+
+The San Diego County Superior Court's pro tern judge use is equivalent to 9.0
+
+judicial positions.
+
+Judicial Needs Evaluation
+
+In evaluating San Diego County Superior Court's request for 10.0 new
+
+judgeships, the advisory committee considered the following:
+
+¢ Workload indicators appear to support the court's request for additional
+judgeships. :
+
+« Judicial position equivalent indicate the court is using 7.5 judicial positions
+above that authorized by statute.
+
+« The court coordinates significantly with the San Diego Municipal Court, El
+Cajon Municipal Court, and the South Bay Municipal Court.
+
+Recommendation
+
+Approve the creation of 5.0 new judgeships for the San Diego County Superior
+
+Court.
+
+2 Appeal!
+
+The court appealed the recommendation of the committee requesting a
+
+reevaluation of its request for 10.0 new judgeships. In evaluating the court's
+
+appeal, the committee considered the items listed above. The committee
+
+determined that the additional information provided by the court did not
+
+demonstrate a clear and critical need for additional judgeships beyond those
+
+already approved. The committee's recommendation is for no additional
+
+judgeships beyond the 5.0 already approved.
+
+6/15/95
+
+[Page 62]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 52 f
+Pica a Se SN a
+North County Municipal Court :
+Summary of Request ‘
+|
+6/30/94 as of 6/30/54 Positions by Type
+Be ee Ree ee Be Judges Commissioners & | Judges Commis- a |
++ The North County Municipal Court utilizes a limited judge pro tem program, i
+which equals one haf time full-time equivalent. ;
+Judicial Needs Evaluation
+In evaluating North County Municipal Court’s request for 3.0 new judgeships, :
+the advisory committee considered the following:
+« Workload indicators do not appear to support the court's request for new 2
+; * judgeships.
+« Judicial position equivalent indicate the court is using 1.3 judicial positions
+. above that authorized by statute.
+« The court does not appear to be significantly coordinated with any of the
+other courts in the county. Judicial need might be reduced if there were
+coordination with other courts. |
+* The report did not provide sufficient information to clearly demonstrate a
+critical need beyond the advisory committee's recommendation.
+£ « The report did not adequately indicate the adverse consequences to the
+court of not adding a judgeship. ,
+Recommendation
+Do not approve the North County Municipal Court’s request for 3.0 new
+judgeships.
+Appeal .
+The court did not appeal the committee’s recommendation. :
+am 3 tm ttre
+6/15/95
+
+[Page 63]
+: REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 53
+idle i a ct ca ra
+SAN FRANCISCO COUNTY
+San Francisco County Superior and Municipal Court
+Summary of Request
+Judicial Position Equivalent as of Authorized Judicial Positions by Type Number of Requested Judicial
+6004 as of 6/30/94 Positions by Type
+C—O ee ee
+2 “Et re ee 4 Referees
+ee
+The court has established a temporary judge program whereby attorneys in a
+case stipulate that a particular lawyer they agree to will try their case on a date
+certain. The court has established a list of lawyers willing to serve in this
+capacity. The court provides a courtroom, jury panel, if appropriate, courtroom
+clerk, and court reporter.
+Judicial Needs Evaluation
+in evaluating San Francisco County Superior Court’s request for 1.0 new
+judgeship and the conversion of a family law commissioner to a judgeship, and
+the San Francisco County Municipal Court's request for 1.0 new judgeship, the
+advisory committee considered the following
+« Workload indicators do not appear to support the court's request for a new
+judgeship.
+» Judicial position equivalents indicate the court is using 1.2 judicial positions
+above that authorized by statute.
+e There is no significant coordination occurring between the superior and the
+municipal court. Judicial need might be reduced by coordination.
+e The report did not provide sufficient information to clearly demonstrate a
+critical need beyond the advisory committee’s recommendation.
+* Apparently, the municipal court has withdrawn its request, so no further
+action was taken regarding its report.
+Recommendation
+Do not approve the San Francisco County Superior Court's request for 1.0 new
+judgeship. Approve the conversion of 1.0 commissioner to 1.0 new judgeship.
+Appeal
+The court filed an appeal to solidify its position in the ranking. However, since
+the total number of judgeships approved due to the appeals did not exceed the
+preliminary recommendation of 61 new judgeships, and because the procedure
+for ranking would take place after the meeting, the advisory committee took no
+action on courts’ requests for consideration of their position in the ranking
+schedule.
+en reer ta a IS
+6115/95
+
+[Page 64]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 64
+a PI a a ca
+SAN JOAQUIN COUNTY
+San Joaquin County Superior Court
+Summary of Request .
+630/04 as of 6/30/94 Positions by Type
+rr cee See Judges Commissioners & | Judges | Commis. | Referees
+ce Referees stoners,
+The court indicates that a new and large pro tem program will be or has started. i
+They do use masters and referees, although they do not keep track of how
+many references are made out.
+Judicial Needs Evaluation
+in evaluating the San Joaquin Superior Court’s request for 2.0 new judgeship ;
+4 and 1.0 new commissioner, the advisory committee considered the following:
+* Workload indicators support the court’s request for a new judgeship. 2
+® Judicial position equivalents are consistent with authorized judicial positions. :
+e lt appears as though there is some coordination between the superior and i
+municipal court in San Joaquin County, but it is not detailed in the report.
+« The court's qualitative report shows a clear need for the total judgeships
+requested.
+Recommendation ;
+Approve the creation of 1.0 new judgeship for the San Joaquin County Superior
+Court.
+Appeal
+‘he court appealed the recommendation of the committee requesting a :
+reevaluation of its request for 2.0 new judgeships. In evaluating the court's
+appeal, the committee considered the items listed above. The committee
+determined that the additional information provided by the court did not i
+demonstrate a clear and critical need for additional judgeships beyond that
+already approved. The committee’s recommendation is for no additional ,
+judgeships beyond the 1.0 already approved. /
+ge iti
+6/15/95
+
+[Page 65]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 55
+SAN LUIS OBISPO COUNTY
+San Luis Obispo County Superior Court
+Summary of Request
+6/30/94 as of 6/30/94 Positions by Type
+ant eg EERE et Commissiones & | Judges [| Commis-
+emcee nes eee | Referees. cols
+Se LL
+The court utilizes pro tems for law and motion, civil settlement conferences, and
+penal code 2962 cases.
+Judicial Needs Evaluation
+in evaluating San Luis Obispo County Superior Court's request for 50 judge or
+commissioner, the advisory committee considered the following:
+2 * The advisory committee’s policy is not to recommend a partial judicial
+position.
+Recommendation
+Do not approve the of San Luis Obispo County Superior Court's request for 50
+new commissioner.
+Appeal i
+The court did not appeal the committee’s recommendation.
+ee
+6/18/95
+
+[Page 66]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 56
+REO ee
+SAN MATEO COUNTY i
+San Mateo County Superior Court ;
+Summary of Request :
+Judicial Position Equivaient es of ‘Authorized Judicial Positions by Type ‘Number of Requested Judicial
+6/2084 ‘as of 6/30/04 Positions by Type i
+Lae ee Judges Commissioners & | Judges | Commis- “|
+Sy SRE SS es Referees sioners :
+Le eee |
+The court indicates that it has used almost 400 pro tems in all areas. i
+Judicial Needs Evaluation i
+In evaluating San Mateo County Superior Court's request for an additional new :
+judgeship, the advisory committee considered the following:
+e Workload indicators support the court's request for an additional judgeship. :
+e Judicial position equivalents indicate the court is using 2.3 judicial positions 7
+above that authorized by statute H
+« There appears to be very limited coordination between the superior and
+municipal! court. ,
+« The court's qualitative report shows a clear need for an additional judgeship.
+: Recommendation i
+Approve the creation of 1.0 new judgeship for the San Mateo County Superior ,
+Court.
++ Appeal
+The court filed an appeal to solidify its position in the ranking. However, since
+the total number of judgeships approved due to the appeals did not exceed the
+preliminary recommendation of 61 new judgeships, and because the procedure
+for ranking would take place after the meeting, the advisory committee took no
+action on courts’ requests for consideration of their position in the ranking
+schedule. i
+a i a
+6/45/95
+
+[Page 67]
+_ REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 57
+San Mateo County Municipal Court
+Summary of Request
+e304 as of 6/30/94 Positions by Type
+. Ree ateee | Judges Commissioners & ‘Commis-
+The court uses pro tem judges to hear haif day calendars. They are also using
+approximately 1.0 full-time equivalent assigned from the Judicial Council.
+Judicial Needs Evaluation
+in evaiuating San Mateo County Municipal Court’s request for 2.0 new
+judgeships, the advisory committee considered the following:
+» While workload indicators do show an increase in filings, these have
+A occurred primarily in the area of nontraffic infractions.
+e Judicial position equivalents indicate the court is using 1.9 judicial positions
+above that authorized by statute.
+e There appears to be very limited coordination between the municipal and
+superior courts in San Mateo County.
+e The report did not provide sufficient information to clarify demonstrate a
+critical need for additional judicial positions.
+e The report did not adequately indicate the adverse consequences to the
+court of not adding a judgeship.
+Recommendation
+Do not approve the San Mateo County Municipal Court's request for 2.0 new
+judgeships.
+Appeal
+The court appealed the committee’s recommendation of no new judgeships. In
+evaluating the court's appeal, the committee considered the items listed above.
+The committee determined that the additional information provided by the court
+did not demonstrate a clear and critical need for new judgeships. The
+committee’s recommendation is for no new judgeships.
+8/15/95
+
+[Page 68]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 58
+SANTA BARBARA COUNTY f
+Santa Maria Municipal Court i
+Summary of Request
+630/94 es of 6/30/94 Positions by Type i
+Bere | ucges Commissioners & Relerees,
+ees ee Referees
+Judicial Needs Evaluation {
+In evaluating the Santa Maria Municipal Court's request for conversion of a 1.0 i
+commissioner to a 1.0 new judgeship and the addition of a 1.0 new traffic
+referee, the advisory committee considered the following: :
+* The Santa Maria Municipal Court recently consolidated with the Lompoc :
+Municipal and Solvang Justice Courts and is now the North Santa Barbara
+County Municipal Court. |
+» Workload indicators do not support the court's request for creation of a new
+judicial position (the traffic referee). While the court’s workload would 4
+support conversion of the existing commissioner to a judge, it appears, due :
+to the consolidation of the justice court with the municipal court and based
+on Proposition 191, the net effect of the conversion would be to reduce the ¢
+amount of judge time available to the court by .50 because the former justice
+court judge would have to be out of the court for the certified justice court
+judge program, ‘
+« Judicial position equivalents indicate the court is using .50 judicial positions i
+above that authorized by statute.
+« The report did not provide sufficient information to clearly demonstrate a :
+critical need beyond the advisory committee's recommendation.
+e The report did not adequately indicate the adverse consequences to the
+court of not adding a judgeship.
+Recommendation i
+Do not approve the Santa Maria Municipal Court's request for conversion of 1.0
+commissioner to 1.0 full-time judgeship. ‘
+Do not approve the request for 1.0 new traffic referee.
+pt etme
+6/15/95
+
+[Page 69]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 59
+a ihn cl ell ale
+Santa Maria Municipa! Court (cont)
+Appeal
+The court appealed the committee’s recommendation not to approve the
+conversion of a 1.0 commissioner to a 1.0 full-time judgeship. The committee
+was informed that even if the commissioner position is not converted to &
+judgeship the former justice court judge will have to resume assignments on a
+half-time basis. in evaluating the court’s appeal, it was determined that since
+the court's workload justifies the 1.0 commissioner and the committee's policy
+has been to approve conversion if the workload justifies it, the committee will
+approve the conversion. The committee’s recommendation is to approve
+conversion of the commissioner to a judgeship.
+RR
+6/15/95
+
+[Page 70]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED _ PAGE 80
+Solvang Justice Court
+Summary of Request .
+|
+er30re4 ws of 6/30/34 Positions by Type
+ee Connmiesoner Releess
+oe Relators
+Judicial Needs Evaluation !
+In evaluating the Solvang Justice Court's request to increase the judge from .50
+to .75 for purposes of the certified justice court judge program, the advisory H
+committee considered the following:
+e The Solvang Justice Court recently consolidated with the Lompoc Municipal
+and Santa Maria Municipal Courts and is now the North Santa Barbara i
+County Municipal Court.
+ft » Due to the consolidation of the court the issue of raising the judge to a .75is :
+° moot. .
+Recommendation y
+As this court no longer exists as a justice court, and is consolidated with the new .
+North Santa Barbara County Municipa! Court, the request is no longer valid, and :
+therefore does not require a recommendation by the advisory committee. (See
+the discussion under Santa Maria Municipal! Court.) “
+TO nT
+6/15/95 :
+
+[Page 71]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED _ PAGE 61
+SANTA CRUZ COUNTY
+Santa Cruz County Superior and Municipal Courts
+Summary of Request
+6/30/84 as of 6/30/84 Positions by Type
+So a eee Referees sionere
+The court has an active pro tem program. Two hundred ninety-five cases were
+heard last year.
+Judicial Needs Evaluation
+In evaluating Santa Cruz County Superior and Municipal Court's request for 1.0
+new superior court judgeship, the advisory committee considered the following:
+« Workload indicators do not support the court's request for a new superior
+court judge.
+® Judicial position equivaients indicate the court is using .70 judicial positions
+above that authorized by statute.
+e The court's coordination appears to be in question. Decisions previously
+made with regard to coordination do not appear to have occurred
+» The report did not provide sufficient information to clearly demonstrate a
+critical need beyond the advisory committee's recommendation.
+e The report did not adequately indicate the adverse consequences to the
+court of not adding a judgeship.
+Recommendation
+Do not approve the Santa Cruz County Superior and Municipal Court's request
+for 1.0 new superior court judgeship.
+Appeal
+The court did not appeal the committee's recommendation.
+i
+6/15/95 ‘
+
+[Page 72]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 62
+asc ete or
+SHASTA COUNTY :
+Shasta County Courts
+Summary of Request :
+Judicial Position Equivalent as of ‘Authorized Judicial Pesttions by Type Number of Requested Judicial
+6/30/04 as of 630/94 Positions by Type i
+“SEES an, horn. al Judges Commissioners 2 | Judges | Commis- | Referees
+Re ee sce | Referees sioners
+The municipal court uses pro tem judges to hear small claims and traffic :
+infraction court trials 2-1/2 days per week. If a judge is absent from the court, i
+the commissioner handles the judge's assignment and a pro tem handles the
+traffic and small claims calendar. i
+Judicial Needs Evaluation {
+x In evaluating Shasta County Court's request for 2.0 superior court judgeships, 5
+the advisory committee considered the following:
+* Workload indicators appear to support the court's request for additional
+judicial positions.
+« Judicial position equivalents indicate the superior court is using 1.0 judicial :
+position above that authorized by statute. i
+* The courts are in the process of consolidating, and as of January 1, 1995, ¢
+will have completed judicial consolidation by implementing a hybrid vertical
+. felony calendar and a unified jury trial calendar.
+Recommendation i
+Approve the creation of 1.0 new superior court judgeship for the Shasta County
+Courts.
+Appeal :
+The court filed an appeal to solidify its position in the ranking. However, since
+the total number of judgeships approved due to the appeais did not exceed the
+preliminary recommendation of 61 new judgeships, and because the procedure
+for ranking would take piace after the meeting, the advisory committee took no
+action on courts’ requests for consideration of their position in the ranking
+schedule. |
+i
+6/15/95
+
+[Page 73]
+{ REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 63
+et ahs tei ORE
+SISKIYOU COUNTY
+Siskiyou County Superior Court
+Summary of Request
+e304 es of 6/30/04 Positions by Type
+tere cece ent enna dudges Gommissioners & | Judges | Commis-
+OD
+The court does not have a pro tem judges program. :
+Judicial Needs Evaluation
+in evaluating Siskiyou County Superior Court's request for 1.0 new judgeship,
+the advisory committee considered the following:
+* Workload indicators do not appear to support the court's request for a new
+judgeship. .
+« Judicial position equivalents indicate the court is using .70 judicial positions
+above that authonzed.
+« ‘There appears to be no attempt to coordinate with any other court.
+e The court's qualitative report does not show any clear and critical need for
+additional judgeships beyond that recommended by the advisory committee.
+e The report did not adequately indicate the adverse consequences to the
+court of not adding a judgeship.
+Recommendation
+1 Do not approve the Siskiyou County Superior Court's request for 1.0 new
+judgeship.
+Appeal
+The court appealed the committee’s recommendation for no new judgeships. In
+evaluating the court's appeal, the committee considered the items listed above.
+The committee determined that the additional information provided by the court
+did not demonstrate a clear and critical need for a new judgeship. The
+committee’s recommendation is for no new judgeships.
+en
+6/15/95
+
+[Page 74]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 64 i
+SOLANO COUNTY {
+Solano County Superior Court
+Summary of Request :
+|
+6720/94 as of 6/30/94 Positions by Type :
+RE Oe a” | ‘Commissioners & | Commis- | Referees :
+REIS aE Sea BR Referees sioners
+RE, a Le 2
+The court uses county-paid pro tem judges for 64 days of compensated service. i
+They also has pro bono pro tems who do protective orders in family law - 550 a
+year.
+Judicial Needs Evaluation
+In evaluating Solano County Superior Court's request for 5.0 new judgeships, ;
+i the advisory committee considered: i
+. « Workload indicators do appear to support the court's request for additional "
+. judgeships. |
+« The court’s judicial position equivalent is consistent with its authorized
+judicial positions. ‘
+° There appears to be limited coordination between the superior and
+municipal courts in Solano County. :
+« The court's qualitative report and supplemental information show a clear and
+critical need for additional judgeships.
+Recommendation
+Approve the creation of 2.0 new judgeships for the Solano County Superior
+Court.
+Appeal
+The court filed an appeal to solidify its position in the ranking. However, since
+the total number of judgeships approved due to the appeais did not exceed the ;
+preliminary recommendation of 61 new judgeships, and because the procedure
+for ranking would take place after the meeting, the advisory committee took no
+action on courts’ requests for consideration of their position in the ranking
+schedule
+6/15/95
+
+[Page 75]
+3. REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 66
+SONOMA COUNTY
+Sonoma County Superior and Municipal Courts
+Summary of Request
+873034 as of 6/30/04 Positions by Type
+The court uses referees and pro tems, though they do not indicate the number
+of cases on which these were used. The court has received 2.7 full-time
+equivalent's from pro tems and retired judges.
+Judicial Needs Evaluation
+in evaluating Sonoma County Superior and Municipal Court's request for a new
+5 superior court judgeship, the advisory committee considered the following:
+° *° Workload indicators appear to support the court's request for an additional
+superior court judgeship.
+« Judicial position equivalents indicate the superior court is using .50 judicial
+positions above that authorized by statute.
+e The superior and municipal courts are consolidated.
+« The court's qualitative report shows a clear and critical need for the
+additional superior court judgeship requested.
+Recommendation
+Approve the creation of 1.0 new judgeship for the Sonoma County Superior and
+Municipal Courts.
+Appeal
+The court did not appeal the committee’s recommendation.
+6/15/95
+
+[Page 76]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 66
+STANISLAUS COUNTY ;
+Stanisiaus County Superior Court i
+Summary of Request |
+30/4 1s of 6/30/94 Positions by Type f
+Pee eee Commissioners & Referees
+Me Referees
+The court utilized assigned judges for 207 days last year. 3
+Judicial Needs Evaluation ;
+in evaluating Stanislaus County Superior Court's request for 2.0 new judgeships
+and a commissioner position, the advisory committee considered the following:
+’ e Workload indicators appear to support the court's request for an additional i
+3 judgeship. i
+e The superior and municipal court in the county are moderately coordinated. ‘
+Judges have received lengthy cross-assignments to hear all matters i
+regardiess of jurisdiction.
+e The court’s qualitative report shows a clear need for an additional judgeship. }
+Recommendation
+a Approve the creation of 1.0 new judgeship for the Stanislaus County Superior :
+Court.
+Appeal
+The court appealed the recommendation of the committee requesting a
+reevaluation of its request for 2.0 new judgeships. in evaluating the court’s
+appeal, the committee considered the items listed above. The committee
+determined that the additional information provided by the court did not
+demonstrate a clear and critical need for additional judgeships beyond that
+already approved. The committee's recommendation is for no additional
+judgeships beyond the 1.0 already approved.
+i i
+6/15/95 :
+
+[Page 77]
+| REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 67
+Stanislaus County Municipal Court
+Summary of Request
+630104 es of 6/30/04 Positions by Type
+Betoreccc rere, = Judors ‘Commissioners & = | Commis = |
+The court utilized pro tems for 40 days last year.
+Judicial Needs Evaluation
+In evaluating Stanislaus County Municipal Court's request for 1.0 new
+judgeships, the advisory committee considered the foliowing:
+e Workload indicators do not appear to support the court's request for an
+additional judgeship.
+¢ The superior and municipal court in the county are moderately coordinated.
+Judges have received lengthy cross-assignments to hear all matters
+regardless of jurisdiction.
+« The court's qualitative report does not show a clear and critical need for an
+additional judgeship.
+« The court's judicial position equivalent does not appear to support the
+court's request for an additional judgeship
+Recommendation
+Do not approve the creation of 1.0 new judgeships for the Stanisiaus County
+Municipal Court.
+Appeal
+Not applicabie.
+it
+6/45/95
+
+[Page 78]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 68
+VENTURA COUNTY
+Ventura County Superior and Municipal Courts i
+Summary of Request '
+‘830/84 es of 6/30/04 Positions by Type ‘
+RPE AEA ¢ sl Judges Commissioners & | Judges ‘Commis- i
+a ee
+Judicial Needs Evaluation :
+In evaluating Ventura County Superior and Municipal Court's request for 5.0 i
+Superior and 2.0 new municipal court judges, the advisory committee considered
+the following: i
+e Workload indicators appear to support an additional superior court ‘
+judgeship. ;
+« Judicial position equivalents indicate the superior and municipal courts are :
+* using a combined total of 3.9 judicial positions above that authorized by
+statute. :
+* The superior and municipal! courts are totally unified administratively. They Hy
+have been discussing judicial unification.
+« The court's qualitative report shows a clear need for an additional judge in :
+the superior court.
+i Recommendation
+Approve the creation of 1.0 new judgeship for the Ventura County Superior and
+Municipai Courts
+2 Appeal i
+The court filed an appeal to solidify its position in the ranking. However, since
+the total number of judgeships approved due to the appeals did not exceed the f
+preliminary recommendation of 61 new judgeships, and because the procedure H
+for ranking would take place after the meeting, the advisory committee took no
+action on courts’ requests for consideration of their position in the ranking
+schedule.
+6/18/95
+
+[Page 79]
+REPORT TO THE LEGISLATURE ON STATEWIDE JUDGESHIP NEED PAGE 69
+
+Appendix
+
+Working Principles Utilized by the Judgeship Needs Advisory Committee
+
+The following represents working principles or guidelines used by the Judgeship
+
+Needs Advisory Committee in evaluating trial court requests for new judicial
+
+positions:
+
+4. Committee did not recommend a judge where the increased workload
+appeared to justify less than a full-time judge.
+
+2. Committee did not recommend partial subordinate judicial positions, e.9., 50
+commissioner.
+
+3. Committee viewed trial courts that were coordinated more favorably than
+those that were not coordinated.
+
+4. Vacancies and iong-term iliness, child care, or assignment to the Court of
+Appeal generally was not considered because of the expectation that
+vacancies would be filled, and assigned judges or pro tems could be used to
+back fill extended illnesses, vacancies, or judicial assignments.
+
+5. Committee did not recommend judicial positions for anticipated increases in
+workload, e.g., as yet unrealized caseload from “three strikes” or prison
+construction, either planned or in progress, but rather considered requests
+according to current need.
+
+6. In instances where a court requested a judge to perform duties that are
+performed by subordinate judicial officers in other courts of similar size and
+caseload, the committee based its decision on the type of position the court
+requested as long as there was a demonstrated need for the position.
+
+7. Regarding the conversion of a commissioner to @ judge, if the workload was
+appropriate and justified the request, it was approved.
+
+8. Committee considered best practices regarding case management, ie.,
+“doing the right things, and doing them right.”
+
+. 8. Committee reviewed and considered judicial position equivalents.
+
+40. Committee considered use of pro tems by a court to assist with caseload
+and judicial vacancies
+
+41. Committee considered caseload comparisons with courts of similar size and
+caseload, primarily in the case of small courts.
+
+42. The more articulate and complete the report, the better able the committee
+was to assess need, as the committee was unabie to “fill in the blanks” for
+incomplete or less persuasive reports.
+
+43. Committee favorably considered a court's willingness to participate in the
+judgeship needs process.
+
+44. Committee reviewed increases in caseload, from multi-year comparison, to
+determine whether they were short-term in nature, as opposed to steady
+growth
+
+Ei ere a
+
+6145/95
+
+[Page 80]
+[No text recognized]

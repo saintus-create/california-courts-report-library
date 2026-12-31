@@ -1,0 +1,589 @@
+Title: Semiannual Report on Contracts for the Judicial Branch for the Reporting Period of January 1 through June 30, 2020, as required under Public Contract Code section 19209 (July)
+Report ID: 0197
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2020-semi-annual-jbcl-contract-report-jan-2020-jun-2020.pdf
+Extraction method: Native selectable text extracted from the source PDF
+NOTICE: Text is a reading aid and may not preserve the source PDF layout. The linked source PDF is authoritative.
+
+--- TRANSCRIPT TEXT ---
+J UDICIAL C OUNCIL OF C ALIFORNIA
+
+455 Golden Gate Avenue                    July 30, 2020
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+TDD 415-865-4272
+Fax 415-865-4205
+www.courts.ca.gov
+                                          Hon. Holly J. Mitchell
+                                          Chair, Joint Legislative Budget Committee
+HON. TANI G. CANTIL-SAKAUYE               State Capitol, Room 5019
+Chief Justice of California
+Chair of the Judicial Council
+                                          Sacramento, California 95814
+
+HON. MARSHA G. SLOUGH                     Ms. Elaine M. Howle
+Chair, Executive and Planning Committee
+                                          California State Auditor
+HON. DAVID M. RUBIN                       621 Capitol Mall, Suite 1200
+Chair, Judicial Branch Budget Committee
+Chair, Litigation Management Committee    Sacramento, California 95814
+
+HON. MARLA O. ANDERSON
+Chair, Legislation Committee
+                                          Re: Semiannual Report on Contracts for the Judicial Branch for the
+                                          Reporting Period of January 1 through June 30, 2020, as required under
+HON. HARRY E. HULL, JR.                   Public Contract Code section 19209
+Chair, Rules Committee
+
+HON. KYLE S. BRODIE                       Dear Senator Mitchell and Ms. Howle:
+Chair, Technology Committee
+
+Hon. Richard Bloom                        Pursuant to the requirements under Public Contract Code section 19209,
+Hon. C. Todd Bottke
+Hon. Stacy Boulware Eurie                 the Judicial Council is submitting the attached report on new contracts,
+Hon. Ming W. Chin
+Hon. Jonathan B. Conklin
+                                          contract payments to vendors from judicial branch entities, and contract
+Hon. Samuel K. Feng                       amendments during the reporting period January 1 through June 30, 2020.
+Hon. Brad R. Hill
+Ms. Rachel W. Hill
+Hon. Harold W. Hopp
+Hon. Hannah-Beth Jackson
+                                          If you have any questions related to this report, please contact Mr. Doug
+Mr. Patrick M. Kelly                      Kauffroath, Director, Branch Accounting and Procurement, at 916-263-
+Hon. Dalila C. Lyons
+Ms. Gretchen Nelson                       2872, or doug.kauffroath@jud.ca.gov.
+Mr. Maxwell V. Pritt
+Hon. Eric C. Taylor
+                                          Sincerely,
+ADVISORY MEMBERS
+Ms. Nancy CS Eberhardt
+Hon. Carin T. Fujisaki
+Mr. Kevin Harrigan
+Hon. Joyce D. Hinrichs
+Hon. Ann C. Moorman
+Mr. Michael M. Roddy
+Hon. Tam Nomoto Schumann (Ret.)
+Ms. Andrea K. Wallin-Rohmann
+Hon. Rebecca L. Wightman                  Martin Hoshino
+MR. MARTIN HOSHINO
+                                          Administrative Director
+Administrative Director                   Judicial Council
+Judicial Council
+
+July 30, 2020
+Page 2
+
+MH/RD/TM/es
+Attachment
+cc: Diane F. Boyer-Vine, Legislative Counsel
+     Erika Contreras, Secretary of the Senate
+     Sue Parker, Chief Clerk of the Assembly
+     Eric Dang, Policy Consultant, Office of Senate President pro Tempore Toni G. Atkins
+     Amy Alley, Policy Advisor, Office of Senate President pro Tempore Toni G. Atkins
+     Alf Brandt, Senior Counsel, Office of Assembly Speaker Anthony Rendon
+     Gabrielle Zeps, Policy Consultant, Office of Assembly Speaker Anthony Rendon
+     Anita Lee, Principal Fiscal and Policy Analyst, Legislative Analyst’s Office
+     Tina McGee, Executive Secretary, Legislative Analyst’s Office
+     Jessie Romine, Budget Analyst, Department of Finance
+     Margie Estrada, Chief Counsel, Senate Judiciary Committee
+     Mary Kennedy, Chief Counsel, Senate Public Safety Committee
+     Elisa Wynne, Deputy Staff Director, Senate Budget and Fiscal Review Committee
+     Christopher Francis, Consultant, Senate Budget and Fiscal Review Committee
+     Shaun Naidu, Consultant, Senate Appropriations Committee
+     Hans Hemann, Principal Consultant, Joint Legislative Budget Committee
+     Eric Csizmar, Consultant, Senate Republican Policy Office
+     Matt Osterli, Consultant, Senate Republican Fiscal Office
+     Morgan Branch, Consultant, Senate Republican Policy Office
+     Alison Merrilees, Chief Counsel, Assembly Judiciary Committee
+     Gregory Pagan, Chief Counsel, Assembly Public Safety Committee
+     Jennifer Kim, Consultant, Assembly Budget Committee
+     Jay Dickenson, Chief Consultant, Assembly Appropriations Committee
+     Kimberly Horiuchi, Principal Consultant, Assembly Appropriations Committee
+     Lyndsay Mitchell, Consultant, Assembly Republican Office of Policy & Budget
+     Gary Olson, Consultant, Assembly Republican Office of Policy & Budget
+     Daryl Thomas, Consultant, Assembly Republican Office of Policy & Budget
+     Amy Leach, Minute Clerk, Office of Assembly Chief Clerk
+     Cory T. Jasperson, Director, Governmental Affairs, Judicial Council
+     Yvette Casillas-Sarcos, Administrative Coordinator, Governmental Affairs, Judicial
+       Council
+
+                                          J UDICIAL C OUNCIL OF C ALIFORNIA
+
+455 Golden Gate Avenue                    Report Title:         Semiannual Report on Contracts for the Judicial
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+                                                                Branch for the Reporting Period of January 1
+TDD 415-865-4272                                                through June 30, 2020
+Fax 415-865-4205
+www.courts.ca.gov
+                                          Summary Citation:     Public Contract Code section 19209
+
+HON. TANI G. CANTIL-SAKAUYE               Date of Report:       August 1, 2020
+Chief Justice of California
+Chair of the Judicial Council
+                                          The Judicial Council has submitted a report to the Legislature in
+HON. MARSHA G. SLOUGH                     accordance with Public Contract Code section 19209. The following
+Chair, Executive and Planning Committee
+                                          summary of the report is provided under the requirements of Government
+HON. DAVID M. RUBIN                       Code section 9795.
+Chair, Judicial Branch Budget Committee
+Chair, Litigation Management Committee
+                                          The Judicial Branch Contract Law (JBCL), enacted March 24, 2011,
+HON. MARLA O. ANDERSON
+Chair, Legislation Committee
+                                          requires judicial branch entities to comply with the provisions of the
+                                          Public Contract Code applicable to state agencies and departments related
+HON. HARRY E. HULL, JR.                   to the procurement of goods and services. It applies to all contracts
+Chair, Rules Committee
+                                          entered into or amended by branch entities on or after October 1, 2011.
+HON. KYLE S. BRODIE
+Chair, Technology Committee
+                                          The JBCL also requires the Judicial Council (beginning in 2012) to report
+Hon. Richard Bloom                        to the Joint Legislative Budget Committee and the State Auditor
+Hon. C. Todd Bottke
+Hon. Stacy Boulware Eurie                 semiannually on contracting activities by judicial branch entities. The
+Hon. Ming W. Chin
+Hon. Jonathan B. Conklin
+                                          reports contain specific information, including details about payments
+Hon. Samuel K. Feng                       received by vendors and contractors and their associated contracts,
+Hon. Brad R. Hill
+Ms. Rachel W. Hill                        contract amendments entered into by judicial branch entities with vendors
+Hon. Harold W. Hopp
+Hon. Hannah-Beth Jackson
+                                          or contractors, and the nature of the services or goods provided under the
+Mr. Patrick M. Kelly                      reported contracts and amendments.
+Hon. Dalila C. Lyons
+Ms. Gretchen Nelson
+Mr. Maxwell V. Pritt
+Hon. Eric C. Taylor
+                                          This report covers the period of January 1 through June 30, 2020. The
+                                          report lists contracts associated with these payments, as well as contracts
+ADVISORY MEMBERS
+Ms. Nancy CS Eberhardt                    with amendments.
+Hon. Carin T. Fujisaki
+Mr. Kevin Harrigan
+Hon. Joyce D. Hinrichs                    The full report can be accessed at www.courts.ca.gov/7466.htm. A printed
+Hon. Ann C. Moorman
+Mr. Michael M. Roddy                      copy of the report may be obtained by contacting Mr. Doug Kauffroath,
+Hon. Tam Nomoto Schumann (Ret.)           Director, Branch Accounting and Procurement, at 916-263-2872 or
+Ms. Andrea K. Wallin-Rohmann
+Hon. Rebecca L. Wightman                  doug.kauffroath@jud.ca.gov.
+MR. MARTIN HOSHINO
+Administrative Director
+Judicial Council
+
+Semiannual Report
+on Contracts for the
+Judicial Branch for
+the Reporting Period
+of January 1 through
+June 30, 2020
+REPORT TO THE JOINT LEGISLATIVE
+BUDGET COMMITTEE AND THE STATE
+AUDITOR AS REQUIRED BY PUBLIC
+CONTRACT CODE SECTION 19209
+
+August 1, 2020
+
+ JUDICIAL COUNCIL OF CALIFORNIA
+
+       Hon. Tani G. Cantil-Sakauye
+       Chief Justice of California and
+        Chair of the Judicial Council
+
+            Martin Hoshino
+          Administrative Director
+            Judicial Council
+
+      ADMINISTRATIVE DIVISION
+              John Wordlaw
+        Chief Administrative Officer
+
+BRANCH ACCOUNTING AND PROCUREMENT
+           Doug Kauffroath
+              Director
+
+             Tracy Matthews
+              Supervisor and
+         Primary Author of Report
+
+                     ii
+
+Introduction
+The Judicial Council submits this report to the Joint Legislative Budget Committee and the
+California State Auditor under Public Contract Code section 19209 to provide information related
+to procurement of contracts for the judicial branch. The report includes a list of vendors and
+contractors as required by Public Contract Code section 19209(b). The report further identifies the
+amounts of payments to the contractors and vendors, the types of services and goods provided,
+and the judicial branch entity or entities with which the contractors and vendors contracted to
+provide those goods and services. The report summary also includes a list of all amended
+contracts as required by Public Contract Code section 19209(c), identifying the vendors,
+contractors, and types of services and goods provided under the contract, including any changes to
+the contract value, type of services or goods, or contract. Judicial branch entities include the
+Supreme Court, Courts of Appeal, superior courts, Habeas Corpus Resource Center, and Judicial
+Council.
+
+Contracts included in the report
+The operative date of the Judicial Branch Contract Law (JBCL) is October 1, 2011, and only
+contracts entered into or amended after that date are included in this report. The report is
+developed semiannually, covering the six-month periods from January 1 through June 30 and
+July 1 through December 31. This report covers the period from January 1 through June 30, 2020.
+
+Contracts excluded from the report
+Public Contract Code section 19204(c) provides that the JBCL “does not apply to procurement
+and contracting by judicial branch entities that are related to trial court construction, including, but
+not limited to, the planning, design, construction, rehabilitation, renovation, replacement, lease, or
+acquisition of trial court facilities.” This section also states that the JBCL “shall apply to contracts
+for maintenance of all judicial branch facilities that are not under the operation and management
+of the Department of General Services.” Appropriate exclusions and inclusions based on the
+above subsections have been made in this report.
+
+Also excluded from the report are the following contracts, which are unique to the superior courts
+and not subject to the JBCL:
+
+   •   Contracts (often referred to as memorandums of understanding) between a superior court
+       and the sheriff for court security services;
+
+   •   Contracts between a court and a court reporter, when the court reporter provides services
+       as an independent contractor; and
+
+   •   Contracts between a court and a court interpreter, when the court interpreter provides
+       services as an independent contractor.
+
+                                                   1
+
+Non-Superior Court Data
+In July 2018, the judicial branch implemented the Financial Information System for California
+(FI$Cal) for all entities other than the superior courts. The entities on FI$Cal include the Supreme
+Court, Courts of Appeal, Habeas Corpus Resource Center, and Judicial Council. (Superior court
+data are on the Phoenix System.)
+
+The Department of FI$Cal maintains transparency websites, eProcure, and Open FI$Cal for all
+state agencies. As of January 2019, the judicial branch information is available for viewing on the
+FI$Cal websites. Users can see all procurement transactions and historical payment data older
+than 60 days on FI$Cal.
+
+Along with data from other state departments, procurement and payment transactions for the
+Supreme Court, Courts of Appeal, Habeas Corpus Resource Center, and Judicial Council of
+California are available online, where summary or detailed data can be downloaded into an Excel
+format.
+
+   •   Procurement transactions are available on the California eProcure website at
+       https://suppliers.fiscal.ca.gov/psc/psfpd1/SUPPLIER/ERP/c/ZZ_PO.ZZ_SCPRS1_CMP.G
+       BL?FolderPath=PORTAL_ROOT_OBJECT.ZZ_FISCAL_SCPRS.ZZ_SCPRS1_CMP_GB
+       L&IsFolder=false&IgnoreParamTempl=FolderPath%2cIsFolder. The judicial branch’s
+       department number is 0250. Date ranges can be used on the site to limit the volume of
+       information returned.
+   •   Payment transactions are available on the State of California transparency website at
+       https://fiscalca.opengov.com. All the entities listed above are included under the judicial
+       branch portion of data. Date ranges can be entered at the top of the page to limit the
+       volume of information returned.
+
+The Judicial Council is working collaboratively with the Department of FI$Cal to develop
+publicly available reports preformatted to provide the data required by statute. For this report, we
+extracted the following reports from FI$Cal:
+
+   •   Supreme Court, Courts of Appeal, Habeas Corpus Resource Center, and Judicial Council
+       Contract Report; and
+   •   Supreme Court, Courts of Appeals, Habeas Corpus Resource Center, and Judicial Council
+       Payment Report.
+
+Superior Court Data
+The information that relates to superior court contracting is extracted from the Phoenix Financial
+System. This information includes the:
+
+   •   Trial Court Payment Report; and
+   •   Trial Court Contract Report.
+
+Table 1 explains the format of the reports and describes the data elements.
+
+                                                  2
+
+Table 1. Judicial Branch Contract Reports: Comparison of Required Data Elements with Actual
+Reports to Report Under Public Contract Code Section 19209
+                                                                            Data Element Column Heading
+                                                                                                Supreme Court,
+       Report         Required to Be Reported by Statute             Superior Court Reports      COA,* HCRC,*
+                                                                                                and JC* Reports
+    Payment          Vendors and contractors receiving any         • Vendor Name                • PO/Contract
+    Report           payment.                                      • Vendor ID                  • Goods/Services
+                     Identify the:                                 • Contract Number            • Vendor ID
+                     1. Amount of payment to the contractor        • Total Payments             • Vendor Name
+                        or vendor;
+                                                                   • Goods/ Services            • Amount
+                     2. Type of service or good provided; and
+                                                                   • JBE                          Payment
+                     3. Judicial branch entity (JBE) or                                           Summary
+                        entities with which the vendor or                                       1
+                        contractor was contracted to provide
+                        that service or good.
+
+    Contract and     Report each distinct contract between         • Court                      • Entity
+    Contract         the vendor or contractor and a judicial       • Contract Number            • Vendor Name
+    Amendment        branch entity.
+                                                                   • Vendor ID                  • Contract
+    Report           For all contract amendments made,                                            Number
+                     identify:                                     • Vendor Name
+                                                                   • Last Reported Contract     • Amendment
+                     1. Vendor or contractor;                                                     Number
+                                                                     Value
+                     2. Type of service or good provided
+                                                                   • Contract Value (New)       • Type of
+                        under the contract;
+                                                                     Contract Value (Changed)     Goods/Service
+                     3. Nature of the amendment;
+                                                                   • Goods/Services             • Nature of
+                     4. Duration of the amendment; and                                            Amendment
+                                                                     Goods/Services
+                     5. Cost of the amendment.                       (Changed)                  • Amendment
+                                                                   • Contract Duration (New)      Effective Date
+                                                                     Contract Duration          • Amendment
+                                                                     (Changed)                    Value
+                                                                                                • Duration of
+                                                                                                  Amendment
+
+* COA = Court of Appeal; HCRC = Habeas Corpus Resource Center; JC = Judicial Council.
+
+Statistics
+Tables 2 and 3, below, provide statistical information for the January 1 through June 30, 2020,
+reporting period. Note that the tables may include totals that do not equal 100 percent because of
+rounding.
+
+Table 2 provides an overall summary of contracts and payments for the reporting period.
+
+1
+    All JBEs within FI$Cal are identified under the 0250 Department Code.
+
+                                                           3
+
+Table 2. Overall Contract and Payment Statistics, January 1 through June 30, 2020
+
+                                                                 Superior Courts
+ Payments:
+         Number                                                                         16,186
+         Dollar amount                                                        $226.5 million
+         Number of associated contracts                                                  7,873
+ Contracts:
+         Original contracts                                                             4,678*
+         Value of original contracts                                           $137 million*
+         Contracts with amendments                                                       1,182
+         Value of amendments                                                  $26.6 million**
+ * Includes only contracts with amendments as required by statute.
+ ** Includes increases and decreases in contract value, such as changes in contract scope.
+
+                                                             Nonsuperior Courts
+ Payments:
+         Number                                                                        13,268*
+         Dollar amount                                                             $397 million
+ Contracts:
+         Contracts                                                                         287
+         Value of original contracts                                           $16.3 million*
+ * Includes all payment activity, including contract payments.
+
+Table 3 provides a summary of all payments for goods and services by the trial courts during this
+reporting period. The table shows 16,186 payments representing more than $226.5 million
+associated with 7,873 contracts.
+
+                                                     4
+
+Table 3. Trial Court Payment Statistics, Goods, and Services Detail Summary, January 1 through
+June 30, 2020
+
+ Goods/Services                             Payments   Value                          Contracts
+ ADVERTISING                                       86                    145175.97           30
+ BANKING AND INVESTMENT SERV                         8                    23982.13             2
+ COLLECTION SERVICES                               91                   8805619.00           45
+ CONSULTING SERVICES–TEMP                          69                   1215266.75           61
+ CONSULTING/PROFESSIONAL SVCS                        3                  1024092.16             2
+ CONTRACTED SERVICES                               82                   2190658.26           66
+ COUNTY-PROVIDED SERVICES                         133                  12243874.41          106
+ COURT APPOINTED COUNSEL CHA                      386                  29760980.73           85
+ COURT INTERPRETER SERVICES                      2394                  11711418.56          189
+ COURT ORDERED PROFESSIONAL                       874                   6439672.12          457
+ COURT REPORTER SERVICES                          215                   1686272.15           11
+ COURT TRANSCRIPTS                               1824                   6665781.52           19
+ DUES AND MEMBERSHIPS                             187                    237745.17           24
+ EQUIPMENT MAINTENANCE                            212                   1496427.70          172
+ EQUIPMENT RENTAL/LEASE                           128                   2851543.45           93
+ EQUIPMENT REPAIRS                                126                    671676.45          104
+ FACILITIES OPERATION                                5                     2576.04             4
+ FEES/PERMITS                                     124                   2368287.93           44
+ FREIGHT AND DRAYAGE                               15                      3960.47             5
+ GENERAL CONSULTANT AND PROF                      700                  17371898.68          402
+ GENERAL EXPENSE                                   18                     48182.21             3
+ GENERAL EXPENSE–SERVICE                          337                   2899886.31          246
+ GROUNDS                                           17                    194272.98           11
+ INFORMATION TECHNOLOGY                              6                   182986.00             5
+ INSURANCE                                         65                    681504.92           17
+ INVESTIGATIVE SERVICES                           107                    361964.84           41
+ IT COMMERCIAL CONTRACT                           152                   8503347.52          130
+ IT INTER-JURISDICTIONAL CON                       24                    548174.04           15
+ IT MAINTENANCE                                   392                  10438608.88          339
+ IT OTHER                                          55                   1099976.88           37
+ IT REPAIRS/SUPPLIES/LICENSE                      629                  15075272.30          517
+ JANITORIAL                                       226                   9551501.86          160
+ JUROR COSTS                                       17                      6060.33             2
+ LABORATORY EXPENSE                                33                     37210.61           12
+ LEGAL                                            114                   1700600.68           75
+ LIBRARY PURCHASES AND SUBSC                      438                   6127316.31          242
+ MAINTENANCE AND SUPPLIES                         249                   3174206.43          198
+
+                                                5
+
+ Goods/Services                               Payments   Value                           Contracts
+ MAJOR EQUIPMENT                                    118                    6150373.98          109
+ MEDIATORS/ARBITRATORS                              150                    1066692.62           39
+ MEETINGS, CONFERENCES, EXHI                        114                     200926.48           30
+ MINOR EQUIPMENT–UNDER $5K                         1189                   13310785.55         1067
+ OFFICE EXPENSE                                    1563                    5823256.03         1274
+ OTHER CONTRACT SERVICES                             40                    1464648.97           29
+ OTHER FACILITY COSTS–GOODS                         135                     294775.79          106
+ OTHER FACILITY COSTS–SERV                           66                     486284.43           44
+ OTHER ITEMS OF EXPENSE                              11                      60714.92             7
+ OTHER TRAVEL EXPENSE                                  8                       754.00
+ OTHER-SPECIAL ITEMS OF EXPENSE                        1                      1959.10
+ PHOTOGRAPHY                                         12                      37893.43            6
+ POSTAGE                                             25                     856850.14           12
+ POSTAGE METER                                       65                    4138562.76           35
+ PRINTING                                           447                    2239326.51          359
+ RENT/LEASE                                          66                    1805650.16           42
+ SECURITY                                           139                    8408293.60          102
+ SHERIFF                                            387                    1018742.25           12
+ STAMPS, STAMPED ENVELOPES                          187                    2713960.65           90
+ TELECOMMUNICATIONS                                 592                    7725727.23          414
+ TRAINING                                           212                     626282.23           69
+ UNIFORM ALLOWANCE                                     8                      9477.26            7
+ VEHICLE OPERATIONS                                 110                     473646.67           49
+ Grand Total                                      16186                   226463567.5         7873
+
+Because of their size, the detailed reports, including any explanatory footnotes, are posted online
+separately for access and review. They are:
+
+   •   Superior court reports, from January 1 through June 30, 2020;
+          o Trial Court Contract Report; and
+          o Trial Court Payment Report;
+
+   •   Supreme Court, Courts of Appeal, Habeas Corpus Resource Center, and Judicial Council
+       reports, from January 1 through June 30, 2020:
+          o Supreme Court, Courts of Appeal, Habeas Corpus Resource Center, and Judicial
+               Council Contract Report; and
+          o Supreme Court, Courts of Appeals, Habeas Corpus Resource Center, and Judicial
+               Council Payment Report.
+
+                                                 6
+
+Report Information
+Trial Court Contract Report
+The Phoenix Financial System is not configured to collect information about contracts in a manner
+that precisely matches the statutory reporting requirements. Below are some key factors to
+consider when reviewing the contract data related to the superior courts:
+
+   •   The Trial Court Contract Report includes all contracts and amendments completed within
+       the reporting period because including all contracts is more cost-effective than developing
+       a report that includes distinct contracts for only the vendors who received more than one
+       payment in the reporting period. “Vendor” is used synonymously with “contractor” in the
+       report.
+   •   Goods/Services descriptions are determined by the general ledger account(s) entered in the
+       system.
+   •   The only amendment descriptions that can be reported are changes in the overall value or
+       duration of an agreement, or changes in the goods or services provided.
+   •   As with most ERP systems, the Phoenix Financial System cannot distinguish between a
+       true amendment and an error correction. The JCC relies on the trial courts to manually
+       identify error corrections for omission from this report.
+
+Table 4 contains a list of the report fields and their descriptions.
+
+                                                   7
+
+Table 4. Trial Court Contract Report Field Names and Descriptions
+
+ Field Name                                              Field Description
+                     Judicial Branch Entity (JBE), specifically the name of the superior court with the
+ Court               associated contract.
+                     Unique identifier for the contract; can be system generated or a court-specific
+ Contract            number.
+                     Unique identifier for the vendor; can be system generated or a court-specific vendor
+ Vendor ID           identifier.
+
+ Vendor Name         Name of the vendor.
+                     The most recently reported contract value, when the transaction record is for a
+ Last Reported       contract that has been previously reported. (Only contracts created or amended
+ Contract Value      after January 1, 2012, have been reported.)
+
+ Contract Value      Known or estimated original contract value, when the transaction record is for a new
+ (New)               contract.
+
+                     The increase or decrease to the contract value, if the contract value changed within
+ Contract Value      the reporting period, which may occur in the same reporting period as a new
+ (Changed)           contract.
+                     A description of the goods/services based on the general ledger accounts
+                     associated with the contract, when the transaction record is for an original contract.
+ Goods/Services      (The goods/services are rolled up from subaccounts, so descriptions may
+                     appear to be duplicates but are actually separate subaccounts in the rolled-up
+                     category.)
+                     A description of the changed goods/services based on the general ledger accounts
+                     associated with the contract, when the transaction record refers to an amendment to
+ Goods/Services      the goods/services. (The goods/services are rolled up from subaccounts, so
+ (Changed)           descriptions may appear to be duplicates but are actually separate
+                     subaccounts in the rolled-up category.)
+
+ Contract            When the transaction record is for an original contract, the original contract duration,
+ Duration (New)      represented in months or a fraction thereof.
+
+ Contract            When the transaction record refers to an amendment to the current contract
+ Duration            duration, the increase or decrease to the contract duration, represented in months or
+ (Changed)           a fraction thereof.
+
+Trial Court Payment Report
+Below are some key factors to consider when reviewing the payment data:
+
+   •     Goods/Services descriptions are determined by the general ledger account(s) entered in the
+         system.
+   •     A single payment may have multiple lines of data in the file if the payment is for multiple
+         goods or services. Simple sorting by contract number keeps these records together. The
+         reports can also be sorted by court/JBE or by vendor.
+
+Table 5 contains a list of the report fields and their descriptions.
+
+                                                     8
+
+Table 5. Trial Court Payment Report Field Names and Descriptions
+
+ Field Name           Field Description
+
+ Court                Name of the superior court making the payment.
+
+                      Unique identifier for the contract under which the payment was made. (If the payment
+ Contract Number      was not associated with a contract, this field will be blank.)
+
+                      Description of the goods/services based on the general ledger account associated
+                      with the payment. (The goods/services are rolled up from subaccounts, so
+ Goods/Services       descriptions may appear to be duplicates but are actually separate subaccounts
+                      in the rolled-up category.)
+
+ Vendor ID            Unique identifier for the vendor.
+
+ Vendor Name          Name of the vendor.
+                      Total payments to a vendor, reported by court, contract, and goods/services under the
+ Total Payments       contract. (Data can be sorted in various ways to obtain totals by court, vendor,
+                      contract, goods/services, etc.)
+
+Attachments and Links
+1. Link A: The following reports are posted separately for access and review at
+   http://www.courts.ca.gov/7466.htm rather than as attachments.
+   •   Superior court reports, from January 1 through June 30, 2020:
+          o Trial Court Contract Report
+          o Trial Court Payment Report
+   •   Supreme Court, Courts of Appeal, Habeas Corpus Resource Center, and Judicial
+       Council reports, from January 1 through June 30, 2020:
+          o Contract Report
+          o Payment Report
+2. Link B: Judicial branch payment transactions information in FI$Cal on the Open FI$Cal
+   website, http://open.fiscal.ca.gov/
+3. Link C: Judicial branch procurement transactions information in FI$Cal on the eProcure
+   website,
+   https://suppliers.fiscal.ca.gov/psc/psfpd1/SUPPLIER/ERP/c/ZZ_PO.ZZ_SCPRS1_CMP.GBL?
+   FolderPath=PORTAL_ROOT_OBJECT.ZZ_FISCAL_SCPRS.ZZ_SCPRS1_CMP_GBL&amp;
+   IsFolder=false&amp;IgnoreParamTempl=FolderPath%2cIsFolder
+
+                                                   9

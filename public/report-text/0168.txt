@@ -1,0 +1,459 @@
+Title: Electronic Recording Equipment Purchased or Leased by Superior Courts (July 1 - December 31, 2020), as required under Government Code section 69958 (June)
+Report ID: 0168
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2021-jc-electronic-recording-equipment-july1-december31-2020-gov69958.pdf
+Extraction method: Native selectable text extracted from the source PDF
+NOTICE: Text is a reading aid and may not preserve the source PDF layout. The linked source PDF is authoritative.
+
+--- TRANSCRIPT TEXT ---
+J UDICIAL C OUNCIL OF C ALIFORNIA
+
+455 Golden Gate Avenue                    June 30, 2021
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+TDD 415-865-4272
+Fax 415-865-4205
+www.courts.ca.gov
+                                          Ms. Cara L. Jenkins
+                                          Legislative Counsel
+HON. TANI G. CANTIL-SAKAUYE               State Capitol, Room 3021
+Chief Justice of California
+Chair of the Judicial Council
+                                          Sacramento, California 95814
+
+HON. MARSHA G. SLOUGH                     Ms. Erika Contreras
+Chair, Executive and Planning Committee
+                                          Secretary of the Senate
+HON. DAVID M. RUBIN                       State Capitol, Room 400
+Chair, Judicial Branch Budget Committee
+Chair, Litigation Management Committee    Sacramento, California 95814
+
+HON. MARLA O. ANDERSON
+Chair, Legislation Committee
+                                          Ms. Sue Parker
+                                          Chief Clerk of the Assembly
+HON. HARRY E. HULL, JR.                   State Capitol, Room 3196
+Chair, Rules Committee
+                                          Sacramento, California 95814
+HON. KYLE S. BRODIE
+Chair, Technology Committee
+                                          Re: Report of Electronic Recording Equipment Purchased or Leased by
+Hon. Richard Bloom                        Superior Courts (July 1 through December 31, 2020), as required by
+Hon. C. Todd Bottke
+Hon. Stacy Boulware Eurie                 Government Code section 69958
+Hon. Kevin C. Brazile
+Hon. Jonathan B. Conklin
+Hon. Carol A. Corrigan                    Dear Ms. Jenkins, Ms. Contreras, and Ms. Parker:
+Hon. Samuel K. Feng
+Hon. Brad R. Hill
+Ms. Rachel W. Hill
+Hon. Harold W. Hopp
+                                          Pursuant to Government Code 69958, the Judicial Council is submitting
+Mr. Patrick M. Kelly                      the semiannual Report of Electronic Recording Equipment Purchased or
+Hon. Dalila Corral Lyons
+Ms. Gretchen Nelson                       Leased by Superior Courts, for the reporting period of July 1 through
+Mr. Maxwell V. Pritt
+Hon. Thomas J. Umberg
+                                          December 31, 2020.
+
+ADVISORY MEMBERS
+Hon. Thomas A. Delaney                    Government Code 69957(a) allows the purchase or lease of electronic
+Ms. Nancy CS Eberhardt                    recording equipment for limited civil, misdemeanor, infraction, and small
+Ms. Rebecca Fleming
+Hon. Carin T. Fujisaki                    claims cases. The report specifies the name of the court, types of
+Mr. Kevin Harrigan
+Hon. Joyce D. Hinrichs                    proceedings for which the equipment will be used, cost of the equipment,
+Mr. Shawn C. Landry                       and types of equipment purchased or leased.
+Hon. Glenn Mondo
+Hon. Ann C. Moorman
+
+                                          Additionally, Government Code section 69957(c) requires the courts to
+MR. MARTIN HOSHINO                        obtain advance approval from the Judicial Council before purchasing or
+Administrative Director
+Judicial Council
+
+Ms. Cara L. Jenkins
+Ms. Erika Contreras
+Ms. Sue Parker
+June 30, 2021
+Page 2
+
+leasing any such equipment. Approval is subject to the equipment’s being used only in the
+manner and for the purposes authorized under this section.
+
+During the July 1 through December 31, 2020, reporting period, five courts spent a combined
+total of $242,214 for equipment or related items. All items were approved by Judicial Council
+staff.
+
+The Superior Court of Mendocino County spent $4,320 to purchase a For the Record (FTR) Gold
+software license. This purchase is for official court records in misdemeanor, infraction, limited
+civil, and small claims case types. An itemized list can be found in Attachment A.
+
+The Superior Court of Nevada County spent $10,590 to purchase two Notewise Audio Plus
+P306B 4 Channel bundles. These items are for official court records in misdemeanor and
+infraction case types. An itemized list can be found in Attachment B.
+
+The Superior Court of San Bernardino County spent $65,000 to purchase 41 Microsoft Surface
+GOs, 41 Surface docking stations, and 41 FTR Gold software licenses. These purchases are for
+official court records in misdemeanor, infraction, limited civil, traffic, and family law case types.
+An itemized list can be found in Attachment C.
+
+The Superior Court of San Francisco County spent $104,373 to purchase 26 digital signal
+processors, recording software, and annotation modules. These purchases are for official court
+records in misdemeanor, infraction, limited civil, and small claims case types. An itemized list
+can be found in Attachment D.
+
+The Superior Court of San Mateo County spent $57,931 to purchase recording equipment and
+software. These purchases are for official court records in misdemeanor and unlawful detainer
+case types. An itemized list can be found in Attachment E.
+
+Ms. Cara L. Jenkins
+Ms. Erika Contreras
+Ms. Sue Parker
+June 30, 2021
+Page 3
+
+If you have any questions related to this report, please contact Ms. Fran Mueller, Deputy
+Director, Judicial Council Budget Services, at 916-263-5771.
+
+Sincerely,
+
+Martin Hoshino
+Administrative Director
+Judicial Council
+
+MH/BO/CW
+1. Attachment A: Report of Electronic Recording Equipment Purchased or Leased by the
+   Superior Court of Mendocino County (July 1, 2020 through December 31, 2020)
+2. Attachment B: Report of Electronic Recording Equipment Purchased or Leased by the
+   Superior Court of Nevada County (July 1, 2020 through December 31, 2020)
+3. Attachment C: Report of Electronic Recording Equipment Purchased or Leased by the
+   Superior Court of San Bernardino County (July 1, 2020 through December 31, 2020)
+4. Attachment D: Report of Electronic Recording Equipment Purchased or Leased by the
+   Superior Court of San Francisco County (July 1, 2020 through December 31, 2020)
+5. Attachment E: Report of Electronic Recording Equipment Purchased or Leased by the
+   Superior Court of San Mateo County (July 1, 2020 through December 31, 2020)
+
+Ms. Cara L. Jenkins
+Ms. Erika Contreras
+Ms. Sue Parker
+June 30, 2021
+Page 4
+
+cc:   Eric Dang, Policy Consultant, Office of Senate President pro Tempore Toni G. Atkins
+      Amy Alley, Policy Advisor, Office of Senate President pro Tempore Toni G. Atkins
+      Alf Brandt, Senior Counsel, Office of Assembly Speaker Anthony Rendon
+      Gabrielle Zeps, Policy Consultant, Office of Assembly Speaker Anthony Rendon
+      Anita Lee, Principal Fiscal and Policy Analyst, Legislative Analyst’s Office
+      Gabriel Petek, Legislative Analyst, Legislative Analyst’s Office
+      Jessie Romine, Budget Analyst, Department of Finance
+      Margie Estrada, Chief Counsel, Senate Judiciary Committee
+      Mary Kennedy, Chief Counsel, Senate Public Safety Committee
+      Christopher Francis, Consultant, Senate Budget and Fiscal Review Committee
+      Shaun Naidu, Consultant, Senate Appropriations Committee
+      Hans Hemann, Principal Consultant, Joint Legislative Budget Committee
+      Eric Csizmar, Consultant, Senate Republican Policy Office
+      Matt Osterli, Consultant, Senate Republican Fiscal Office
+      Morgan Branch, Consultant, Senate Republican Policy Office
+      Alison Merrilees, Chief Counsel, Assembly Judiciary Committee
+      Gregory Pagan, Chief Counsel, Assembly Public Safety Committee
+      Jennifer Kim, Consultant, Assembly Budget Committee
+      Jay Dickenson, Chief Consultant, Assembly Appropriations Committee
+      Kimberly Horiuchi, Principal Consultant, Assembly Appropriations Committee
+      Lyndsay Mitchell, Consultant, Assembly Republican Office of Policy & Budget
+      Gary Olson, Consultant, Assembly Republican Office of Policy & Budget
+      Daryl Thomas, Consultant, Assembly Republican Office of Policy & Budget
+      Amy Leach, Minute Clerk, Office of Assembly Chief Clerk
+      Cory T. Jasperson, Director, Governmental Affairs, Judicial Council
+      Fran Mueller, Deputy Director, Budget Services, Judicial Council
+      Zlatko Theodorovic, Deputy Director, Budget Services, Judicial Council
+      Brandy Olivera, Budget Manager, Budget Services, Judicial Council
+      Michele Allan, Budget Supervisor, Budget Services, Judicial Council
+      Jenniffer Herman, Administrative Coordinator, Governmental Affairs, Judicial Council
+
+                                                                                                                                                                                                                                                                   Attachment A
+
+                                                                              Report of Electronic Recording Equipment Purchased or Leased by Superior Courts
+                                                                                                              July 2020 to December 2020
+
+Superior Court:                        Mendocino
+Contact Name:                                                 Robert Parrott
+Contact Telephone Number:                                     707/463-4009
+Contact E-Mail Address:                         robert.parrott@mendocino.courts.ca.gov
+Date Form Was Completed:                                        1/15/2021
+
+For the reporting period, did the court purchase or lease electronic recording equipment for use in a superior court proceeding?                                                         YES                 NO
+                                                                 If checked "YES" please provide the information requested below.
+
+Please return the completed report form to budgets@jud.ca.gov
+
+            Column A                               Column B                            Column C                Column D            Column E                  Column F                  Column G            Column H                                   Column I
+                                                                                                          Was the equipment Is this a replacement
+                                          Indicate types of court                 Indicate what the                                                                                If lease: Total cost Total purchase
+Indicate type, make, and number of                                                                            leased or     or upgrade of existing
+                                         proceedings in which the               equipment is or will be                                                  Total purchase cost         over the term of and/or lease cost                               Comments
+  equipment purchased or leased                                                                              purchased?          equipment?
+                                        equipment is or will be used                   used for                                    (Y or N)                                              the lease         (F + G)
+                                                                                                               (L or P)
+                                     Misdemeanr, infraction, limited civil,                                                                                                                                             Software purchase only, installed on a Surface Pro we already owned,
+FTR Gold software                    small claims cases                       Software only               P                   Y                      $                  4,320      $               -   $          4,320 using mics and mixer already owned.
+
+                                                                                                                                                     $                         -   $               -   $              -
+
+                                                                                                                                                     $                         -   $               -   $              -
+
+                                                                                                                                                     $                         -   $               -   $              -
+
+                                                                                                                                                     $                         -   $               -   $              -
+
+                                                                                                                                                     $                         -   $               -   $              -
+
+                                                                                                                                                     $                         -   $               -   $              -
+
+                                                                                                                                                     $                         -   $               -   $              -
+
+                                                                                                                                                     $                         -   $               -   $              -
+
+                                                                                                                                                     $                         -   $               -   $              -
+
+                                                                                                                                                     $                         -   $               -   $              -
+
+                                                                                                                                                     $                         -   $               -   $              -
+
+                                                                                                                                                     $                         -   $               -   $              -
+
+                                                                                                                                                     $                         -   $               -   $              -
+Total:                                                                                                                                               $                  4,320      $               -   $          4,320
+
+                                                                                                                                                                                                                                                                 Attachment B
+
+                                                                       Report of Electronic Recording Equipment Purchased or Leased by Superior Courts
+                                                                                                           July 2020 to December 2020
+
+Superior Court:                       Nevada
+Contact Name:                                             Theresa Lambert
+Contact Telephone Number:                                   530-362-5267
+Contact E-Mail Address:                             theresa.lambert@nccourt.net
+Date Form Was Completed:                                      3/4/2021
+
+For the reporting period, did the court purchase or lease electronic recording equipment for use in a superior court proceeding?                                                     YES                  NO
+                                                                 If checked "YES" please provide the information requested below.
+
+Please return the completed report form to budgets@jud.ca.gov
+
+            Column A                             Column B                       Column C                    Column D           Column E                  Column F                  Column G             Column H                                    Column I
+
+                                                                                                      Was the equipment Is this a replacement
+                                          Indicate types of court          Indicate what the                                                                                   If lease: Total cost Total purchase
+Indicate type, make, and number of                                                                        leased or     or upgrade of existing
+                                         proceedings in which the        equipment is or will be                                                     Total purchase cost         over the term of and/or lease cost                                 Comments
+  equipment purchased or leased                                                                          purchased?          equipment?
+                                        equipment is or will be used            used for                                       (Y or N)                                              the lease         (F + G)
+                                                                                                           (L or P)
+
+Notewise Audio Plus P306B 4 Channel                                                                                                                                                                                   Full amount paid upfront. Equipment will be reatained by court at end
+Bundle x2                           Infraction and Misdemeanor         Official record of proceedings. L                  N                                                    $           10,590   $          10,590 of lease if we purchase support. Total cost includes $150 shipping.
+
+                                                                                                                                                 $                         -   $                -   $               -
+
+                                                                                                                                                 $                         -   $                -   $               -
+
+                                                                                                                                                 $                         -   $                -   $               -
+
+                                                                                                                                                 $                         -   $                -   $               -
+
+                                                                                                                                                 $                         -   $                -   $               -
+
+                                                                                                                                                 $                         -   $                -   $               -
+
+                                                                                                                                                 $                         -   $                -   $               -
+
+                                                                                                                                                 $                         -   $                -   $               -
+
+                                                                                                                                                 $                         -   $                -   $               -
+
+                                                                                                                                                 $                         -   $                -   $               -
+
+                                                                                                                                                 $                         -   $                -   $               -
+
+                                                                                                                                                 $                         -   $                -   $               -
+
+                                                                                                                                                 $                         -   $                -   $               -
+Total:                                                                                                                                           $                         -   $           10,590   $          10,590
+
+                                                                                                                                                                                                                                                           Attachment C
+
+                                                                       Report of Electronic Recording Equipment Purchased or Leased by Superior Courts
+                                                                                                       July 2020 to December 2020
+
+Superior Court:                        San Bernardino
+Contact Name:                                                  Jeremy Starkey
+Contact Telephone Number:                                     (909) 363-4625
+Contact E-Mail Address:                                   jstarkey@sb-court.org
+Date Form Was Completed:                                          3/8/2021
+
+For the reporting period, did the court purchase or lease electronic recording equipment for use in a superior court proceeding?                                                  YES                 NO
+                                                                 If checked "YES" please provide the information requested below.
+
+Please return the completed report form to budgets@jud.ca.gov
+
+             Column A                             Column B                        Column C              Column D            Column E                  Column F                  Column G            Column H                                   Column I
+                                                                                                   Was the equipment Is this a replacement
+                                          Indicate types of court          Indicate what the                                                                                If lease: Total cost Total purchase
+Indicate type, make, and number of                                                                     leased or     or upgrade of existing
+                                         proceedings in which the        equipment is or will be                                                  Total purchase cost         over the term of and/or lease cost                               Comments
+  equipment purchased or leased                                                                       purchased?          equipment?
+                                        equipment is or will be used            used for                                    (Y or N)                                              the lease         (F + G)
+                                                                                                        (L or P)
+
+Microsoft Surface GO - 10" Pentium
+Gold - 64GB SSD -                    Civil/Family Law/Traffic/
+4GB Ram (41 each)                    Infractions/Misdemeanor           Replaced the FTR Touch      P                   Y                      $                17,456       $               -   $          17,456 replacments to refresh aging FTR Touch devices
+Surface Dock - Docking Station for   Civil/Family Law/Traffic/
+Microsoft Surface Gos (41 ea)        Infractions/Misdemeanor           Replaced the FTR Touch      P                   Y                      $                  6,750      $               -   $           6,750 replacments to refresh aging FTR Touch devices
+For The Record (FTR) Gold            Civil/Family Law/Traffic/
+Recording Suite 6.2 (41 each)        Infractions/Misdemeanor           Replaced the FTR Touch      P                   Y                      $                40,795       $               -   $          40,795 License and software
+
+                                                                                                                                              $                         -   $               -   $               -
+
+                                                                                                                                              $                         -   $               -   $               -
+
+                                                                                                                                              $                         -   $               -   $               -
+
+                                                                                                                                              $                         -   $               -   $               -
+
+                                                                                                                                              $                         -   $               -   $               -
+
+                                                                                                                                              $                         -   $               -   $               -
+
+                                                                                                                                              $                         -   $               -   $               -
+
+                                                                                                                                              $                         -   $               -   $               -
+
+                                                                                                                                              $                         -   $               -   $               -
+
+                                                                                                                                              $                         -   $               -   $               -
+
+                                                                                                                                              $                         -   $               -   $               -
+Total:                                                                                                                                        $                65,000       $               -   $          65,000
+
+                                                                                                                                                                                                                                                              Attachment D
+
+                                                                        Report of Electronic Recording Equipment Purchased or Leased by Superior Courts
+                                                                                              July 1, 2020 through December 31, 2020
+
+Superior Court:                                                 San Francisco
+Contact Name:                                                     Sue Wong
+Contact Telephone Number:                                        415.551.5757
+Contact E-Mail Address:                                       suewong@sftc.org
+Date Form Was Completed:                                           3/1/2021
+
+For the reporting period, did the court purchase or lease electronic recording equipment for use in a superior court proceeding?                                                    YES                 NO
+                                                                 If checked "YES" please provide the information requested below.
+
+Please return the completed report form to jccbudgets@jud.ca.gov by
+
+            Column A                               Column B                       Column C               Column D             Column E                  Column F                  Column G            Column H                                   Column I
+                                                                                                     Was the equipment Is this a replacement
+                                           Indicate types of court           Indicate what the                                                                                If lease: Total cost Total purchase
+Indicate type, make, and number of                                                                       leased or     or upgrade of existing
+                                          proceedings in which the         equipment is or will be                                                  Total purchase cost         over the term of and/or lease cost                               Comments
+  equipment purchased or leased                                                                         purchased?          equipment?
+                                         equipment is or will be used             used for                                    (Y or N)                                              the lease         (F + G)
+                                                                           g      g            ,          (L or P)
+26 units - For The Record equipment   Small Claims, Limited Civil,       Recording Softwar and                                                                                                                    These units are replacements for original electronic recording
+type                                  Infractions, Misdemeanors          Annotation Module           P                   Y                      $               104,373       $               -   $       104,373 equipment purchased in 2011-12 and 2012-13.
+
+                                                                                                                                                $                         -   $               -   $              -
+
+                                                                                                                                                $                         -   $               -   $              -
+
+                                                                                                                                                $                         -   $               -   $              -
+
+                                                                                                                                                $                         -   $               -   $              -
+
+                                                                                                                                                $                         -   $               -   $              -
+
+                                                                                                                                                $                         -   $               -   $              -
+
+                                                                                                                                                $                         -   $               -   $              -
+
+                                                                                                                                                $                         -   $               -   $              -
+
+                                                                                                                                                $                         -   $               -   $              -
+
+                                                                                                                                                $                         -   $               -   $              -
+
+                                                                                                                                                $                         -   $               -   $              -
+
+                                                                                                                                                $                         -   $               -   $              -
+
+                                                                                                                                                $                         -   $               -   $              -
+Total:                                                                                                                                          $               104,373       $               -   $       104,373
+
+                                                                                                                                                                                                                                                                 Attachment E
+
+                                                                             Report of Electronic Recording Equipment Purchased or Leased by Superior Courts
+                                                                                                                  July 2020 to December 2020
+
+Superior Court:                                San Mateo
+Contact Name:                                                         Rick Walery
+Contact Telephone Number:                                            650-261-5182
+Contact E-Mail Address:                                     rwalery@sanmateocourt.org
+Date Form Was Completed:                                            12/31/2020
+
+For the reporting period, did the court purchase or lease electronic recording equipment for use in a superior court proceeding?                                                          YES                 NO
+                                                                   If checked "YES" please provide the information requested below.
+
+Please return the completed report form to budgets@jud.ca.gov
+
+              Column A                                 Column B                           Column C                 Column D            Column E                  Column F              Column G             Column H                                 Column I
+                                                                                                              Was the equipment Is this a replacement
+                                   Indicate types of court proceedings                Indicate what the                                                                             If lease: Total cost Total purchase
+Indicate type, make, and number of                                                                                leased or     or upgrade of existing
+                                    in which the equipment is or will               equipment is or will be                                                  Total purchase cost      over the term of and/or lease cost                              Comments
+  equipment purchased or leased                                                                                  purchased?          equipment?
+                                                 be used                                   used for                                    (Y or N)
+                                                                                                                                                                                          the lease         (F + G)
+                                                                                                                   (L or P)
+
+Biamp, Tesira Forte VT, qty. 4             Misdemeanor/ Unlawful detainer     Audio Signal Processor (DSP)    P                   N                      $                  8,600 $                  - $           8,600 Courtroom J, K, L and P
+Biamp, HD-1 teleconferencing dialer,                                          Teleconferencing
+qty. 4                                     Misdemeanor/ Unlawful detainer     dialer/controller               P                   N                      $                  2,184 $                  - $           2,184 Courtroom J, K, L and P
+Shure, QLX-D2/SM58 wireless                                                   Wireless microphone and
+microphone and components, qty. 4          Misdemeanor/ Unlawful detainer     components                      P                   N                      $                  5,580 $                  - $           5,580 Courtroom J, K, L and P
+
+Audio Technica, 18" wired microphones
+and components, qty. 16               Misdemeanor/ Unlawful detainer          Wired microphone                P                   N                      $                  4,896 $                  - $           4,896 Courtroom J, K, L and P
+Audio Technica, 24" wired microphones
+and components, qty. 12               Misdemeanor/ Unlawful detainer          Wired microphone                P                   N                      $                  3,672 $                  - $           3,672 Courtroom J, K, L and P
+
+Microphone mounts                    Misdemeanor/ Unlawful detainer           Wired microphone components P                       N                      $                  2,260                      $           2,260 Courtroom J, K, L and P
+1/2 RU 2 Channel ENERGY STAR
+amplifier                            Misdemeanor/ Unlawful detainer           Amplifier                       P                   N                      $                  2,700                      $           2,700 Courtroom J, K, L, N, P and 4A
+Pennelcom, R6406-1032 equipment rack                                          Low-profile 6RU Equipment
+and components, qty. 4               Misdemeanor/ Unlawful detainer           Rack                            P                   N                      $                  1,946 $                  - $           1,946 Courtroom J, K, L and P
+FTR, XLR to Phoenix Adapter Cable
+18", qty. 48                         Misdemeanor/ Unlawful detainer           XLR to Phoenix Adapter Cable P                      N                      $                    980 $                  - $            980 Courtroom J, K, L and P
+AT, AT-8314-25 25' microphone
+extension cable, qty. 24             Misdemeanor/ Unlawful detainer           25' microphone extension cable P                    N                      $                    480 $                  - $            480 Courtroom J, K, L and P
+AT, AT-8314-50 50' microphone
+extension cable, qty. 12             Misdemeanor/ Unlawful detainer           50' microphone extension cable P                    N                      $                    360 $                  - $            360 Courtroom J, K, L and P
+
+AT, ATHM3X headphones, qty. 8              Misdemeanor/ Unlawful detainer     Monitoring headphonesw          P                   N                      $                    176 $                  - $            176 Courtroom J, K, L and P
+FTR, PHP13799HZ10ZE recording
+clock, qty. 4                              Misdemeanor/ Unlawful detainer     Recording clock                 P                   N                      $                  2,040 $                  - $           2,040 Courtroom J, K, L and P
+Stellar Labs, Ground loop isolator, qty.
+4                                          Misdemeanor/ Unlawful detainer     Ground loop isolator            P                   N                      $                     44 $                  - $             44 Courtroom J, K, L, N, P and 4A
+FTR, FTR Gold 6 Recording Suite
+software, qty. 4                           Misdemeanor/ Unlawful detainer     FTR Gold 6 Recording Suite      P                   N                      $                  3,980 $                  - $           3,980 Courtroom J, K, L and P
+FTR, FTR Gold 6 Monitoring Suite
+software, qty. 1                           Misdemeanor/ Unlawful detainer     FTR Gold 6 Monitoring Suite     P                   N                      $                  1,295 $                  - $           1,295 Courtroom J, K, L and P
+SafCord, Velco based cable covering,
+qty. 4                                     Misdemeanor/ Unlawful detainer     Velcro based cable covering     P                   N                      $                  3,840 $                  - $           3,840 Courtroom J, K, L and P
+
+Wiremold cable management, qty. 4          Misdemeanor/ Unlawful detainer     Wiremold cable management       P                   N                      $                  9,216 $                  - $           9,216 Courtroom J, K, L and P
+
+Panduit, conduit cabling, qty. 4           Misdemeanor/ Unlawful detainer     Conduit cabling                 P                   N                      $                    422 $                  - $            422 Courtroom J, K, L and P
+Dell OptiPlex 5070 MFF PC with
+mouse and keyboard, qty. 4                 Misdemeanor/ Unlawful detainer     PC                              P                   N                      $                  3,260                      $           3,260 Courtroom J, K, L and P
+                                           Y                                                                                                                                                            $       57,931

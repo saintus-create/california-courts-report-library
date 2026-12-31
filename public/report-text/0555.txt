@@ -1,0 +1,2416 @@
+Title: Use of Interpreters in the California Courts (December 2003)
+Report ID: 0555
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/interpreters-use1203.pdf
+Extraction method: Tesseract OCR (English; generated from rendered PDF pages)
+NOTICE: This is machine-generated OCR, not an official transcript. Recognition errors and layout loss are possible. Verify quotations, figures, and legal citations against the official PDF.
+
+--- TRANSCRIPT TEXT ---
+[Page 1]
+Judicial Council of California
+Administrative Office of the Courts
+Report to the Legislature
+on the Use of Interpreters in the California Courts
+December 2003
+
+[Page 2]
+Contents
+
+Executive Summary 1
+1 Introduction 3
+
+A. Legal Mandates 3
+
+B. Court Interpreters Program 4
+ll. Expenditures on and Use of Interpreters 8
+
+A. Statewide 8
+
+B. By County and Category ll
+
+C. Summary of Findings From 20 Sample Courts 13
+If. Availability of Certified and Registered Interpreters 7
+IV. Recommendations to Increase the Numbers of
+
+Certified and Registered Court Interpreters 19
+Vv. Conclusion 20
+Appendix
+
+i
+
+[Page 3]
+EXECUTIVE SUMMARY
+
+Provision 4, item 0450-101-0932 of the Budget Act of 2002 (Stats. 2002, ch. 379) provides
+
+that the Judicial Council shall report to the Joint Legislative Budget Committee and the
+
+Legislature’s fiscal committees regarding:
+
+1. An analysis of expenditures for each of the following categories of interpreters:
+interpreter coordinators, certified and registered interpreters, and interpreters who are
+not registered or certified, including provisionally qualified interpreters;
+
+2. An analysis of the availability of certified and registered interpreters and whether there
+are sufficient numbers of certified and registered interpreters; and
+
+3. Recommendations for increasing the numbers of certified and registered court
+interpreters to meet demand.
+
+The main body of this report provides a detailed response to and data for each of these
+
+items. Following are summary responses.
+
+A. Analysis of Expenditures
+
+Interpreter Coordinators. Of the $67 million appropriation for the Administrative Office
+
+of the Courts’ (AOC) Court Interpreters Program in fiscal year 2002~2003, $5.2 million
+
+was spent on trial court staff working as interpreter coordinators and staff interpreters. This
+
+represents a $500,000 increase from fiscal year 2001-2002. The trial courts reported 15.5
+
+authorized funded interpreter coordinator positions, 35 staff interpreters, and 471.1 pro
+
+tempore interpreters (see page 5) for fiscal year 2003-2004.' The data in Table 3 from
+
+Schedule 7A, Salary and Wages Supplement to the Annual Budget, detail court-reported
+
+allotments of staff in positions related to interpreting in the court.
+
+Certified and Registered Spoken Language Interpreters. To provide a detailed analysis
+
+of expenditures by category of interpreter, staff from the Research and Planning Unit of
+
+the AOC from October 1, 2002, to September 30, 2003, collected detailed information
+from 20 trial courts that were using the Court Interpreter Data Collection System
+
+(CIDCs), these courts included large, urban trial courts and small, rural trial courts as
+
+well as northern, central, and southern trial courts. The 20 courts accounted for 61 percent
+
+of the expenditures of the AOC’s Court Interpreters Program in fiscal year 2002-2003 and
+for 57 percent of total interpreting expenditures by the courts in the same period.
+
+The 2003 legislative report differs from the 2002 legislative report in that it contains data
+
+from a full year—October 1, 2002, through September 30, 2003. The data were obtained
+
+' The 2002 legislative report contained an error in its reporting on interpreter coordinators. Instead of “60.92
+
+interpreter coordinators,” it should have read “60.92 staff interpreters and 15.5 interpreter coordinators.”
+
+A cibes is an Internet-based data collection system used by the courts and the AOC to collect and analyze data on the
+
+use of and expenditures on spoken language interpreters in the trial courts.
+
+1
+
+[Page 4]
+from the CIDCS. This report also contains the most recent fi/-year expenditure data from
+
+the quarterly financial statements (QFS) for fiscal year 2002-2003 on all facets of court
+
+interpreting: court interpreter staff (excluding pro tempore interpreters) as well as travel
+and other operating expenses. Therefore, the data on expenditures by language and
+
+certification status that were obtained from CIDCS and are detailed in Tables 4 and 5
+
+should not be compared to the discussion of the full QFS data for fiscal year 2002-2003,
+
+which are detailed in Table 2.
+
+Spoken Language Interpreters Who Are Not Registered or Certified, Including
+
+Provisionally Qualified Interpreters. Approximately 14 percent of expenditures were on
+
+noncertified or nonregistered spoken language interpreters. Specific uses of noncertified or
+
+nonregistered interpreters varied widely, however, depending on the language and
+location.
+
+B. Analysis of Availability and Numbers of Interpreters
+
+Although 86 percent of expenditures were on certified and registered spoken language
+
+interpreters, the availability of such interpreters varies widely in the state. Specific
+
+language needs also vary widely with certain regions showing a growing need for South
+
+Asian and Southeast Asian languages while other areas show a growing need for Eastern
+
+European languages. Additionally, some courts report anecdotally that proceedings are
+
+sometimes delayed in order to ensure the availability of a certified or registered interpreter.
+
+Considering that California continues to attract large numbers of new immigrants, the
+
+courts will likely experience a steady increase in both the need for interpreter services and
+
+the diversity of languages in which those services are needed.
+
+Cc, Recommendations for Increasing Numbers to Meet Demand
+
+To address the chronic shortage of qualified spoken language interpreters, the AOC staff
+
+has developed a three-year plan that focuses on key areas such as recruitment, retention,
+
+and employee management efforts.
+
+Additionally, the AOC staff continued the following recruitment activities in fiscal year
+
+2002-2003:
+
+« Renewed the Incremental Rate Program, which provides working noncertified spoken
+language interpreters with a financial incentive to gain the skills necessary for
+certification;
+
+e Participated in a survey of private language schools to gauge the ultimate work goals of
+interpreting students; and
+
+¢ Maintained the Telephone Interpreting Pilot Project for rural counties.
+
+2
+
+[Page 5]
+I. INTRODUCTION
+A, Legal Mandates
+According to the California Constitution, “a person unable to understand English who is
+charged with a crime has a right to an interpreter throughout the proceedings.” In
+addition, the court must provide a spoken language interpreter for any witness who is
+unable to understand, or express him- or herself in, English well enough to be “understood
+directly by counsel, court and jury."
+The Judicial Council is charged by statute to administer statewide standards for spoken
+language interpreter certification, certification renewal, professional standards, and
+continuing education as well as interpreter recruitment. Certified and registered spoken
+language interpreters are required by law to meet certain standards through testing,
+completion of ethics seminars, and mandated continuing education.” Government Code
+section 68561 and rule 984.2 of the California Rules of Court require the trial court to
+appoint a certified spoken language court interpreter. Courts may use noncertified spoken
+language interpreters only after conducting a diligent search for available certified
+interpreters among state and federally certified court interpreters, administrative hearing—
+certified interpreters, and interpreter agencies. If the search is unsuccessful, the trial court
+must specifically qualify the noncertified interpreter and find good cause on the record to
+use him or her.
+During fiscal year 2002-2003, the Trial Court Interpreter Employment and Labor
+Relations Act, Government Code section 71800 et seq. (Sen. Bill 371; Stats. 2002, ch.
+1047), noticeably affected the field of court interpreting. The intent of the act is to provide
+for fair treatment of interpreters, greater access to the court system for those who need
+interpreter services, and sound court management. The Legislature aims for an orderly
+transition to an employment-based interpreter structure for those eligible interpreters who
+seek court employment. The Administrative Office of the Courts (AOC) is working
+diligently to assist the courts with this transition.
+The AOC and trial court staff have been heavily taxed by the myriad administrative tasks
+involved in this transition. For example, the act required the Judicial Council to develop
+rules for the creation and operation of Regional Court Interpreter Employment Relations
+Committees (RCIERCs).° The RCIERCs, in turn, had to set the terms and conditions of
+3 Cal. Const., art, I, §14.
+‘Evid. Code, § 752.
+{ Sen. Bill 1304, Stats. 1992, ch. 770, ; . ; ;
+Section ge 7@) provides for the creation of a committee to represent each of the four trial court regions: (1) Region
+
+1—Los Angeles, anta Barbara, and San Luis Obispo Counties; (2) Region 2— counties of the First and Sixth
+Appellate Districts, except Solano County, (3) Region 3—counties of the Third and Fifth Appellate Districts, and (4)
+Region 4—Counties of the Fourth Appellate District.
+
+3
+
+[Page 6]
+employment for court interpreters and adopt reasonable rules and regulations for the
+
+administration of employer-employee relations by April 1, 2003.
+
+By May 1, 2003, trial courts had to begin accepting applications from eligible’ certified
+
+and registered spoken language® court interpreters working in the trial courts as
+
+independent contractors under Government Code section 71804(b). By March 1, 2003, the
+courts had to identify eligible interpreters who had worked as independent contractors
+between January 1, 2002, and January 1, 2003, and present to the council and the
+recognized employee organization a list of these interpreters.
+
+AOC and trial court staff took on these and other Senate Bill 371 implementation tasks
+
+with minimal increase in personnel.” The state’s uncertain fiscal climate has posed
+
+challenging barriers to the AOC’s applications for funding to increase personnel (in both
+the trial courts and the AOC) to implement and administer the act.
+
+B. Court Interpreters Program
+
+Pursuant to Government Code section 68561(a), the council has “designated” eight spoken
+
+languages for which certification examinations are administered—Arabic, Cantonese,
+
+Japanese, Korean, Portuguese, Spanish, Tagalog, and Vietnamese. In 2000 the council
+
+designated an additional five spoken languages for certification—Armenian, Khmer,
+
+Mandarin, Punjabi, and Russian. Due to fiscal constraints, the AOC has not been able to
+
+obtain funds to develop examinations for all five of these newly designated languages.
+
+However, Armenian and Mandarin certification examinations will be completed and
+
+administered in March 2004, and the Russian certification examination should be
+
+completed by the fall 2004 testing cycle. AOC staff has completed a budget change
+request for funds to develop examinations for Khmer and Punjabi. Until all the new
+certification examinations are completed, the courts are using registered interpreters in
+these spoken languages whenever possible.
+
+e To become certified in a designated language, a spoken language interpreter must pass
+a state certification examination (with both written and oral components); register with
+the Judicial Council; pay the annual $85 fee; and attend a Judicial Council Code of
+Ethics workshop.
+
+« For any of the nondesignated spoken languages or the five newly designated spoken
+languages, an interpreter can register with the Judicial Council by passing an English
+proficiency exam (with both written and oral components), registering with the Judicial
+
+" Govt. Code, § 71804(@) provides that an interpreter is eligible for employment if (5) he or she is certifiedor
+
+registered; (2) he or she has provided services to the same trial court as an independent contractor on at least either 30
+
+court ys or portions thereof in both calendar years 2001 and 2002, or 60 court days or portions thereof in calendar
+
+year 2002; (3) he or she has applied for the position or court interpreter pro tempore prior to July 1, 2003; and (4) the
+
+gourt has not rejected his or her application fox cause. . .
+
+2 a cede an lagcpratats Program voce ved funding fo foun segional oordindeors fo fciitte cross
+
+h Court Interpreters Prog ig i
+
+assignments intra- and interregionally,
+
+4
+
+[Page 7]
+Council; paying the annual fee of $50; attending a Judicial Council Code of Ethics and
+orientation workshop; and attending a Judicial Council Orientation Workshop.
+¢ To maintain certification or registration, a spoken language interpreter must submit
+proof of 30 hours of continuing education and 40 law-related professional assignments
+biennially.
+The AOC maintains a Master List of Certified Court Interpreters of Designated Languages
+and Registered Interpreters of Nondesignaied —
+Languages. Table 1 breaks down, by
+. interpreters, by Language
+language, the current total of 1,200 certified [aac t—<“<~sSsSC<“<tsi‘s;‘;*™*~*S‘*
+interpreters in the eight designated languages.
+An additional 406 interpreters are registered in
+one or more nondesignated or newly designated
+languages, for a total of 1,606 certified and 6
+registered spoken language interpreters.
+Spoken Language Interpreters Total 1,200
+Since July 1, 2003, spoken language interpreters Source: Court Interpreters Program, AOC, Gctober 2093
+used in the California court system can be divided into two categories—pro tempore
+employees and independent contractors. Pro tempore employees must be certified or
+registered. Independent-contract interpreters may be certified, noncertified, registered,
+nonregistered, “opt-out,” or provisionally qualified. These categories correspond to the
+languages the interpreters speak, their employment status under SB 371, and the level of
+screening they have passed. Definitions of the categories and subcategories follow.
+e Pro tempore employee: A certified or registered spoken language interpreter who
+accepted employment with a superior court on or after July 1, 2003.°
+© Certified interpreter: A spoken language interpreter who has passed the
+certification examination in one of the fourteen designated languages for which
+there is currently an examination, has attended the Judicial Council Code of Ethics
+workshop, and meets biennial continuing education and professional requirements.
+© Registered interpreter: A spoken language interpreter who has passed an English
+fluency exam, has attended the Judicial Council Code of Ethics and orientation
+workshops, and meets biennial continuing education and professional requirements.
+A registered interpreter may interpret in any of the nondesignated spoken
+languages, as well as in any of the five newly designated languages until
+certification examinations are created.
+© Govt. Code, § 71803(a) reads in pertinent part: “In each trial court, there shall be a new employee classification
+entitled ‘court Inlerpretee pro tempore’ to perform simultaneous and consecutive interpretation and sight translation in
+spoken languages for the trial courts.
+a)
+
+[Page 8]
+e Independent contractor: An independent-contract court interpreter of a spoken
+janguage other than those independent contractors who opted out of pro tempore
+employment under the provisions set forth in Government Code section 71802(b)
+{known as opt-out independent contractors). “Regular” independent contractors may
+be certified or noncertified, registered or nonregistered.
+
+o Noncertified interpreter: A spoken language interpreter who interprets in the courts
+in one of the designated languages but has not yet met certification requirements.
+
+o Nonregistered interpreter: A spoken language interpreter who interprets in the
+courts in one of the nondesignated languages or the newly designated languages that
+do not yet have certification examinations but who has not yet met registration
+requirements.
+
+o “Opt-out” independent contractor: A certified or registered court interpreter of a
+spoken language who qualified to opt out of employment under the provisions set
+forth in Government Code section 71802(b).
+
+© Provisionally qualified interpreter:'' A spoken language interpreter who interprets
+in the courts in any language who has: passed the written examination for that
+language, taken the Judicial Council Code of Ethics workshop, been provisionally
+qualified under rule 984.2 of the California Rules of Court, and applied for and been
+accepted in the incremental rate program.
+
+American Sign Language Interpreters
+
+In September 2003, the Court Interpreters Program (CIP) Unit of the AOC’s Human
+
+Resources Division assumed administrative control of the American Sign Language Court
+
+Interpreters Program, which was previously under the charge of the Access and Fairness
+
+Advisory Committee’s Interpreters for the Deaf and Hard of Hearing Working Group.
+
+Access and Fairness Advisory Committee staff from the Office of the General Counsel
+
+supported the working group.
+
+Since 1996, the California Coalition for the Deaf and Hard of Hearing (CCASDHH) and
+
+the Registry for Interpreters for the Deaf (RID) have been the two programs that certify
+
+interpreters for the deaf and hard of hearing on behalf of the Judicial Council. CCASDHH
+and RID submit a biennial progress report to the Access and Fairness Advisory Committee
+
+"' Any noncertified or nonregistered interpreter interpreting on the record in a criminal or juvenile proceeding must be
+
+provisionally qualified under rule 984.2 of the California Rules of Court. In 1999 the Judicial Council created a
+
+program to provide a financial incentive for noncertified or nonregistered dnieeprsters to obtain certification. Under
+
+this program, an interpreter who has submitted proof of the following is eligible for an additional $13/half day or
+
+S2sffull day for two years: The interpreter must pass the written exam and attend a Judicial Council Code of Ethics
+
+workshop. In addition, the interpreter must take the oral exam within 24 months of provisional qualification to retain
+
+the higher rate, Out of 25 participants in the program, 12 have obtained certification or registration since its inception.
+
+For the purposes of this study, expenditures on provisionally qualified interpreters are included in the discussion of
+
+expenditures on noneertified, nonregistered interpreters.
+
+6
+
+[Page 9]
+of the Judicial Council to demonstrate full compliance with the Guidelines for Approval of
+Certification Programs for Interpreters for Deaf and Hearing Impaired Persons."*
+In fall 2000, the advisory committee’s Access for Persons With Disabilities Subcommittee
+determined that an insufficient number of qualified, certified court American Sign
+Language (ASL) interpreters are available in California. The progress reports revealed
+that only 39 persons were certified to interpret during legal proceedings in the California
+courts. Three years later, this number has increased to a mere 43.
+CCASDHH and RID are responsible for establishing and maintaining their certification
+processes, including testing, certification, renewals, and continuing education requirements
+for ASL interpreters. In fiscal year 2003-2004, the CIP Unit will carry out an
+investigation into recruitment and retention of ASL interpreters and the use of ASL.
+interpreters in California, in addition to overseeing the certification processes of
+CCASDHH and RID. These findings will be reported in the 2004 report to the
+Legislature.
+” The Judicial Council adopted these guidelines in 1992 in an effort to monitor the performance of the entities it
+designated to certify American Sign Language interpreters.
+
+7
+
+[Page 10]
+ll. EXPENDITURES ON AND USE OF INTERPRETERS
+A. Statewide
+All trial courts in the state report their expenditures on interpreting in Quarterly Financial
+Statements (QFS) to the AOC. The QFS for the courts in this study for fiscal year 2002—
+2003 are reported in Table 2. These data are reported in broad categories that include
+expenditures on personnel (court staff who administer the court interpreter programs as
+well as court staff employed as interpreters); expenditures on contract, per-diem
+interpreters; and expenditures on travel. Another source of statewide data on interpreters is
+the Salary and Position Worksheet—compiled by the AOC and reported on Schedule 7A,
+Salary and Wages Supplement to the Annual Budget——in which all trial courts report the
+salaries and job titles of authorized, funded staff as shown in Table 3. A third source of
+statewide data is the biannual report on each trial court’s use of registered, noncertified,
+and nonregistered interpreters. A fourth source of statewide data is CIDCS, the Internet-
+based data collection system in use by most of the superior courts in California.
+Beginning in the second quarter of fiscal year 2002-2003, the AOC launched a centralized
+Web-based data collection system for tracking expenditures on interpreter services by
+language, case type, and event type. Known as the Court Interpreter Data Collection
+System (CIDCS), this system is linked to all 58 trial courts through Serranus, the judicial
+branch’s internal Web site. As of November 1, 2003, 51 of the 58 courts had input data
+into the system.
+CIDCS was created to supplement expenditure data on the use of interpreters in this report
+and in the budget change process. Due to the historical development of trial courts under a
+dual state-county system of funding, each trial court tracks detailed information on
+interpreters differently. Although estimates provided by the courts for the budget process
+distinguish between expenditures for two different categories of interpreters—that is,
+estimates of certified and registered expenditures are separated from those of noncertified
+and nonregistered expenditures—no distinction by language is made in these estimates.
+For fiscal year 2003-2004 and beyond, the AOC will be able to draw reports from CIDCS
+on use by language, certification status, and case type, subject to the superior courts’ fully
+using CIDCS to log interpreter assignments.
+The data presented in Section C and the appendix are taken from CIDCS for the period
+from October 1, 2002, through September 30, 2003—the first year of the system’s use.
+Table 4 illustrates data from 20 courts that reported full information on interpreter usage in
+CIDCS from October 1, 2002, through June 30, 2003, as well as two months of data from
+Los Angeles (December 2002 and March 2003.) Through a special arrangement with the
+Court Interpreters Program, the Los Angeles court enters only one month of every quarter
+into CIDCS due to heavy usage of interpreters and low numbers of staff. Table 5 illustrates
+8
+
+[Page 11]
+data from the 19 courts that reported full information from July 1, 2003, through
+September 30, 2003, when SB 371 first went into effect.
+Data were collected on full- and half-day interpreting sessions by language and
+certification status as well as by other information such as case type and the number of
+cases. Only expenditure data by language and certification status will be presented here.
+The data are broken into two tables. Table 4 details the information provided by the 20
+sample courts from October 1, 2002, through June 30, 2003. Table 5 details the
+information provided by 19 sample courts” from July 1, 2003, through September 30,
+2003, the first quarter of interpreter data collection when SB 371 was in effect. Table 5
+also illustrates the impact of SB 371 by presenting the data broken down by pro tempore
+employees; contract, per-diem and opt-out interpreters; and noncertified or nonregistered
+interpreters in both language categories (designated and nondesignated.)
+The 20 sample courts—-which include courts of all sizes, from large urban courts such as
+San Diego to smaller, more rural courts such as Tuolumne—reported that they had used
+more than 67 languages during the period from October 1, 2002, through September 30,
+2003. As Table 4 illustrates, these 20 sample courts accounted for more than 61 percent of
+the $67 million total spent on court interpreting in California and for 57 percent of the
+approximately $1.9 billion total expenditures of the state trial courts in fiscal year 2002—
+2003.
+‘Phe Superior Court of Les Angeles County did not provide any data during this period.
+
+9
+
+[Page 12]
+| £/€/2)¥]e/8/2/2/2/2 ¥ £)2]/2/ 2] ¥/¥/s/ 8] |slals g
+& @lm|AlR[S/Slelaja/R imi klele|hlalal mln Ed
+ae ale Bt Sys a aele a misja aele eis! [qy/sisy
+| |g Sees 4/5) =| 3) 4]3) ae) si6)o 818) al els 3s} jaye
+a ee (| yeas
+|Beeee | | : oe aaa -
+| i2sRes Poy i EE i
+| fsa | ; ; ;
+esceg . | Py yy |
+go wy | \ :
+x | |
+a \ ibd i { |
+_ aisle s/ais s/s/s/s/slsl8/2lslaizisis! [slsles
+H o miei ml aia A SISA SlAlS/S/SiBiS aio, [SIs] e
+PLB ESAS Sialaleia mlaimleln|tja/siajpe/ein) RISE
+ESRB |S A Ai eis aja sfela[slei]alm|a[aja/sis| | RIRIS
+£38 6 |ei| 0
+[geoz 1 | i i
+m Ssge) | ' | roy oo
+eo 88a oa | j
+sg £228: Ly dy Poy
+Nie oe x! i iE j bob og
+Rr tt pt hoa ©
+a | i i g
+oo i y j a
+S I bc: ee i Ls sf Hise cali a
+by 8 eielulalmiwin i ajinimlol|u Pari 8
+ae SIS SS BiVSis Sas Aae[aieisis|s! jaisial &
+s 3 APMIFIT Tima sero a esiewtimpea) IRS el s
+Ral = [alole o|Ssiania) Si io/Njre|elalr oi axlalaic TM g
+ital — el NO nla imin| + ml] Tl in| stl apm) ao) inim| Ni wIN| we >
+fom FF GA) Ye 9 | Sea PS) RS enact [etl pst Adele] os
+ae eel ee i aysfay §
+ra a a t : i siniel =f
+ral ' SpNje] s
+ie |
+, OE | | 5
+g 8 Hy
+2 6 | Pi a
+o 5 i I z
+2 well wel ele) el ele we) oll al ie) ola) | w]e] wl ila
+a | t+ Ps
+Pel mlololala ain|s alujelelmlelzieln[rio wlalel £
+g miolmjaln|aiwlAlalololel|y Alenia) riq RjOIN| =
+ro a SIL APE ANIL AN Se a Aen ease) | Slminy 2
+5 g slsiaha s|alajajalsloig|aidiain|rlals fled fot Bs
+a) ef | BU | ea) leo) | | Se ce | ees he eS wormia iri
+6 Fe welelelelarmfalaye tse ls i) al ales S) Pepel Ay oo
+£ 3S alslulalr|als|a)l Sl aia] salad) ald| f) aya} pale yg
+= = AAR |S oe Slalai a ap a a | olaln| =
+5 g [Sia | : ; Bani
+3 § | | yo | | petal §&
+ef Piya Pig dl | | al yay 3
+3) 8 | i ' ' i 2
+e 4 \ i i : | 3
+EE fae a al alll x :
+fe Lelelele|ele ololel a elele eelelsle el [alee f
+a | 1 ry i “Te s
+x Pye fa / ' 7 oo
+5 | j j | gs
+is 4
+° | | | oe ge
+e | | %. Ry go
+ty j tot Poy og . Oo
+| al lal | Jeleld 5 | L
+2 ‘el isl | |B els j 2| | ~ sé
+a (Els 2) |2)5)§|3) |2 o > le ge
+E §/2/5) /2]3/2/8] |§ 3 |Z 2) |S gs
+&) 2.8 2)3/2/S s)2/ 8/2 2) 8) 2/2/2)2 2 2/5 ge
+vl ol S/Pl 8. cg sie SiE/s/=2/§]2/8/0 $15 a
+2/5) 2! 3) 5/8) S$) 8] S$] s| 8] $/8)§) 2) ae) ciz Sa
+a elcié oi elelols|& Ssl8lola) 2) s\¥ Ew
+Bs glo Zo) sis a Sivigie £elojs wile 2
+oe) ig BlialFlG! gid BjpaiPl giz a es
+e|/Z1 Elo} 2/9 o Ei L]Sic s/S)e/E sles oie
+</O 6 5\= E/S|s/ fle! 6) G)4l ge slelZ/ 2/9] ea ait Ss
+vlc 5/Slel€/cle/Sle Els cle 8) S/S) S|) 4lalye alae
+o| a| a] Ye) al ol a] ol S) a) 2) 2) ma) Sle] Bl) es) ml ept Sie &
+SH HV LC]H/S HB FE/H ZS:Tl Hla HB) 2/O\/F | 41) Ss) as] a] ore a
+ag eee ee a a re a? c= £
+i] Ss 3 sisl3/si/s|s|s 5 3i5/s 3] 3/5/5/5]/3]8)R/ 2]e S
+ha gigle ele eiele elel ec clere le ee ec creo} | Stee
+7 5)5/515:515)5)5)5)5!5:5/5)5:5/ 5:5) 3/5) Slole Ee
+! 66/8!) 3) 5'5/6/ 3) 515:51'5, 5/5: 91510 S| 5] Ss al Si ols &
+| HS soe ae cae e Goes oye eo eS ae
+cieclelolejelei eae}? et el er efbebel] ed ede] el el eye =1S =
+i ae 2 5/3) 8 3/2)2 5.55 Ae S 8/8/28) 3/8) 5) so) sie s
+| 51o| 8) b Sl5|o) Bi blo) GB So) oe S15! S SF) Sale 28 2
+i Sia/e/e,ajalo a g)a/e)a aia.a aja/e)s|/o ¥isis =
+Pe 3 32 212 223 2 Zag a2 2)F 2 218 S25
+_ FG GAA GBA SAA BGG a Apsfaepalss
+
+[Page 13]
+Table 3: Fiscal Year 2003-2004 Authorized, Funded FTE Staff
+in Court Interpreters Program as of July 30, 2003
+Pro Tempore Statt Interpreter Total Interpreter Total Interpreter ae
+Interpreters (1) Interpreters Coordinators Staff FY 03-04 Staff 02-03 ook
+Alameda 0.0 0.0 0.0 0.0 0.0 0.0
+Butte 00 OG 0.0 0.0 0.0 00
+Cataveras On Oo 0.0 Ot 0.0 On
+Colusa 0.0 00 0.0 0.0 9.0 0.9
+Contra Costa 6.0 0.0 0.0 oo 00 9.0)
+Et Dorado 0.0 6.0 0.0 eo 00 0.0
+Fresno 9.0 6.0 0.0 60 50 10)
+Glenn 00 0.0 0.0 6.0 oo 9.0
+Humboldt a0 0.0 0.0 0.0 0.0 a0
+imperial 00 3.0 0.0 3.0 3.0 9.0
+Kern 0.0 20 1.0 3.0 30 0.0
+Los Angeles 352.0 oo 7.0 359.0 70 352.0
+Madera 5.0 6.0 O8 5.0 a0 5.0
+Marin 50 0.0 0.0 50 0.0 5.0
+Mendocino 9.0 6.0 0.0 00 0.0 0.0
+Merced 9.0 0.0 0.0 00 10 +109)
+Mono 1.0 0.0 0.0 10 oo 1.0)
+Monterey 0.0 0.0 0.0 0.0 1.0 “1.0
+Napa 0.0 0.0 0.0 6.0 oo a0
+Nevada 0.0 0.0 0.0 0.0 oo oo
+orange 34.0 1.0 0.0 35.0 10 34.0
+Riverside 0.0 1.0 0.0 1.0 1.0 0.0
+Sacramento 3.0 2.0 0.0 5.0 20 3.0
+san Benito 90.0 0.0 0.0 0g 0.0 0.0
+san Barnarding 42.0 0.0 0.0 42.0 0.0 42.0]
+san Diego 10.5 7.0 00 175 78 96
+San Francisco 0.0 4.0 00 00 0.0 0.0
+San Joaquin 0.0 0.0 0.0 0.0 oe eo
+San Mateo 00 0.0 1.0 10 10 a0
+Santa Barbara 1.0 5.0 Os 65 55 1.0
+[Santa Clara 65 0.0 0.0 65 08 65
+santa Cruz 0.0 0.0 10 4.0 1.0 0.0
+[shasta 9.0 0.0 0.0 9.0 0.3 -0.3
+Siskiyou 00 0.0 0.0 0.0 00 a0
+Sctano 0.0 4.0 1.0 26 20 oo
+Sonoma 3.0 0.0 1.0 6.0 1.0 5.0
+Stanislaus oo 1.0 1.0 2.0 20 00
+Sutter 1.0 00 60 1.0 00 1.0
+Hrehama 10 1.0 0.0 20 1.0 1.0
+fFutare 4.0 oo 00 4.0 oe 40
+[Trinity 0.0 0.0 0.0 0.0 0.0 0.0
+[Tuclumne 0.0 0.0 0.0 0.0 0.0 0.0
+Ventura 0.0 5.0 1.0 6.0 6.0 0.0
+ato a8 0.0 10 1.0 4.0 0.0
+Yuba 9.0 0.0 60 0.0 0.0 00
+Statewide ayia 35.0 15.5 521.6 52.65 468.95
+(2) Pro Tempore interpreters are an added category due to $B 371, These numbers will be updated quarterly with the Quarterly
+Financial Statements.
+il
+
+[Page 14]
+T THelolel T T n
+Sa, ERS SR ASSO) Aliale ale Slajala [5 = 32 =
+oes rE | ay t 9/8
+rn | | : Pela d | i *
+i382 |
+aa bid REPEL i | ‘|
+ssa iit piel i me
+ee slele ele leis aleleldlelz dlele gle ele cg eels
+ES I ES Ds Sed a ba ds dsl ed Do
+ee 7 ay eed mee ase
+(8s | j i | | j
+heel Ey Et im i
+a? LE Let i i i
+(ge lalelelalelelelelolelslelelejaicls 4lelalslaleinieialale
+= |sisigigis/gle/siajais/aiaisiaisiaigje|s}sis}gialalsia
+ie FEE FEE Cee EEE EEERCEer cEEE EEE
+|]. iglsislelsigis|sjsigisigisig)cis]<)a|4/) 2 [5/5] 41°) 5/2] |
+1s Sa ae" BSE)S RS SIF A gl Pials
+ries jet ry tat a er
+=| 2 | " im ‘lal ae
+EZ) 5 [olalo) ole ofalola]alolu]ol a wlaia vfalolulajalela «]ala
+3F 7), eel elelclalelelalaleielalel eis!
+* lp | | ogee sslaatalgels alga
+205 1 | BS FeSaSE SER SSSSS Ss
+MARdRaS rc ei bare ears ralsimin| ales
+esa eet | | i Lp rapa
+Sslfep ea | | j er
+te OMA Ree
+oS eleleleleeleeloleelelalelalel a! | 4
+Se ea nol =! 5
+asl 1 slesle geleaiagalslelcels| le 3
+S| 7.) 8) Geee eee et Ed /efan) sei miayaai alarm oleae 1 2
+Ss S41) celeelsieis/sigieidizigiaisisi") isjels
+Fee ARere ry | - -
+AMER | my pie
+B22 by | g 3
+ee | | if | ; OU
+els | LR Lae oles] nl ao) a] olen alan! nl on] | of a] | 2 s
+34+ ics 16
+-| Pda ee ee ee as 2
+es igsiglsisigisiise asl: 2
+s|| peeeeeseey RE :
+SEES el
+ef Sis meee he 3
+se ge fi Se ae oe ay dale é
+ghsspe) |i | PR US oe at toh |S a é
+215 a= i ee OR ¢ Hl
+Bes i CUP lag ee ys & a
+223 lcisigiiyssiis sls oe Z
+Re) aaela S/S ee Et aaye a pe
+ossisiggisjssict a ise e q
+aay esp ss E
+Fe |) Pe wk OU GG
+BL ivelelelselelniL ELE Use tpg 8
+Psy ] rt H i i Prry2 2 : 8
+Pia iy dy byeey ye Palla) ate Be ef 8
+so | ii | jf i aig $922
+ay | sis} | | Lil JEEfe S25 &
+fade sof | fee ee eis
+a | S| oi | erig tag
+aly Ly deb yd] a8) | sl lesei speed?
+Coen rly 2) i } g)aLi ) | is ig} j¢@g¢eFenfe
+Pia it i lye i | |e) | i pisl 22g eR Fe 258
+hy 1 3 al [sis Cle alse bbb es PEs
+|| 2 S) felelgy | Zz Lost |22e e228 522
+Lt 5 A bie leg Pet gigeiis
+: a Pil ttl i] a (ee | ge gal [22s h 222228
+Rl Pid El iS) 2 Sl8) (BS) [feliz fe a2eiads
+i |) dew] | faleS i feist |gigle [2a] ise) fs2222i353
+Li og | gls/sielst | false) [28 | [Ss] _lyiel jsgsigeegie
+EAE ERE ECE ECEECRCERCEERECRELEESE ETERS
+1 | le\s]2sisje 2)S isis fale gelsisiglel<|slgct 22322223: 8
+a =/3}2 1ef8 a[e/B 22 8 sles seiZl ae eee ejsigjgli i 2 222: eis
+ASS See szis Pe eG Siz VSR eels se sess sess
+
+[Page 15]
+asa LELEE EL LI aan HT |
+
+Jee mt crn
+(Ee
+vm leak Load
+PT I) EEE iat
+I Ge UE eu
+
+[Page 16]
+B. By County and Category
+Each court sends an annual report to the AOC listing the number of authorized, funded
+positions by position title and program budget area. This report is called Schedule 7A,
+Salary and Wages Supplement to the Annual Budget. In July 2003 the trial courts reported
+more than 520 full-time equivalent (FTE) authorized and funded staff positions in the trial
+courts’ interpreter programs for fiscal year 2003-2004. The overwhelming majority of
+these positions were staff interpreters and pro tempore interpreters (as defined by SB 371).
+Not ali the courts employ staff in their interpreter programs. As Table 3 shows, only about
+40 percent of the superior courts-—-24 of 58—reported authorized funded staff in the
+interpreter programs for fiscal year 2003-2004. Differing staffing levels and patterns in the
+court interpreters reflect the range of current interpreter usage throughout the state. Most
+courts still rely primarily on contract interpreters; however, SB 371 has caused an increase
+in the number of pro tempore interpreters. Many courts also use court personnel, such as
+courtroom or calendar clerks, to assist with interpreter coordination in addition to their
+other duties, but these positions are not listed in Schedule 7A.
+The Judicial Council established statewide standards for interpreter pay and authorized
+increases in the amounts paid for full-day and half-day interpreting effective January 1,
+1999. Two additional increases were authorized and made effective on July 1, 1999, and
+July 1, 2000." Table 6 shows the changes in payment over time. Certified and registered
+interpreters are currently paid 32.5 percent more for a full day of interpreting than they
+were when the Judicial Council first established statewide standards for interpreter pay in
+January 1999, At the same time, the Judicial Council lowered the wages paid to
+noncertified and nonregistered interpreters to provide a financial incentive for new and
+existing court interpreters to become certified or registered. Despite the increases in pay
+for certified and registered interpreters, compensation for interpreters in the state trial
+courts still lags behind the $305 paid to federally certified interpreters for a full day. The
+Judicial Council sought but did not receive funding for further rate increases in fiscal year
+2001-2002, and it will continue to strive to ensure that California rates are made
+competitive with the federal rates.
+i Table 6: Rates Paid for Interpreters
+Certified (Registered Noncertified (Nonregistered
+Sees
+Full Da Change Da Change Da Change | Half Da’ Change
+ee eee
+7/1/99 243
+geo] 7s} 8 92 o
+* Prior to 1999, pay rates for interpreting varied among different courts.
+i4
+
+[Page 17]
+Cc. Summary of Findings from 20 Sample Courts
+
++ Needs for interpreting in the state courts are dominated by Spanish. Of the $14
+million in expenditures reported in the 20 sample courts during the first year of CIDCS
+usage, 80 percent were for Spanish language interpreting.
+
++ Needs for interpreting are also dominated by the largest court in the state, the
+Superior Court of Los Angeles County. In the first year of CIDCS use, the Superior
+Court of Los Angeles County reported two months of interpreter data (December 2002
+and March 2003). These two months accounted for approximately 31 percent of the
+total interpreter expenditures reported by the 20 sample courts during the first year of
+CIDCS usage. The influence of Los Angeles is evident in examining the frequency of
+Korean and Armenian interpreting in the courts. Neither Korean nor Armenian
+interpreting was a significant expense in the smaller courts in our sample. The need for
+Korean and Armenian interpreting in the Superior Court of Los Angeles County, where
+these languages are the second and third most frequently used, makes them the second
+and third largest expenses, respectively, after Spanish in our sample (see Table 4).
+
++ Statewide, the trial courts have very diverse interpreting needs. As the example
+from the Superior Court of Los Angeles County indicates, statewide trends may not
+reflect needs for interpreting in individual courts. For the 20 courts in our sample,
+interpreters were-used in more than 64 different languages, from Albanian to
+Vietnamese, during the first year of CIDCS usage. The expenditure data examined for
+this report indicate the following:
+
+o Differing interpreting needs across courts can be seen in the diversity of the
+languages with the highest expenditures. Although interpreting expenditures were
+highest in Spanish in every court, no two courts had the same language for the
+second highest expenditure. Asian Indian languages and Russian were the second
+highest expenditures in four courts, while the “Other” category used to capture
+mostly Meso-American languages was the second highest expenditure category in
+three courts.
+
+o South Asian, Southeast Asian, and Eastern European languages are increasingly
+important, In many of the courts, including many of the smaller courts such as the
+Superior Courts of Shasta and Placer Counties, South Asian, Southeast Asian, and
+Eastern European languages have become particularly important. In both the Shasta
+and Placer courts, languages from these regions accounted for approximately half of
+expenditures on interpreting during the first year of CIDCS usage. In the Superior
+Court of Sacramento County, Russian, Hmong, and Armenian account for over 27
+percent of total expenditures on interpreting, while Spanish accounts for
+approximately 42 percent.
+
+© The availability of certified and registered interpreters varies across courts.
+Although the majority of interpreting needs statewide are met with certified and
+
+is
+
+[Page 18]
+registered interpreters when available, within individual courts the availability of
+certified and registered interpreters varies considerably. For instance, while in the
+Superior Court of San Diego County 93 percent of interpreting was performed by
+certified or registered interpreters, in the Superior Court of Lassen County certified
+or registered interpreters did no interpreting.
+
+© The influence of the size of the court on the availability of certified and registered
+interpreters is not clear. {t would appear that larger courts have the advantage of
+being able to draw from a larger pool of certified and registered interpreters. The
+Superior Court of San Diego County, for example, is able to meet 100 percent of its
+needs for interpreting in Spanish and Russian with certified and registered
+interpreters. However, it also appears that smaller courts have found certified and
+registered interpreters to meet their needs. In the Superior Court of Del Norte
+County, certified or registered interpreters have performed 100 percent of
+interpreting. Additionally, in the Superior Court of Tuolumne County, certified and
+registered interpreters have performed 100 percent of interpreting in Korean and
+Hmong.
+
+16
+
+[Page 19]
+I, AVAILABILITY OF CERTIFIED AND REGISTERED INTERPRETERS
+The proportion of California’s population that is foreign born—26 percent—is higher than
+that of any other state. S California is also the most linguistically diverse state, with 224
+languages and innumerable dialects spoken here.'® According to the 2000 U.S. Census,
+39.5 percent of Californians (12,401,756) speak a language other than English in their
+homes, which represents an increase of more than 4 million from 1990, The 2000 U.S.
+Census also revealed that 20 percent of the state’s population (6,277,779) reported not
+being able to speak English well and that 3.5 percent, or 1.11 million, of California’s 31.4
+million residents over age 5 were linguistically isolated or spoke no English at all.
+California’s statistics on legal immigration show an increasing rate of growth in ethnic
+groups unlikely to speak English as a first language. According to statistics released by the
+California Department of Finance,"” yearly legal immigration to the state averages more
+than 200,000. In the period 1990-2000, legal immigration to California was 2,186,774.
+Population increases during this period were particularly significant among ethnic groups
+unlikely to have English as their first language. !®
+Although there are more than 1,600 certified and registered spoken language interpreters in
+California, the state’s trial courts are facing a critical shortage of qualified interpreters. As
+already discussed, the availability of certified and registered interpreters varies widely
+among courts. The needs for specific languages also vary widely among courts, with
+certain regions showing a growing need for South Asian and Southeast Asian languages.
+In all of the courts sampled, the availability of interpreters in languages other than Spanish
+varies. Some courts report anecdotally that proceedings are being delayed in order to
+ensure the availability of a certified or registered interpreter. Additionally, Government
+Code section 71802(c)(2) limits the use of independent contract interpreters to 100 days
+per calendar year in each county. This limitation poses an additional threat to superior
+courts when attempting to obtain certified and registered spoken language interpreters for
+ail cases in which spoken language interpreters are mandated. The AOC staff, with the
+help of interpreter coordinators, is surveying the state’s courts to determine the extent of
+this threat and will choose an appropriate course of action after all data have been
+gathered,
+
+Additionally, it is unlikely that 43 certified ASL interpreters are enough to meet the need
+for sign language interpreting in the state’s courts.
+\? Public Poticy Institute of California, Just the Facts: Immigraticn in California July 2002),
+vy United States Census, Language Use and English Ability, Persons Five Years of Age and Older, by State (2000).
+°" California Department of Finance, Legal Immigration to California by County, 1990-2000.” :
+
+California Department of Finance, Race-Ethnic Population Estimates: Components of Change in California
+Counties, April 1990—July 1999.
+
+17
+
+[Page 20]
+It is clear that California will experience a steady increase in both the need for court
+interpreting services and the diversity of languages in which those services are needed,
+while not having enough interpreters to meet these demands.
+
+18
+
+[Page 21]
+IV, RECOMMENDATIONS TO INCREASE THE NUMBERS OF
+CERTIFIED AND REGISTERED COURT INTERPRETERS
+
+In 1998 the Judicial Council became responsible for setting payment rates and other
+
+compensation policies for court interpreters. In addition to the recruitment activities
+
+described on page 2, a multipronged strategy is in place to overcome the critical shortage
+of certified and registered court interpreters. The components of this strategy include:
+
+« Increased rates and an improved incentive-based rate structure to attract and retain
+certified and registered court interpreters;
+
+« Active recruitment of individuals fluent in the languages most commonly spoken,
+through public service announcements and job fairs at high schools and universities;
+
+* Collaboration with schools and universities (the nation’s first bachelor’s program in
+interpreting and translating has now been developed at California State University at
+Long Beach);
+
+« Development of a plan highlighting specific steps to incorporate ASL interpreter issues
+into the AOC’s Court Interpreters Program;
+
+* Development of standards and/or rules related to the use of team interpreting for
+spoken language interpretations in trials of long duration;
+
+¢ Development and implementation of a refresher course for interpreters who wish to
+return to the interpreting profession after being on inactive status;
+
+¢ Creation of a policy or rule of court to establish standards for authorizing translation of
+documents of criminal proceedings in a format and manner approved by the Judicial
+Council;
+
+« Expansion and implementation of a mentoring program in which experienced court
+interpreters serve as counselors and guide new interpreters in languages other than
+Spanish;
+
+¢ Creation of a plan to work with spoken language and ASL interpreter associations to
+address language access issues;
+
+« Development of a resource manual for court interpreters, including relevant rules of
+court, statutes, protocols, practices, standards, and service-related statistics; and
+
+¢ Development of a plan to seek funds to assist prospective interpreters of languages
+other than Spanish in attending courses and workshops in legal interpreting.
+
+Since January 1999, the Judicial Council has raised the pay rates for certified and
+
+registered spoken language interpreters three times. The rate is currently $265 per day
+
+statewide. (Prior to 1999, rates were set by local trial courts and varied from $114 to $210
+per day). However, California’s per diem rate for certified and registered spoken language
+interpreters remains lower than the federal rate of $305 per day. Additionally, interpreters
+can earn significantly higher compensation for conference interpreting in the private
+sector, where rates range from $400 to $800 per day.
+
+19
+
+[Page 22]
+Vv. CONCLUSION
+
+As tables 4 and 5 show, certified or registered spoken language interpreters performed the
+vast majority of ail interpreting in the trial courts. From October I, 2002, through June 30,
+2003, 87 percent of expenditures on interpreters in all languages in our sample of 20 courts
+were for certified and registered interpreters. From July 1, 2003, through September 30,
+2003, the percentage was 84 in our sample of 19 courts. In designated languages, these
+figures are still higher—with 89 percent of expenditures for spoken language interpreting
+going to certified interpreters from October 1, 2002, through June 30, 2003, and 86 percent
+from July 1, 2003, through September 30, 2003.
+Statewide data showing high percentages of expenditures going to certified and registered
+spoken language interpreters, however, can mask local shortages of interpreters in specific
+languages. Although resolving these shortages would require only a small percentage of
+total statewide expenditures on interpreting, the missing languages are serious challenges
+to the courts’ provision of access to non-English speakers.
+Moreover, the current use of interpreters is limited to constitutionally and legally mandated
+interpreter services in criminal matters. It is unclear how interpreting needs are being met
+in other important areas of court operations, such as civil and family law, and in legal
+proceedings involving persons who are deaf or hard of hearing.
+The Judicial Council is committed to seeking expanded funding to ensure that non-English
+speakers and individuals who are deaf or hard of hearing have access to the courts and an
+ability to participate in court proceedings in a manner equal to those of hearing, English-
+speaking people.
+
+20
+
+[Page 23]
+(Table 2: Total Expenditures on interperters by Court Fiscal Year 2002-2003.
+Total Expenditures | Interpreter | Interpreter | Interpreter
+| Expenditures | Expenditures| Expenditures
+| asa%of | asa%of
+i i Total Court Statewide
+[Expenditres| Interpreter
+| Expenditures
+|
+| | i
+— eee eee ———
+[Superior Court of Los Angeles Count $ 623,655,413 | $28,243,500 | 453% 42.15%
+Superior Court of $an Diego Count $ 150,600,450 “4 3370,596 | 2.20 5.03%]
+[Superior Court of Sacramento County $ 75,049,156 | $ 1,887,405 | 2.51%! 2.82%
+‘Superior Court of Fresno County 39,135,698 | $1,656,489 | 4.23%| 2AM
+[Superior Court of San Mateo County LS SHA TE $1,080,465 [2.919% 167%
+Superior Court of Contra Costa County ts 49,773,299 | § 939,345) 1.89% | 140%
+Superior Court of San Joaquin Count 5 26,/01422 [$778,967 2.92%| 1.16%]
+|Superior Court of Santa Barbara County $ 22,201,374 | § 746,071 3.36%! 111%)
+|Superior Court of Tulare Count $ 16,475,299 [$678,687 4.10%] LOL -
+‘Superior Court of Santa Cruz County _ $13,450,605 $447,133 3.32%, 0.67%
+Superior Court of Madera County, $ 5,190,886 | $357,270 6.88%. 9.53%
+Superior Court of Placer County, $11,064,166 | $246,025 "2.22%! 0.37%
+Superior Court of San Luis Obispo county «| $ 73,101,323 | $ 188,053 | ‘1.44%: 0.28%
+Superior Court of Sutter County $3,471,690 | $ 134,076 3.86%) 0.20%
+Superior Court of Shasta Count 59,468,784 | $100,623 1.06% 0.1594
+‘Superior Court of Nevada Coun’ § “4,877,876 | $ 59,479 19%) 0.09%
+{Superior Court of Del Norte County $ 1,547,587 1 $ 32,300 1.66%) 6.05%}
+Superior Court of Tuloumne County es 3,132,444 | $ 21,666. 6.69% 0.03%
+Superior Court of Imperial County( 1 |
+‘Source: Quarterly Financia! Statements, fiscal year 2002-2003
+{@) As of November 23, 2003, the Superior Court of Imperial County had not reported thelr QFS for Qé F¥02-03
+
+[Page 24]
+Table 3: Fiscal Year 2003-2004 Authorized, Funded FTE Staff in Court Interpreters Program as
+of July 30, 2003
+Pro-Tempore Sa interpreter Total interpreter Total Interpreter Change 02-
+Interpreters (1) ™ msi ter? cooratnators Staff PY 03-04 Staff 02-03 03 t 03-04
+
+[aiameda f) @ 0 0 0 e
+Butte 0 0 Q 0 @ 3
+Calaveras Ot 0 ) e 0 a4
+Colusa 0 0 0 0 ° a
+Contra Costa 9 6 0 @ 0 0
+El Dorado ° 0 o @ ° 0
+Fresno 0 6 9 6 5 i
+Gienn 0 0 o o o 0
+Humboldt 0 0 a 0° 0 a
+imperial 0 4 a 3 3 6
+Kern 0 2 1 3 3 6
+Los Angeles Cy) 352 7 359 ? 352
+Madera 5 0 0 5 Q 5
+Marin 5 0 t) is a 5
+Mendocino 0 6 Cy) 0 é 4
+Merced 0 0 0 o rT a
+Mono 1 6 9 1 0 1
+Monterey 0 0 9 6 1 4
+apa o 0 0 0 6 a
+Nevada 0 a ° 0 o a
+lOrange a i 0 35 1 #4
+Riverside ° 1 Q 1 1 0
+Sacramento 3 a cy) 5 2 3
+San Benito 6 0 0 0 6 9
+San Bernardino 42 0 a a 6 a2
+San Diego 10.5 7 0 18 73 96
+San Francisco 6 0 0 a e 9
+San Soaquin 6 0 0 0 6 0
+[San Mateo 6 a 1 1 1 8
+[Santa Barbara 1 5 05 7 55 1
+santa Cara 65 0 6 7 0 65
+santa Cruz Q o 1 4 1 Q
+Shasta ° 0 6 0 0.25 0.25
+Siskiyou 0 a 0 0 0 0
+Solano 0 1 t 2 2 9
+Sonoma 5 0 1 8 1 5
+Stanislaus 0 i i 2 2 9
+Sutter 1 0 0 1 0 i
+Tehama t 1 o 2 1 1
+frulare 4 4 0 4
+Trinity 0 a) e 0 0 Q
+Tuolumne 0 0 ° 0 0 Q
+Ventura ry) 5 1 6 6 °
+Yola @ . 1 1 1 0
+Yuba 0 a 6 0 0 0
+Statewide 1194 387 155 522 52.65 468.95
+
+(1) Pro-Tempore interpreters are an added category due to SB 371. These numbers will be undated quarterly with the Quarterly
+
+Financial Statements. (2) Los angeles reported their pro-tempore interpreters as staff interpreters.
+
+[Page 25]
+- ‘Tabie §: Expenditures on Contract, Per Diem Interpretation Cea fate 8
+
+re ntnsrasarernnbdy Language and Certification Status of interpreter, October 1, 2002 to June 30, 2003{1) ___ | OF teroretes
+Desgiiated Languages Non Designated L3ngu292S | anguage Total® Ceree| expenditures
+
+—_ Certified { Nen-Certified |" Registered | Non Registered! Registered! =
+Spank [3 sa21i|§ sis) ER ee sae ol aoa
+[korean 3. 338,324 ‘s 164,756 ___—B44el “LA
+vietnamese ~ $ i99gg1| $114,645 | ys 212,062 Ey ra
+Cantonese Ss segis)$ ora es sseass[ ae ic
+[reales fs 332) ¢ shade se ts Er re!
+Arabic $ 34381, $ 11,560(G ee ees 46,806 [" 73%] 0.44}
+Japanese $ 19,886; $ 11,482 LURES da.g70 574] 0.3%]
+Portuguese 5 33.942) § 8,042| es saea | 720 az
+‘Total Designated Languages $_14a5908 | $ 10,836,580| "owe 86.9%
+jArmenian (9) S$ eana] ss 5.saa | s 108,653 |" gral 1.4%
+Mandarin [eee e's 96,879 § 4477 | $103,347] 96% 08
+mong $ 418,557) §_ 62,138] 5 teo,g03|"" sere 154
+Russian oe 228,408 | $ 4341S 232,439 ‘98% 1
+[cambodian Ss 108,076] 8 62,743[ $60,201 67% 134
+[Farsi (49). [Pee ees sisi7|s 3,887 | § 61833 Ei ee
+Asian Incian Languages (2) [eee 107,962| 3 34,859/$ 142,021 76%] Ld
+Hien eS ee ees 41951 § 35,1551 $ 78,350 | Sail 654
+Eastern, Souther European (4 ee ees agai [$____ 6:1941 6 54,825 | a as
+5 22154 reer 23.678) bom! 0.25
+Middle East (6) enna 6101S 55231 § 20,133 73%) G24
+Laotian a ee 106,362! 85,801 191,583 ees
+[Tongan Se ee 19,970) $14,532) § 34,802! ery ~03%¢
+lAfrican Languages (5) eo ee a 37,690 cares
+South asian, Pacific Istand (3) | [oe aa sob is ia aso 36,522 5% 8.34
+[Samoan 2,234 [ § 6764/§ 8,898] 25 __B.108|
+lal her Languages (6) . is 54552[ § 4332|_____ orl 0.4%)
+[Total Non-Designated Languages $1,163,560! $ 424,739. 3,588,299 PELE
+frost Lg 9487 2aa] s 3,148,904) $1,163,560] $424,739[ $12,124,845] 87%!” 100.04
+(eae ao a ngs reo ry cry, The eof air er Oar BE Hr BO.
+(aye erg a, Ra ead Tk
+(hres arene oF ih Tr aven aT
+(des an ete rai CeCe Yn Bin Ph Rr, ios Uae, Sean
+sins Aare S95 ar He
+(ent ry cate ie
+(otc tc i, aed en
+(ete Aree Lami eh ge are, Tet ah as
+(een tt a a Aman
+{sa ni (Patt nD Pa ot Ha
+
+[Page 26]
+pO rabies expendizares on Contract, Per Diem Interpretation = [banguage 253
+
+by Language and Certification Stats of Interpreter July 2, 2003 ta Septerber 30, 200304) ea merits
+
+Desietod anzwepes | _____ Non Dest Langues Jprenstres
+FraTempare | Gevien | NanCertiiad | “ProTampore | Registered |ROn REGIE vonguage | te Corie
+cana contacto
+Out es Out ag Total Registered
+
+Spann 5s | §_ rose 5 he ES eT aes
+ldamamees sg" 1720 [8 maar |'s naw ee eg ae
+Fagg Ts seit | se es aes
+Icanconese in amso!s 00,138 [sea S ESS Cee as es Sea 36,826! 8%! — 88%
+fotuguer $n, f$. Bus is sos Cleese Cee oe 2
+korea SNE SE NA DES Se ot
+sie gs [Sse s aon sexe a or
+ee ee OO IE ME ee ang 8
+[Total Designated Languages ‘g ii0s,3a8 | 5” aaesae | s oaocs Rs 2262949. B60] 348%
+so wsea Tg anes 5 azes['sea.ea8 ae 2
+enon s___ 45,206] 5 29a7|'sa3,0aa| san 2 gare 2.34
+5 wwass[sis.s92|s ig,n00['s 52,478. GEM 2a
+Jean inden gages O_O sds —ieanls monte torre ana] si ie
+camo es ares |p tars aasentg aa.) sod i
+[a Other Languages ee eT s 4 18 25.289] $95,288 ica _ oa
+[sien - eee ee ea $ Wasa | sg98 [sae il 0.95%
+[aementan (5 ESE eee sigs | 2,803) § 1957 23,097 sa ono
+enor fees new |s assole is aase| pied
+fears (Fa) s 1s ggso[s se [$33,508 73%] G4
+easter, Southern Europe (4 S. = |s____seests goals azee] edt
+Jatcan Languages (5) SE Le Se ee es = Ts pauls 7038|s aan) 26 Ost
+[South Asia, Pein stand 8 853 | 4 gaily 6203[s 9,086] 328 ae
+toon = is ast |S aaeels gear] el oid
+Iie tat oe hs sa] suns acer | sa aa
+foster este Ean ee ik
+{Samoan PSS os ees 4 102 |'5 368 | 4 1,470 25%] a.184
+[rota Wor Sesipnated Lnnguspes $117,607 "5 405,070 | Fatal sa
+(0) he ron pened HUD Gee i tr the ee na i i A
+(a) engi in Pi Tot
+{Ghinkte tamer, yw, Mann, cencan an
+{6 nt ain Stan, Crm Cao, rk Ho lan, ich m,n ean ed en
+(5 ies aon Sor se Tea
+(6 te. een arvana Heo
+(2 hes ee en, Gy Sat San
+(Neat Lan tem ange chat Hn, Te, onl Tt ond stn,
+(0 dmtan cs rn el Sees veri
+(1) eno en fa Ds Pern cf Maps
+
+[Page 27]
+[No text recognized]
+
+[Page 28]
+Appendix A
+Expenditures for Interpreter Services in 20 Courts
+October 1, 2002, through September 30, 2003
+To make a detailed analysis of interpreter use, staff from the Administrative Office
+of the Courts’ (AOC) Research & Planning Unit collected detailed interpreter
+expenditure data from the superior courts of 20 counties: Contra Costa, Del Norte,
+Fresno, Imperial, Lassen, Los Angeles, Madera, Nevada, Placer, Sacramento, San
+Diego, San Joaquin, San Luis Obispo, San Mateo, Santa Barbara, Santa Cruz,
+Shasta, Sutter, Tulare, and Tuolumne.!
+The principal source of data was the Court Interpreter Data Collection System
+{CIDCS). CIDCS is an Internet-based data collection system housed on Serranus,
+the court personnel Web site, and came online in October 2002. The data in this
+appendix are the first year’s data collected through CIDCS. All of the courts
+represented in this appendix have verified that they entered complete information
+in CIDCS as of September 30, 2003.
+CIDCS data are collected from the interpreters’ Daily Activity Logs and entered
+by the interpreter coordinator in each court. An interpreter completes a Daily
+Activity Log for every half day or full day worked. The log contains information
+on the interpreter, the language(s) interpreted, the session worked (full or half
+day), the expenditures associated with the session, the total number of cases
+interpreted, and when possible, the case numbers and case types.
+Hach of the following court studies begins with data reported to the AOC to
+provide some points of comparison: County population and number of staff in the
+interpreters program according to the Schedule 7A for fiscal year 2003-2004.
+Then come data collected via CIDCS specifically for this report: expenditures by
+language and by certification status of interpreter. The courts are organized by the
+level of interpreting expenditures reported from greatest to least.
+Note that the expenditure data collected for this report do not include American
+Sign Languages interpreting. Additionally, because the collection periods for the
+data in the quarterly financial statements (QFS) and the data presented by
+language and certification status for this report differed, comparisons should not
+be made between the two.
+" Data for these counties were collected from October 1, 2002, through September 30, 2003, with the
+exception of Las Angeles, where data were available only for December 2002 and March 2003.
+1
+
+[Page 29]
+4. Superior Court of Los Angeles County
+Los Angeles County is the most populous county in the state with 9,806,577
+inhabitants, or 28 percent of California’s population, according to U.S. Census
+Department estimates for the year 2003. The court uses interpreters in 640
+courtrooms at 63 locations throughout the county. According to Schedule 7A data,
+the court employs seven full-time equivalent (FTE) staff members as interpreter
+coordinators to manage its court interpreters program.
+In December 2002 and March 2003, the Los Angeles County court expended a
+total of $4,631,095. Table 1 shows the expenditures for contract per diem
+interpreters by language and certification status. Table | also shows that almost
+97 percent of all spoken language interpreting in the Superior Court of Los
+Angeles County is performed by certified or registered interpreters. As expected,
+Spanish is by far the most widely interpreted language; expenditures for Spanish
+interpreting totaled more than $3.8 million of the two months in our Los Angeles
+study.
+The second largest expenditure by language in the Superior Court of Los Angeles
+County is Korean, at $131,500 in December 2002 and March 2003 combined. In
+this period, approximately 96 percent of all expenditures for Korean interpreting
+were for the services of certified interpreters.
+2. Superior Court of San Diego County
+San Diego County is in the extreme southwestern corner of the state, bordered by
+Mexico on the south and the Pacific Ocean on the west. The U.S, Census
+Department estimates that the population of San Diego County in 2003 is just
+fewer than 3 million, at 2,906,660. The court reports seven FTE staff working in
+its court interpreters program, all of whom are staff interpreters in the Schedule 7A
+for fiscal year 2003-2004.
+Table 2A shows expenditures for spoken language contract interpreters in the
+Superior Court of San Diego County by language and certification status totaling
+$2,134,552 for the period October 1, 2002, through June 30, 2003. As in Los
+Angeles County and the rest of the state, Spanish is the dominant language.
+Approximately $1.8 million—slightly less than 88 percent of all expenditures for
+contract interpreters—goes to Spanish language interpreters, dwarfing the second
+highest most interpreted language, Vietnamese, for which $96,371 (approximately
+5 percent of the total) was spent from October 1, 2002, through June 30, 2003.
+Table 2B shows expenditures for spoken language interpreters—both contract and
+pro tempore—from July 1, 2003, through September 30, 2003 (hereafter July-
+September 2003). The Superior Court of San Diego County spent approximately
+$749 million during this period. Eighty-seven percent was spent on Spanish
+
+2
+
+[Page 30]
+language interpreting, and 3 percent was spent on Vietnamese language
+interpreting.
+The percentage of total expenditures for certified and registered contract
+interpreters in the Superior Court of San Diego County—approximately 93
+percent—is somewhat lower than that in the Superior Court of Los Angeles
+County.
+When expenditures are broken down by language in Tables 2A and 2B, 100
+percent of Spanish interpreting was performed by certified interpreters. Among the
+designated languages, all expenditures for Tagalog, Cantonese, and Japanese went
+to noncertified interpreters, with Tagalog being the largest expense. Expenditures
+for the other designated and newly designated languages were split between
+certified/registered interpreters and noncertified/nonregistered interpreters.
+3. Superior Court of Sacramento County
+Sacramento County stretches from the delta lowlands in the west to the Sierra
+Nevada foothills on the east and borders eight other counties. The U.S, Census
+Department estimates that Sacramento County is the eighth largest county by
+population with 1.3 million inhabitants in 2003, In the Schedule 7A, the court
+reports five authorized, funded FTE staff positions in the interpreters program—2
+staff interpreters and 3 pro tempore interpreters in fiscal year 2003-2004.
+As shown in Table 3A, expenditures for contract per diem interpreters totaled $1.1
+million in the period October 1, 2002, through June 30, 2003. Approximately 89
+percent of the spoken language interpreters used in Sacramento County were
+certified or registered; a full 99.53 percent of the Spanish interpreters were
+certified. Spanish is the language interpreted most frequently, followed by
+Vietnamese, Russian, and Hmong. One hundred percent of expenditures for
+Russian interpreting were on certified or registered interpreters, and 6 of the next
+10 most widely interpreted languages show a majority of expenditures on certified
+and registered interpreters.
+As shown in Table 3B, expenditures for per diem interpreters, including pro
+tempore interpreters, totaled $335,278 in July-September 2003. Spanish language
+interpreting accounted for 41 percent of the total expenditures, and within Spanish
+language expenditures, 50 percent were on pro tempore interpreters and 50 percent
+were on contract interpreters. One hundred percent of the Spanish interpreting was
+performed by certified interpreters, as well as 100 percent of the Arabic,
+Portuguese, Japanese, and Russian interpreting.
+
+3
+
+[Page 31]
+4. Superior Court of Fresno County
+Fresno County lies in the middle of the Central Valley, stretching from the
+foothills of the Sierra Nevada on the east to Monterey County on the west. The
+U.S. Census Department estimates the population of Fresno County in 2003 at
+834,632, making it the 10th largest County in the state. In the Schedule 7A, the
+court reports six FTE staff working in its court interpreters program in fiscal year
+2003-2004. All of these positions are identified as staff interpreters.
+‘Table 4A shows expenditures for contract per diem interpreters from October 1,
+2002, through June 30, 2003, totaling $760,274. The data indicate that 67 percent
+of these expenditures went to certified or registered interpreters. For Spanish,
+Mien, Cambodian, Tagalog, Hmong, and Laotian in Fresno County, interpreter
+needs are met using a combination of certified/registered and
+noncertified/nonregistered interpreters. In Spanish, for example, 71 percent of
+expenditures for interpreting went to certified interpreters ($398,004).
+Table 4B shows expenditures for per diem interpreters in July~September 2003,
+totaling $275,921. Approximately 75 percent of the expenditures ($206,257) were
+for Spanish language interpreting and 73 percent of the Spanish language
+expenditures were on pro tempore Spanish interpreters ($151,242). None of the
+other designated languages used a pro tempore interpreter during this period.
+5. Superior Court of San Mateo County
+San Mateo County is bordered on the north by San Francisco and on the south by
+Santa Clara, and has a population of 703,202 according to 2003 U.S. Census
+Department estimates making it the 13th largest county in the state. As reported in
+the Schedule 7A, San Mateo County had one FTE interpreter coordinator in its
+court interpreters program in fiscal year 2003-2004.
+Expenditures for contract per diem interpreting from October 1, 2002, through
+June 30, 2003, totaled $456,121, as shown in Table 5A. Certified or registered
+interpreters perform approximately 89 percent of all interpreting in the Superior
+Court of San Mateo County. Eighty-four percent of the expenditures ($381,026) in
+this period were for Spanish, and 97 percent of the expenditures for Spanish were
+on certified interpreters, as shown in Table 5A. Tagalog was the second most
+interpreted language, with more than 89 percent of the Tagalog interpreting
+performed by certified interpreters. Of the 14 nondesignated languages, 6 had
+expenditures for nonregistered interpreters. However, these expenditures
+accounted for only 2.6 percent of the total spent on interpreting.
+Table 5B shows expenditures for per diem interpreting in July-September 2003,
+totaling $194,592. Seventy-six percent of the expenditures were for Spanish
+language interpreting ($147,470), with 51 percent of the Spanish language
+
+4
+
+[Page 32]
+interpreting performed by pro tempore interpreters. Certified interpreters
+performed 100 percent of interpreting in Vietnamese and Cantonese. Additionally,
+registered interpreters performed all Mandarin, Tongan, Russian, Samoan, and
+Punjabi interpreting.
+6. Superior Court of Contra Costa County
+Contra Costa County is one of the Bay Area counties and has a population of
+992,358, according to 2003 U.S. Census Department estimates. The court reported
+no FTEs in its court interpreters program in the Schedule 7A for fiscal year 2003—-
+2004.
+From October 1, 2002, through June 30, 2003, expenditures for contract per diem
+interpreters totaled $533,510; they are shown on table 6A. Spanish language
+interpreting accounted for 77 percent of all expenditures during this period
+($410,685), and certified interpreters performed 73 percent of Spanish
+interpreting. ‘The second highest expenditures were for Asian Indian language
+interpreting, accounting for 4 percent of the total expenditures ($19,945).
+Table 6B shows expenditures for per diem interpreters in July-September 2003.
+The expenditures during this period totaled $180,565. Certified and registered
+interpreters performed 73 percent of all interpreting. The highest expenditure
+($141,019) were for Spanish language interpreting, 78 percent of all interpreting
+expenditures, while Asian Indian languages accounted for 3 percent ($5,716). Pro
+tempore interpreters performed less than | percent of the interpreting during this
+period.
+7. Superior Court of San Joaquin County
+San Joaquin County is one of the larger Central Valley counties, with an estimated
+population of 614,302 in 2003 according to the U.S, Census Department. The
+Superior Court of San Joaquin County listed no FTE positions in fiscal year 2003—
+2004 for its court interpreters program. The court also spent approximately
+$505,584 on contract per diem interpretations during the period October 1, 2002,
+through June 30, 2003, as shown in Table 7A.
+Certified or registered interpreters in the Superior Court of San Joaquin County
+performed two-thirds of all interpreting during this period as shown in Table 7A.
+Of these, Spanish language interpreting had the highest expenditures ($370,032)
+accounting for 73 percent of all expenditures, followed by Cambodian and
+“Other.” Certified interpreters performed 80 percent of Spanish interpreting.
+Table 7B shows the expenditures for per diem interpreters in July-September
+2003 in the Superior Court of San Joaquin County, Expenditures totaled $188,761
+during this period, and 58 percent of all interpreting was performed by certified or
+5
+
+[Page 33]
+registered interpreters. Twenty-two percent of interpreting was in non-designated
+languages during this period ($41,917), and registered interpreters performed only
+23 percent. No interpreting by pro tempore interpreters was reported during this
+period.
+8. Superior Court of Santa Barbara County
+Santa Barbara County is one of the medium-sized counties in our study with a
+population of 403,084, according to 2003 U.S. Census Department estimates. The
+Superior Court of Santa Barbara County reported 6.5 FTE interpreter staff in fiscal
+year 2003-2004—1 pro tempore interpreter, 5 staff interpreters and .5 interpreter
+coordinator—in the Schedule 7A.
+Table 8A shows expenditures for interpretations in the Superior Court of Santa
+Barbara County from October 1, 2002, through September 30, 2003, on contract
+per diem interpreters totaling $414,416. Certified or registered interpreters
+performed 88 percent of all interpreting, and 95 percent of all expenditures
+($395,239) were for Spanish language interpreting.
+Expenditures for interpreting in July-September 2003 are shown in Table 8B and
+totaled $145,137. Spanish language interpreting accounted for 93 percent of
+interpreter expenditures ($135,139), and certified contract or opt-out interpreters
+performed almost 100 percent of Spanish language interpreting. Registered
+contract or opt-out interpreters performed 95 percent of interpreting in
+nondesignated languages.
+9. Superior Court of Tulare County
+Tulare County, in the Central Valley, is one of the medium-sized counties in our
+study with a population of 381,772 according to U.S. Census Department
+estimates for 2003. The Schedule 7A lists four pro tempore FTE positions for the
+court interpreters program staff in Tulare County for fiscal year 2003-2004.
+Expenditures for contract per diem interpreters in the period October 1, 2002,
+through June 30, 2003, totaled $479,992. Certified or registered interpreters
+performed approximately 62 percent of all interpreting as shown in Table 9A. All
+of certified interpreting was in Spanish, whose expenditures accounted for 96
+percent of the total. Certified or registered interpreters performed none of the
+other interpreting in designated or nondesignated languages.
+Table 9B shows expenditures for per diem interpreters in the period in July~
+September 2003. Expenditures in this period totaled $172,452. Seventy-five
+percent of the expenditures were on certified or registered interpreters, and 32
+percent of the expenditures went to pro tempore interpreters ($55,058). A
+
+6
+
+[Page 34]
+registered pro tempore interpreter performed 100 percent of Cambodian
+interpreting.
+10. Superior Court of Santa Cruz County
+Santa Cruz County is one of the medium sized counties in our study with a
+population of 253,814, according to U.S. Census Department estimates for 2003.
+The Schedule 7A lists one interpreter coordinator FTE position for court
+interpreter staff in Santa Cruz County in fiscal year 2003-2004,
+Expenditures for contract per diem interpreters in the period October 1, 2002,
+through June 30, 2003, totaled $295,919 and are shown in Table 10A. Certified or
+registered interpreters performed 90 percent of interpreting, and Spanish language
+interpreting accounted for 96 percent of expenditures ($284,134). Among the
+nondesignated languages, registered interpreters interpreted all Mandarin, Russian,
+and Khmer.
+Expenditures for per diem interpreters in the period in July-September 2003 are
+shown in Table 10B and totaled $104,477. Certified and registered interpreters
+performed 75 percent of interpreting, and 32 percent of that was performed by pro
+tempore interpreters. Ninety-six pereent of expenditures were for interpreting in
+designated languages, while only 4 percent for interpreting in nondesignated
+languages.
+11. Superior Court of Imperial County
+Imperial County is one of the smaller counties in our study, with a population of
+146,248 according to the 2003 U.S. Census Department estimates. The Superior
+Court of Imperial County reported three staff interpreter FTEs on the Schedule 7A
+for fiscal year 2003-2004.
+Table 11A shows expenditures for contract per diem interpreting during the period
+October 1, 2002, through June 30, 2003, which totaled $227,782; 98 percent of
+interpreting was performed by certified and registered interpreters. Spanish
+language interpreting accounted for 98 percent of expenditures during this period.
+Expenditures during the period July-September 2003 are shown in Table 11B and
+totaled $72,311. As in Table 11A, certified and registered interpreters performed
+98 percent of interpreting during this period, and 98 percent of the expenditures
+were for Spanish language interpreting.
+12. Superior Court of Madera County
+Madera County is in the Central Valley ringed by Fresno, Merced, Mariposa, and
+Mono Counties, It is one of the smaller counties in our study, with a population
+estimated at 130,265 according to U.S. Census Department estimates for 2003.
+
+7
+
+[Page 35]
+The Schedule 7A lists 5 pro tempore interpreter positions in the court interpreters
+program for fiscal year 2003-2004 at the Superior Court of Madera County.
+Expenditures during the period October 1, 2002, through June 30, 2003, are shown
+in Table 12A, and totaled $187,366. Certified and registered interpreters
+performed 79 percent of interpreting, and 99 percent of interpreting expenditures
+were for Spanish language interpreting.
+Table 12B shows the expenditures for per diem interpreters in July-September
+2003, totaling $70,827. Certified and registered interpreters performed 86 percent
+of interpreting during this period, and Spanish language interpreting accounted for
+98 percent of interpreting expenditures.
+13. Superior Court of Placer County
+Placer County is in the heart of Gold Country and has a population of 278,509 in
+2003 according to U.S. Census Department estimates, No FTE court interpreter
+program positions were reported in the Schedule 7A for Placer County for fiscal
+year 2003-2004.
+Expenditures for contract per diem interpreters during the period of October 1,
+2002, through June 30, 2003, are shown in Table 134. Expenditures during this
+period totaled $123,666, and 63 percent of the expenditures ($77,458) were for
+Spanish language interpreting. Certified and registered interpreters performed 81
+percent of the interpreting.
+Table 13B shows expenditures by language and certification status in July~
+September 2003. Expenditures during this period totaled $45,154, and 54 percent
+of the expenditures ($24,360) were on Spanish language interpreting. Certified and
+registered interpreters performed 78 percent of interpreting overall and 100
+percent of the interpreting in Vietnamese, Cantonese, Arabic, Punjabi, Romanian,
+Mandarin, and Hindi.
+14. Superior Court of San Luis Obispo County
+San Luis Obispo County is one of the medium-sized counties in our study in terms
+of population but is one of the smaller counties in regard to interpreting
+expenditures. The U.S. Census Department estimates the 2003 population of San
+Luis Obispo County at 253,408. No FTEs are reported in the Schedule 7A in the
+court interpreters program in San Luis Obispo County in fiscal year 2003-2004.
+Table 14A shows expenditures by language and certification status for contract per
+diem interpreters in the Superior Court of San Luis Obispo County from October
+1, 2002, through June 30, 2003. Expenditures during this period totaled $135,634,
+nearly all (99 percent) of which were for Spanish language interpreting.
+
+8
+
+[Page 36]
+Expenditures for per diem interpreting during the period July-September 2003 are
+shown in Table 14B and totaled $44,295. Ninety-nine percent of the expenditures
+were for Spanish language interpreting, and certified and registered interpreters
+performed 82 percent of the total interpreting.
+15. Superior Court of Sutter County
+Sutter County is one of the smaller counties in our study, as the U.S. Census
+Department estimates its total population at 82,580 in 2003, One pro tempore
+interpreter FTE is listed for the Superior Court of Sutter County in the Schedule
+7A for fiscal year 2003-2004.
+Expenditures for contract per diem interpreters during the period from October 1,
+2002, through June 30, 2003, are shown in Table 15A and totaled $79,396. Sixty-
+four percent of the expenditures ($50,708) were for Spanish language interpreting.
+Certified and registered interpreters performed 83 percent of interpreting overall
+and 100 percent of the Vietnamese, Hindi, Mien, Khmer, and Ukrainian
+interpreting.
+Table 15B shows expenditures for per diem interpreters during the period in July—
+September 2003, which totaled $24,010. Expenditures for Spanish language
+interpreting accounted for 75 percent of interpreter expenditures ($17,982), while
+expenditures for Punjabi language interpreting accounted for 16 percent ($3,945).
+Certified and registered interpreters performed 75 percent of all interpreting during
+this period, and pro tempore interpreters performed 72 percent of the total
+interpreting.
+16. Superior Court of Shasta County
+Shasta County’s population is estimated to be 171,799 in 2003, according to the
+U.S. Census Department. No FTE positions in the court interpreters program are
+reported in the Schedule 7A for fiscal year 2003-2004.
+Table 16A shows expenditures for contract per diem interpreters for the period
+from October 1, 2002, through June 30, 2003. These expenditures totaled $52,796.
+Spanish language interpreting was the most expensive ($21,281), followed by Lao
+and Mien ($14,053 and $11,948, respectively). Certified and registered
+interpreters did 39 percent of all interpreting.
+Expenditures for per diem interpreters during the period July-September 2003 are
+shown in Table 16B, and totaled $23,041. In contrast with the other courts in our
+study, Lao language interpreting accounted for 34 percent of the expenditures
+($7,790), as compared to Spanish language interpreting with 32 percent ($7,449),
+and Mien language interpreting with 31 percent ($7,065). Certified and registered
+9
+
+[Page 37]
+interpreters performed 62 percent of the interpreting. Pro tempore interpreters
+performed no interpreting during this period.
+17. Superior Court of Nevada County
+Nevada County is bordered by Placer County on the south, the state of Nevada on
+the east and Sierra and Yuba counties on the north. Its population in 2003 is
+estimated at 95,047 according to the U.S. Census Department. The Superior Court
+of Nevada County reported no FTE positions in its court interpreters program in
+the Schedule 7A for fiscal year 2003-2004.
+Expenditures for contract per diem interpreters during the period October 1, 2002,
+through June 30, 2003, are shown in Table 17A. The expenditures during this
+period totaled $26,335; nearly all of this (96 percent) was for Spanish language
+interpreting. Certified and registered interpreters accounted for only 26 percent of
+interpreting during this period. This may be due to the relatively remote location
+of Nevada County.
+Table 17B shows expenditures for per diem interpreters during the period in July—
+September 2003, totaling $14,797. Eighty-four percent of the expenditures were
+for Spanish language interpreting. Certified and registered interpreters performed
+51 percent of interpreting overall and did all of the interpreting in Vietnamese and
+Portuguese. Pro tempore interpreters performed no interpreting during this period.
+18. Superior Court of Del Norte County
+Del Norte County has a population of 27,482 according to the 2003 estimates
+provided by the U.S. Census Department. The Superior Court of Del Norte County
+reported no FTE positions in the court interpreters program in the Schedule 7A for
+fiscal year 2003-2004.
+Expenditures totaling $14,418 during the period October 1, 2002, through June 30,
+2003, are shown in Table 18A. Spanish was the only language interpreted during
+this period, and a certified interpreter performed all interpreting.
+Table 18B shows expenditures on interpreting during the period in July—
+September 2003, which totaled $5,350. As in Table 17A, all of the interpretations
+were in Spanish and a certified opt-out interpreter performed all interpreting.
+49. Superior Court of Tuolumne County
+Tuolumne County is the third smallest county in our study, with an estimated
+population of 55,850 in 2003 according to the U.S, Census Department. The
+Superior Court of Tuolumne County reported no FTEs in the court interpreters
+program in the Schedule 7A for fiscal year 2003-2004.
+
+10
+
+[Page 38]
+Tabie 19A shows expenditures on contract per diem interpreting from October 1,
+2002, through June 30, 2003. These expenditures totaled $8,428. Seventy-eight
+percent of the expenditures ($6445) were for Spanish language interpreting, and
+12 percent were for Korean language interpretation ($1,027). Certified and
+registered interpreters performed 91 percent of all interpreting during this period.
+Expenditures on per diem interpreters from July-September 2003 are shown in
+Table 19B. Expenditures during this period totaled $4,772. Spanish language
+interpreting accounted for 83 percent of the expenditures during this period
+($3,970), while “Other” language interpretations accounted for 13 percent ($600).
+Certified and registered interpreters performed 83 percent of all interpreting during
+this period. Pro tempore interpreters performed no interpreting during this period.
+20. Superior Court of Lassen County
+The Superior Court of Lassen County is the second smallest county in our study
+with an estimated population of 34,007 in 2003, according to the U.S. Census
+Department. The Superior Court of Lassen County reported no FTEs in the
+Schedule 7A for fiscal year 2003-2004.
+Table 20A shows expenditures on contract per-diem interpreters from October 1,
+2002, through June 30, 2003. These expenditures totaled $7,848, and 100 percent
+of the expenditures were for Spanish language interpreting. Certified and
+registered interpreters performed 13 percent of the interpreting.
+Table 20B shows expenditures on per diem interpretations totaling $2,701 in July—
+September 2003. All of the expenditures were for Spanish language interpreting,
+and noncertified or nonregistered interpreters performed all interpreting.
+
+a1
+
+[Page 39]
+pinata tices atina is aise: TRbIG Ae Siopusior Court of bar Angeles County.
+— Expenditures on Contract, Per Diem Interpretation, December 2002 and March 2003 Language 282
+Designated Languages ‘Non -Gesipnated languages 2 of
+T Contes TT Non-Ceniied | "Ragistered” | Non Registered | Language Total | % Certified, jinterpreter
+{ Registered. jexnencitures
+pce ee oe een eae, =a
+pang ~ oases [Sn a s__ ae a
+Keven ds ease [$4672 es 155510 "gem 2.88
+Vietnamese __. —f 75,076 [$12,001 Re ds e7a77 | $6; «4.98
+icantonese g 33306 [5 aso es sane 8%) 0.884
+[r2gee, ts 132015 8,782, $ et S0%| 0.5%
+Arabic i$ 23,006 |'s 39 Ras 33505 | 90% 0.5%
+Piapanese ss Tis iean Ts das i ee eel 8%
+Poruquese ip assets oe es 3,034 = 81%
+Hotat Designated Languages [$_39884271$ ivagai Ce es as __ 36% ‘89.9%!
+[armenvan (1) Doe COLE een] ¢ 442,162 | $ 736 [5 111,898 | gsm) 2.4%
+— See
+usin i eels ana [¢_ asd fs _98 | toons
+Cambodian [es ossi is sor |s SLA 79%) 8
+Fas (2) sa es a7aes | sa)
+san inden Languages @) eee ed se 2.84
+[South Asian, Pecfic tse (2) eee Seen Bats 2a Ts 20,31 656] Oat
+Laotian i Ee he ea 30,872 | $ 923) 1 ¢ 20,109 Sate] 3.4% |
+lother Western European 18) ees 15,977 | § aan fg arse? | 97% 0.4%
+nang See eno eb Scns niz7|$ sau | § 26298 Sim| Ot
+ester, Southern ronean (4, on ee sete asm 03%
+PY ree Ts ues 4 5s07 Frc ee ee
+[Al Cther panguages (6) (es Os ed § 2 |e 6.400 | s 8,200 —- aE
+[rongen ee amily "a7 |s aoa ait 0.294
+Micote East (6) eG Ee ¢ 4,604 | $ 8 |S 5173, B96 O24
+[arican Languages (7) eee Cee ered L942 $ 2671 4,569. 43%) 0.1%
+acon s Sug 2888s 368] 10%) ~~
+Ffotal Non-Designated Languages Sa0aos2 [3 9.77614 a67.e38 | a7%| 30.1%
+ith ree Beveian, Weston Aaron
+(2) teks as aw, so Pasko
+(3 reas engl, Gujrat, Hid, Pn, Ueda
+(3) cas Cuerim, Bsnan, Conte, Posi, Romanian Sen Uvaian
+{Shinde French, Gen, Gree, Haan
+(6) cues Calan, Hele, Kurd, Tut
+(hinudes ambatc Soral, Pave
+{8} nudes ames, Iocan, Tavares
+{8} ec tatn Ames Lange
+12
+
+[Page 40]
+“sis cats: Nelle AE Superior Couurt of San. Diego Coanty’._..
+pantry os Contact, Pac Oi Interpretation, Oxtoberf 2002 to ne 36,2008 ages
+" Designated tangunges | ton-Designated tanavopes £ 4 of interpreter
+Es "Navara | Reaiered | Mone | vanguage Total! 2% Cetin, Jesondtures
+ee 7 nf Rene |_____fRepistered
+jspansh SABRES | S460 a s__ Tasers ies] gael
+Ivernamese claim [soe
+Fes So he |e eine 11
+ere $ hows 70 Pegs as 8.873. ea at
+Paratic nl Sivonen BES 590 Es bee 32%] 2 44
+Hacanese te s___ 6 Coes 6,862 ol ae
+jeamonese sds sari es gar t onal Tas
+rugs Seopa tele oe ls 3.008 | Feet
+[Total Designated Languages: ¥ 19i.243 | geass [ds 2.005.798 | 95%| “94.0%
+[sean targuages 8) i Ee ss ame B83] 0% H.2MH|
+footers” ote s 20,624 | i 85% 1.0%|
+lade Bot) [es “tome Ts asa 5 aaseo eri ore]
+suse - saat s fs sea ao Br
+aes: er + anefe stot era|___a.68l
+[Cenbodion ys - [siene |si2.606 | 3.8%
+IMandarln [ele soto is ea [yer 96% OS
+oer so eae [sas [a
+fasten Southern Euopean Ge as aes [sae |g 64 |__| D2
+rer western Europeans (8 Ee ats toes _18 [8 289 ea 2a
+Peten inden La guages (5) Peo es sels sans 388 Er) ae!
+oer (ees Is aaa’ sey “ene
+jpmenar pe Ses va[s eas | ar
+Sanoan Sm 5 208 Die 1%
+[sounsastn, Paine iaana (6) [seis tats saa arr
+folal Non-Designated Languages (ky ns 68674 | ¢ 66,006 | s 128.757 49% 6.05
+t i
+[ea sae aaS TS oassns o3c7a "S es.006 s 2,134,552 | 93%] 360.0%)
+(iiss Tiga Sova Ae ay dutes Gee, Felon iadsh (2) ede Rowan Blow, Gach Farge oun Reman, Seren
+(9) desiree, Germ, ion (5) nas ena Hn, Pal 8) ee Sree cao, Ta
+—_ ____Toble 26: Superior Court of Son Diego Couey ”
+Tipataitures on Gankrack, Per Diem Interpretation, July $, 2003 to September 30, 2003. Fanaa asa
+= i Destjnated tonquaces |. Hen Besronated Langone tom a He
+{eran ‘Cartiied er ey Regeered | A guage interpreter
+H me | centro | er ee eo 1 We covzicc, expences
+res (see = T)  errl aO ee
+oo ee sili z aewameese nae a
+ee Coa es oe eee TS
+Viteamese dS mae oN
+[Tagalog aeons 75 SS 8887 FS Sse 13%]
+NSE oe a | nee RE
+[korean {Bs ig fs 27 1 es 27 | ot 0.
+ian ri TTS sae Ts pose] ots 0a
+Exaonse 5 a Ne a Oe) oa
+Perwauese = 5 — SO [5 92 Ee ca Bein 8]
+Tots! Designated Lenguapes $_sb0asz | § aase21 | s anges Ts gor.aeo | gered sacar
+Jarican Languages (1) Sele ee 5 fs rau 71 O04) 1.0%]
+— he [s sass 7.0 _ 2%
+Fart) Res OOo els ds gals als 4288 | 58%] ie
+ondasn Tends tat sas sae | io
+[Middle Eastern Langueges (3), ESR Ge saa s an | s seas tase is agar e5i4| ste
+fobw anwes 6) eee cee duels = ~ [saan [saat alo
+|carsbeatn, [os s. - is 263 [s Ses} me ase
+fui ome tes Sama |s ssi | oon a
+esta Fiasean arguapes [os CC ee AT Td 0
+[viestemn European tanguages (3) eee ed BE es 3% 0.194!
+nc oe eee ea ce
+puvati SCs es: Ls [sats reac)
+lamenien een = [s 368 is 388 i rr
+rong : Cae esate Ts sis. al oa 1.0%
+Saran [eee SOR AUN sg sos si oad _L.0%|
+[Fotal Non-Designated Languages Sag Es o7ee |'s 5056; § 23914 § 41,736 43% 5.834]
+from Staza |s 19.07 | s 37,768 9,766 $  SonG s Guya |S 7ap,ox6 | 90s] 90.0%]
+( eciaea bahar Batak TE Gh fin Fr, Bi Pn (a) aes cre, Raa kek
+(tess Mesoarencontanaages (Scales Elgar Cros Cash Pen, Reman, Sern, So ACI
+(6) nutes ree Gero, Nason
+13
+
+[Page 41]
+Table 3A Superior Court of Sacrnmenta County,
+[____"Exponaitures on Contract Per Diem Interpretation, Getabey 2, 2002 to June 30, 2003, “fsa &
+fa ttn ne eNMNES Larquages..__| Nene Desipnited Canuages ements
+Cerified Non-Certiied |” Registered ‘Now | eeesoe teen % Certified, [expendaures:
+tens avant ennfennicinen i penennien erannnnenenf BONER. Registered
+
+[Spanish _ —— PE ee ce Toa ir
+[etree ere Sass |p ae es ere
+lenenese rie Sis ee sas |) 25
+i anerenneenen! eens C6 ee
+[faneig eee a 33800 (OE es saa enya
+Foperese — ec as es aaa arf De
+aaa PRUNE Eee Ss SG 100% via
+augaese [FE A RN Se 305 [10s 2.04
+[Total Gesignated Langu "S305 222 ("5 agees Fs 554,608 D1 35.4%
+Russian Sees sess [size as 10046] 12.45
+[amar _ als aoe | 6 t0ss4 [590.934 7%] 9.1%]
+laewenen sae ee 5 aaa |'s sae 100%] 47%
+ie Cereals jogs eamels 022 73H 3%)
+Asin indian Languages (3), no EERE As wmal's " [s 35.726 cr ee
+Pen ee 4% 32%
+Eastern, Southern European (2) $228 fe 2,008 ¢ 95,290 | so 2.8%
+rane —_ stom [es asore | toe
+(Cambodian, [SOR 9.207 | ls 5,207 10074 ox
+Hrenese ee ce 2954] as%|
+[soutn asian, ait Ieond (3 ee ee =
+=: eee eee aren = [st me 8 os
+[cvher western European (4) eee Sees taza s 2/3 2085 | 98%) oil
+[tandem tne surmise fs tase 70%] 22%
+jother a oe ee ccc enc cy aa
+nate ee 3:54 a4
+[Total Non-Designated Languages [eoRGRe oc] s sesyaa | ¢ saa5¢ 447,138. Bree] 4.6%
+{rot 50g 22 [8 40. 5 308,702 $s 5B256 | § 4,008,826 | aage[ TT so0.on4|
+(nea ina, A {Tacs baer, Cn, Gwe Part, Foian, Sin
+(2) Fees an nat, scasan Tat (Oy etce Fan Crk fat
+
+____Table 38: Supesior Court of Sacramantn Cornty
+
+~Expanulbafas on Contradt, Por Diam Interpretation, July 1, 2603 to Saplembey 3, 2055 Tee
+
+ee ee {Herbal tnguages 7 Pg
+[RioTempare | Gertied | tian Ceied ro Tempare ood] NOT | e eter
+| contact | ceneesJOpe Oa | agatred |MPIRROR TOON 9 cert, Jace
+EE Ree
+i i 1
+sare = fi ani |) _axi (ee
+Ivernamess FS 74 (ME cd
+amon is E saat 1,088 LS ede 9,063 [asia 27%)
+Pages es Pe TOMER cee 3,088 f on
+fact) ee fs ee en oe [So
+fincanese si s meee PM cei sa 3027 A124
+a oes | Es eee aoe [080
+Portugest s ~ [sis pa ee ia Ui EE
+[rtai Designated languages ls easa|s veges |s isons Ps eee | ots] easy
+ues (SUE USES s Gaels ams is sate | fue
+ee anes Tae sr os Sel
+Larmerian cnn RES ea s sas [s_ Ta ae Te $327 ae 5
+sion tact Languages @1) aR ie
+en [oo es ge eS ae = i
+[a 2 0 4154
+late European Languages (2) fe tara sano [sna [sete] 2.6
+jes [ees Hous eae
+[south asian Languages (3) as ees es Syke] ttt
+frongan —_ eee Re Seifs zo |p” 2a | ee
+fran targuages (9) ee ag Sas Te rests | 8st jou] a
+Nera cre aifs isle” aw) ea 0.34
+Icambeetiy _ [ee ee eas es ifs 8) i “100% or)
+lewieen? pi leveeb eras Is ~ [ss Fa EC
+Jorer _ [eee ee eis ts ts ts ae ol 5.6]
+[Total Non-Designated Languag 96,330, sig76 1s 10930 | 5 159,256 | 5396) APS:
+frowt Syd |S 78,835 | §878GT $96,530 851,978 10,950 8" 335,278 | 9am] 400.058
+(bowen, Fase a {aye on ig, eth Fara, Aon Seen
+(2) tres Pan Hoan crea Tl (Ses Amie, Son gyn
+14
+
+[Page 42]
+_. ____Table 4m: Superior Cour af Fresno County
+| cen ExDENMituves om Contrmet, Per Diem Interpretation, October 1, 2002 to June 30, 2003 Pecan
+mes ae (__ Desioated languages | Nea Designtted tanawages ep
+Ceitihied HonCervhed | Registered ‘han (Language Total, % Certified, dt
+i A a eee Repitered jopendtores
+[Seine dS Som0ne 'S ee eas Foe Tim TaD
+WWetwamese =z __ S61, PERRO REO s  46iL 6 Bese
+jac dg ait 5258. 32a | 28% 0.85
+Rar a rc ee | Ss sie ees 1,466 Oe 02%
+Cr Ce Ca Se os a |
+{Cantonese oT $ Ts 96 EO Ts 536 a eee sc
+bananese Fe SS or) 2.0%)
+otal Designated languages s asaesa|s 174920 evan 70%| 75.5%
+[20 Cee 5 31eee 557,061 35% 75%
+lenses a as fs saa | ed ta
+(Gontenian es ar ts ean gaz | ages
+issn Indan Languages (2) ee Ha) 26% 9th]
+jamenion (Ss asa easels 78107 asst 1.084]
+tn ne ss asad is 3559. ae Bate
+ies ee oe ED ed aa? | 10% 45%)
+——e ae Ame ee |
+‘icon Liagiapes oe sees eal
+eaten [ee ath mas iat LO.
+deren Pes 1 A ee
+andar [ees ts ea ts Sa) Oa
+[Totst Non-Designated Languages |S e's fiuyes [s vazva[sanesae Ein Sassen
+{€) Inlides Hind), Punjony, Urdu 2) Includes Somail Tigrinya
+Ta 6: Spero Court of Fresno Coney
+oo Eqpendituras on Contract, Per Diam Interpratation, Duly 3, 2003 t9 September 30, 2003 Genaaie a
+— Cesignzied Languages H Non besionated Lamgvages % Certifed, | 2% of
+PrxTempore | Certtia | Noi-Gorlied | Bo-Tempore | Registered cag | eanpunge Registered | inerpreser
+connect One | contraclOne Ot) Regist | Total | crencieres
+a] |_|
+faeces Ts ea ee see Cee Ee ea 2a meitT
+Memamese Se 8 Ee es uso 8.7]
+farapic ge so ee os
+Korean ise ts sree
+[rotel Designated Languages $ asian | s 36974 | ways Ss Bo9.493 77%) 75.0%
+fuze Pee ee ees 14014 | s is 7,966 [3 con | “eais| 8.08)
+[Heong ty asl sees azasa | reel 6 a
+(Srna UE es oases see [Saga | ae] ae
+ison inden teogiopes (ee Gee Geb oe ss - Us aa e avons sone aon 2a
+ah 2 sorte ele ae La
+[Caer [ES es <., = fs 22ai;s 2.231] Om) 0.884
+fusion [Sas 5 asa s _7s7|s 2,089 64) 08%
+ie te al
+[wih I 505
+Weocarn [oes ses ay ol
+jouer Water Copan) Ce ede a ae i a oo
+rai ine ic a es rT!
+[Total Non-Designated Languag Sele areas goons 2117 66,428 | e7i 24.096
+(U sdades Hind, Pons irda “yeas French Tin
+15
+
+[Page 43]
+svnnnwnnne FONE SA Suarion Court of Sam Mateo County — ss
+Expenditures on Contract, Per Diem Interpretation, October 1, 2002 to June 30, 2003, language asa
+= | Desionarod Lansuages,__| tion Oestgnated cansuapes| ee
+-_ — 7 Certified Ronee diaat Reged | “Won Lanne Tt cen jnterareter
+Reaistered Registereg lexpenciteres
+Spanish ___ [8 aaa Fos Es ne a
+[ragetog__ sass |s aoe fs 17,288 | 59% 4%
+Cantonese gees pes 3665, 700%4| Et
+Mieinarnoxe 3 oaa7 ya 6237 | 100% 3)
+ocean . Seyi s ae seus 1%
+Portacuese gs es Exc | |
+bzanese Sk es Ea ar
+[Total Designated tangunges : wamints ig sana 96%: 33%
+nga ys vzzses - [staasa a0 sy
+ereann Eos ean [s 2 [¢ ort. 37%
+(Russian pe EEE sasoe [so Ts “$504 00%] 134
+Semoun Pg ety is sari [tno a
+hee Poteet: earls - [s _as7! san] 2%
+Punjst a ee ee 5e%4| 0.2%]
+ura seventeen Ge Sg seri s. A a7 106% 0.13%
+ie = ee |
+rene Peels ass aes ser | somal ae
+burrese Se 0
+Jest ee 267 asl iat
+eran a
+ina ee ecls _iels__- [e 169 [200% ot
+|eesian of afgan ban) Poe eaals [sets a | te 2.0%
+[Fetal Non-Designated Languages "| s 3asa0 | s aasa | ¢ 32.825 35% 7%
+rota 407,76 Ts 36,22 Fs 32330 TS “adea | s  as6,a22 | an] 300%]
+‘Tabla 5B: Superior Court of San Mateo County
+Expenditures on Contract, Per Diem Interpretation, July 1, 2003 to September 30, 2003 [aravoge 5
+= _____Deslanated languages if ‘ai-Gesgnated Languages | Ti certed, fisctd
+[Bostenpae | Ceiied | Nanerifed| ProTempor Registered | Nase” ”| tanguage | Aeguiered [ruepreler
+i | contrestiope ! CenttacriOpe Cut, Registered | Total expenditures
+Fie rl eam laren aioe: Feneivane —t.
+— | L
+[Spanish (pS sis seas RE ae eal ee
+sig stan [ss nsee ee] oe
+eta eC
+Kcantonese saa ]s ues ee te sot [___ soot) 3.
+eresiese ica ae sis) Ss aaa mee
+a Cae Ty ie spain | bye
+ean $B is aes Ue Ts ait [ato 8, |
+[Total Designated Languages Te 80543 [$70,790 § 2691) 0 es ae2eq | aso] 206 |
+Monies Ts aes [es a6 | ase
+[renoes Se uzas['-_|s_1738 | top|
+Fusson es Te aoa Ts sana tna
+sanoan es seta sate [a0]
+Puna —s UNE ee es sds el Es ee
+costar ee ed
+Fars ae a ed
+print a OS Tea gs Tg jase ts 284 100% om
+panes a
+ao SER eas Weis - is ry 906] “oe
+tic ee ee
+[Total Non-Designated Languages 3 15,814 | $ $34 |'$ 36,348, 97%| 8% ‘|
+from ses | 5 70,990 Ts desing sae 5 s3a'|'s isa sez | were] s00%% |
+16
+
+[Page 44]
+Yable 6%; Superior Sour ef Contra Conte County
+a ‘Expenditures on Contract, Per Diem Interpretation, October 1, 2002 to June 30, 2003, banguace as 2
+sated canguaces | Re Desigmtedianguges 1 anline
+pee ied [ Cena ans | ey] nore | a cote pepe
+: [nana Batered | | Reisteres [PP
+2 SEPA Mecca cee ETC ay 7
+Memes ahs |g see se ol EZ)
+Porugwes kaa ga rae | ds teas oi 2
+a {aura ee 3 7.803, a td
+a $a | sre eas 358 cn |
+Herein [a SCS OR ce es oor a
+abe. $n adie [ee na [a i
+Dasa $ nS oe) eed oes an aia 0:
+$327,386.84 | $130,432.78 $___aszaie | 725%] 86%
+ee sass 1sea [gigas | sane a
+ee es ees ss Te tear ed
+Lan ne Es tosses a tg aes | oa]
+ees sue Repo aes seals some ele
+as = Pe ais ts ‘aol a
+laussian” Sone ee STs 387 eae Tooret cs
+esr Gwopean sae ae al 2
+= ee eo se a a
+Canbodin ee 1 |
+sion AA os
+= jee 1 a) i
+[Fore es Ld § C2) a a 7 a8
+[Al Othe tanmaages Pe se 2s Fae? ane [9 wl
+ements 7) ee rt rz
+[Total Non-Designated Languages [is GEES § 87,937 | $17,754 | $ 75,691 F7%e| 14%]
+[Fors gs 397, ga6 | sao aaa 57.997 | 5 47,758 s ss3.sa0 | “anvel "10.0%
+0) es, Ra, “ay ccs Bgaian, Gosden eh
+Til 8: Surrtar Court f Contra Conte County
+iaomuagess
+prc Expenditures on Per Diem Interpretation, ly 4 2003 te September 80,2008 fessor
+rate iangigs | _stegned iargurges | Cation rere
+‘ProTenpore CS oT Ree Language | Regstared ferpenttres
+i conor | | contaoroucou | nates | vet |
+cana oe a rs iret aaa — pose
+pan i Tis Weer | sae ee § 10 74! 788i)
+Meneses ats cc
+sca Se = s (Git nf es ee
+Portugues fo [2 ceed gage 95% ay
+Krtnese i |
+i A I ce ee re
+Hota Devignatad languages 1's" 303 [3 aaaze swoon is asara3 | zaee] ee
+[isan Enan Languages (2) ee et ee | 2008 38)
+ae SS ers [gu aaers gar|s 3st Sa 2m
+fae oe a sos si
+[rari aaa ee I's 158] sass [$2686 Ean 19
+KCarabostan Fe 6. sass aaso[s aes 2 i
+piseee Ee oe ees wa [s, sat | § $2282 | 14
+[Fone oo ess 19a [$376 {is tee
+Tei po ees oe 1080] [340k | 00%) ee
+frase Sie Le seis: |s ci CY eC
+[can eee ee = [ssa ls Si] o.0%f deel
+ican foe es Is SEB oe [a
+hi or cage ee ee TT
+[Total Non- Designated Languages $4 3656618 8,025 5 24832 3% recs
+(asa Aa {py er Fen ar een
+17
+
+[Page 45]
+________ Table 7A: Superior Court of San Bowne Gounty
+[Expenditures on Contract, Per Diem Interprotation, October t, 2002 to June 30, 2003 Ttangueae as
+Deaprated Languages | Non, Devgnates (ange “po ergot
+oT | Tatteg flares | Hn sen Tar Language Tots! | Cente, seedies
+sen fel Ea ef a
+asec lle a oman : een eee
+(Sanit james sy SS sro ea Ez
+ns suse Pees 1.562 0) 3
+Portuguese + = [8 1,380 s 1340 0% 0.3%
+lene ss i Bs 1g on! 2%
+(Cantonese Vs Ci nn Ss 85, 10%) 0.8%)
+oars eee Ree oe eed Be, a BOD 36 oe
+Reg ese
+[Hota Designated tanguapes | 5 gozvd ¢” sa.aze |g a5tisas [se 7254
+Gigi RNS pons eels get al
+‘Other [es Fs 2503 Ts 23,588, cs 5%4|
+z 3 Ts t42a7[s 34247. 2
+Sun Es aes tants aaron 3354 3H
+[aoe be uate ils sai [ao Et
+a i ra rr) Te Bey
+ao oof ta san aa
+ira = Fa C10 SZ
+ied cen A A oa
+Fr ee A Ext
+igor nawmns es <a ama [ om oe
+Roney ses ee al
+(Goaten sis eels “eet oa
+‘Ausson | Sees ss 92 OF 00%
+Mien ea ee 3 __s xz
+Totel Non Sesignated bmasages fo eis Sresi | s 767354” “uneses | a3 234%
+iFotat $297,570 $ 93,426 js 37,083) $ 76,7351 $ 505,584 | Gaye)" 100%)
+a vn———— Table 28: Supertr Court of San Joaquin CowmtY
+-_ To Eapensltras on Contract, Pot Diem Interpretation, uty 8, 2003 te September 30,2003 Langasge as
+espns gnomes _ fon-Besvunaed Landataes teed
+Pro-tempore Cerifed —j NowGertified! ProTempore| Registered 7 Non Language interpreter
+comacopeou | [eomercrcou | eps | Total | te, pein
+eee mms Ee | Bs
+feat |S es SG sia [Fas a
+Metnanese Ts so ees eal ES
+a nme ee
+Pomguese 4 ts 378s eas 78 4 ‘Dare
+ae Ce CE OC ee
+|sot esignated languages” | $= 9 eee Ts degen
+Eamboten ee ee sis co ee Oe Ec Mae)
+(Moe rae 1 as s {39634 [5 __ 9,634 0% 5.1%
+io os ee + < Ts aa96 |g 4896 ie) 2 te
+Fuga, en EC
+isang Oe es ls = {8 4aig 1s hang 4! PED
+focane. et se Ls 5 sao ls 1801 Ov Losi
+[ee eS oe = is ols ‘gal al 0.586
+Ef Histon [eas Ts = [sss [sr ol oH
+[ener eee sane} $e PPB |S Es an
+Ron eee een ee 6 ois a
+bes age os] ao
+“otal Non-Designated iangiages |S PS tS Tg eae | samme |g aada [pane
+Total [gs s00,142 [¢ a5,70zis = is 9,62a | s 32280 | $188,761 | say] 300.0%)
+18
+
+[Page 46]
+“able BA; Supetior Court of Santa Barbara County |
+[Expenditures on Contract, Por Diem Interpretation, October i, 2002 te June 30, 2003 fareuage asa
+penrwennsenermenne np SoSDIIED Cahguages._. | MemDestorated Lanowiges | Language fete
+Giries” "Fon Cored | Regisived Tien Regidered) “MTBF? | te Corian, |rterreter
+sess os eee foe eee a a arses ieee nai oeniien em Resistered lemencitures
+pag Een See RT NY § ae | aa "ase
+Kerean s oa] Si eels 1.820] sa Oe]
+fon uae [soo EES is a9 aul od
+Pragalee a3 cee Nc ov 0.344
+\anenese is Tso Ts 750 a a2
+Rieter ee i
+papanee re) Cae $d |__| 8.1%
+Total Sesignated Languages 3 seai3 sage Es aig [ste] 978
+joe Es 1s sess 850 Oia ae
+Manan [oe peers aod |s aes 2307 B04 Fa
+|iieano es ds sels 8 2. 02%
+lucanan Ps gals ao | aco
+Russian — Ge s wale rae Too 8a
+Ponjabi Ee eee ~_ is “328 | 5 325 | | cx
+mong ees eels nee] on a.
+Hota Now Beignated anguages | aad ST aner Te ion | __ geet seal
+frist dS S5nwISs 4n7i0 [§ sd0e!s oer |s diane] e8%e] 100%]
+ef} i Fae IR SO IRR RI ong ts
+Expenditures on Contract, Pur Dieta Intaipretation, July 3, 2003 to September 30, 2003 rouave as 3
+i Besipnated languages ‘Non Designated languages Kapha
+a "Registered | Nor | tanguage | % Cette, [interpreter
+! ContraczOne | Contes conactpt | Registered | Total | Regsteat jereendtres
+fas + ot ___| Ou. !
+eee nine eee {sa} ——
+[Seanieh = PE Ie er eee 34 33
+[Korean § = [2386 [sass ee 2 G4) Ee
+[vietnamese 8. a I a 0%
+eoty ss 4 Oe
+[Total Designated Languages $5083 |$ fa2ei7 | $ 670 SO Se es aaesa | 65% 95%|
+caer ae | | %
+lkmene Pee es Is ams ols esata oh
+sandra ee ee a a a
+fiocana [Pee eiee ee haa Ey +s ig Satis Sa 180% wil
+iain [Se eds - fe Ft a ed soo
+Rasen es Pe aig [giz 924 oa
+[Heong ™ Seo ee ee) SF eee ee a 2 2
+[Total Non-Designated Languages [2 Ge es = ts “"iasi te 5146 | 6597 | 5% 5%)
+fot gS 085 15 922,817 | § 670 = $1451 $5,146 [$145,137 75%] 100%]
+i9
+
+[Page 47]
+“Table 9A: Superior Court of Tulare County.
+Expenditures on Contract, Per Diem Internretation, October 3, 3002 to June 30,2003 __saaligeasa
+ee ee ae _Lesigneied Languages | Non-Besinated Languages | Language | te Cette, |
+Certified | NomCertifed | Registered | Non-Regkiered | Total Registered |Merpreter
+— ee ae et Repeat | Newnes a
+Sah {aay | 7s SRE eae a
+[arabic a = [$1264 EES 5 aasal Om Ty
+Peruguese ee eee 1196 eee ase fol
+eran 1 a es st a a
+Netmarnese es 8 308 0% tt)
+tata! Designated Languages $ tose7 sey es _aesoe | eee 35%
+Lao i es ts toa see[ ey 2
+Idecaty ets See fs se, et Ta]
+imoeg Buea memos ts 28551 $ 2.855) ‘0%| __ Bat
+Punjab es 14 [8 S14 ov a
+a
+‘Total Non-Designated Languag [rE sss" a7dag 617,486 0%) AI
+fot Lg 209887 [segs ss wzass |g 479,992 | e2%e| 400%)
+eee er ane —e—_-_ Fable 9B: Superior Court af Tulare County,
+Z TTT Eipenlitared on Contract! Per Diem interpretation, Duly 1, 2003 to September 30, 3003 [asaatas
+Language | % Cerifed, |? %
+Designated Languages Hes Lesignated languages Tee aeckinet terete
+foo FeTempo® | Cae 7 Nae ettawe 7 Regesta hoe imal
+_|grtscione os cate | | a
+spanish Sse | sats |S $5,404 | SIRS) € tense | Gea are]
+prcuasese a Ue ee $a ti S|
+(wetnamese gg 27 a7 | ee ore
+[Total Designated tangunges |S $5,088 $ $2,106 | § 60550 ede senate Sa) OFF
+le eae eT Is «ds ua fe Lao oi)
+OCA a aS ROC a > [se RTS 337} | ro
+Fenjabs om See ae Te = |s efp He 4 3%
+ies NR Se ee em os ses [pe De 2%)
+[armenian ears Bee Ne Ts. 7s See Era Ce zal
+lesntodsy boars
+inane ee ee eli
+‘Total Non-Designated Languages [rs 275 = ls saa [s 4738 6% 3%
+20
+
+[Page 48]
+— __Table 108: Superior Court of Santa Cru County
+Bipondiures on Contiact, Per Diem intorprotation, October 1, 2002 to June 30, 2003 lerguageasa
+Designated Languages | Nas-Designated L2n5u0006| | anauage ne of
+ee eo Forge | pasate
+}_—_i— Ce | RE aedamel Rogisterag_jewendtres
+(comet Ses es SEs wan ———
+arabic $__ig7rl's 18s RRS 6174 0% ve
+iKetean SO NN
+[Fagaieg [seas sas Res 9 | 88% o
+fearon ae. 5393 0 6)
+Nietnamase ges ser Some
+Vrapanese 6 als as a opm] 08
+Total Designated languages 5 263,509 | § 5.655 Ls aapace | ox. 38%)
+lother Pas te sgea is 1e83 | 1
+RUBS sa Ps aaere dt md 100 18
+timer ee a eC
+nab a ee a |
+[rat ee ee | 04]
+lien ee a Ca O%
+[Mandarin ee a ee | 160°4| ct
+ion. es ds sists. ra om
+Total Nor-Dasated guages 0 sagas Tse Ts ass |e 2%)
+(Total [263,509 | $25,655 | ¢ 3,903 [$2,852 | $ 295,029 | 50% 200%)
+_Table x00: Superior Court nf Santa Cruz County
+Exponditures on Contract, Per Diem Enieroretation, July 4, 2003 to September 20, 2003 , Panauoae a
+i F esignaet Languages [Hee Secpnted tanguages | Ja tbo
+Sven | cashed "ica Hitmen aso | Nene | Language | interpreter
+i p ContracOpt Contract/Opt | Registered Total | % Certified, iieconeeniel
+—— — iv ene tp Registered |
+i |__|
+‘Shan " ig a eae rs ed 90%| 95%
+ec) ss ss oe a ams] sel a
+Pera oS a el one
+Motal Designated Languages § 38033 | § $5,736 | 5 aos7i | Pt Ps a0naso | sovel ome
+fOtter ee sis a7 [5 naz | 4 194]
+— oe eae
+Publ os ssa sa [00 il
+mone Cs sels 5) a Lod#e|___v
+icretan oe ces ts iv [s a | __t0oml ot
+alan ee ee a es eee
+Lota! Non-Designated Languages Pe ed mils 2475 25903 4,237 62%, ‘8%
+Mfotal $33,933
+21
+
+[Page 49]
+‘Table 214A: Superor Court of tmperial County ss st sas
+aN Tamra Hee Dinan Intarp rata Oly NADINE 2) 2 et te, PO Language as 2
+| besinited targuages [Wor besiprated iapiages| Language | % Cersfec, |
+| tented "Thon-ter] Regisered [Non | Yotat__| registered [Or |
+seers eee [$1 sod EG a
+vietnamese pgs 2a es ase | Oe —
+korean ie ae ee $__tae | Oy o.4
+[Total DesiynatadLanguayes $242.76] $5330 [et 237,607 8%) 40084
+Leet oesgmtsaanagas oe 225 oi 0.1%
+125 § as ox] 0.4%
+[Total en.276 Ts 5530 [ss avs |e 227.782 | gave a00%|
+nee Fable 248: Superior Court of imperial county __ ae
+[oe Expenditures on Cantrac, Per Biem Interpretathon, July 1, 2003 to September 30, 2003 arouses
+To __Bsipnatea tanacages Yo Desiater tanauepes | lateof
+TroTempore | Cattified | Nor-Ceitfied|Pro-Tempore! Registered i Non | ez interpreter
+i [coun cerns | senses | Tata | Cote ore
+Sas [3 Han 3 ees ren ees —poaas | sn]
+[Korean $ ITs. Ts Lest ees 1052 | 3%
+Notal Designated Languages $7073 | 392 |$ 10s fe Ts pease | p06 20004)
+AO screener eee soe a ee ee ee a
+Frotal Non-Designated languages [oo ee es Ts Ts 26/3265 224] im
+[ota Ts 97,073 | 's 93.922 [5 nosi[s ss 268 is aeaaa | sax] 200%)
+Talla £24: Superior Court of Madere County
+Traaguase 064
+Expenditures on Contract, Per Diem Interpretation, October 1, 2002» June 38, 2003.__-___itsof
+Ai hon Cestgated | ban interpreter
+i ee [nce in
+cep ern rt || Rete
+es es ee oe ee ee
+Spanish = _ta7gro 4 37552 DENTS ses se | _ apie! 355)
+Frotal Designated Languages ‘¢ taza Ts 37,592 tg 85502 | a0%a| 39%
+puna Cs sets 7s; tml 6.4%]
+Russian ee gs sae aa] 6.058 0.2%
+lorer ae eets <_is sols aso | 6.0%] 0.25%]
+mang Bern eeeeeny| ¢ srs an 27 | tt 0.494
+Hi sence ce ea es) er Tc
+otal Non-Designated languages ee Le Ts > Ts aana| ss aa0e! 0.094) 1
+mote, sa7ig70 js azsoris - [¢ yane|s 1a7366 | 79%) 100%)
+‘Table 128: Supertor Court of Madera County -
+_ Expenditures on Contract, Per Diem interpretation, 2uly 4,2003 to September 30,2003 [Paes
+been ee i Langue [___Aernesignated tanguages | ] Interpreter
+ProTempore | Certified [Nom-Certified/Pro-Tempore| Registered qT, Non, Language: oo, [expendicures
+: ‘conmactiopt contrscvoet | Reghtered | Total | % Curie, |
+~ i a — = L |.._| Rapisered |
+eae al a eee eee See aaa
+[rotat Designated Languages: is. 60,797 7s Is ——————E— $69,639 | 7% 98%
+Hmong es Yl
+later TE Ss tes 35s > as:
+[Total Plon-Designated Languages <3 Ts asa [gases | 2% 2%
+22
+
+[Page 50]
+‘able 158: Superior Court of Placer Coumty
+7 Tapenaiures on Contract, Per Diem Interpretation, Getober 3, 2002 to June 30, 2003 [Lanauaae a
+Benoneted tanaieges | Non-besigneted 19708025 | snauage ese
+Tartfed | —-Mowcentiea | faghtered | Now| MMMIEO® | 24 coc, [nteenreter
+j-_ eee | | Readered Registered [expenditures
+—_ ¢__ er [ea EEE — ea a a
+[vienammese $R6 Sel § 7.678] toosa ca
+[Tagalog $ ts 3,266 33.268] ca 344
+[Poruguese 4 LS 2 es (ee
+Prete 5 fy es sis [tons
+nena Oca a
+Hotal Designated Languages +4 $—~Pi.aeé | segs epee als eaipai [Foe a4
+Russan SEs zs |s ur |g sce Er
+sin Inlon Languages (2 a a esos — ssa2 88% $44
+Remanien je ee D 100%] 344)
+[Ser Te es ee
+[ther Exooean ee ee ee
+Armenians [oe ORE COTES sams [saa | tee) “tse
+Fars eee ee ee 768 at
+[eenderig sols ae ts raf inal
+fing Sd sels | Ce
+a ee 308 “rool
+{Total Non-Gesignated tanguages TC 6 ease js 5a09 [s gazes! “sate, 2790]
+‘ep nae ne, Per ‘Gy ae ese Geman
+_______ Table 33B: Suparior Court of Placer County _
+[__expanetures on Gentrare, Per Bier Interpretation, July 2 2008 to September 30,2003 Tig
+Designated 13% r Non Designated tonguapes: atm
+[-— ic es a TET Ra | mae] tangs |S Coe, | inet
+ConiractiOpe Out | | Content | Rootes Totat | Regsteres | expenditures
+i a fovouceanl ener | | sms
+spanish 5 =o 19,384 134006 [ENTE ¢za360 | aol
+Heian. [fens NC ee 8
+Netngnse nae 0
+pangwse ee Al vl
+Comtenese, a | ee) ae $sse [30024 om
+[sabe . le ee rm Or
+[Total Designated Languages * Sl € 30,938 | 9,167 [ee Se es Eee) $30,208. {70% ___ 87%
+ussion eres tasse [5 2 [5708 5%) 24
+Pungabe Ee es 200k |, TS TTT 2900 anneal ae
+fest ee A Ez
+[Romanian Ps Sonn A813 [a 10024 i
+ens cee See een ee Ss ee te |
+mang. NN 2 ee Big) sang
+lint sr iB a
+Bosna, ee ee oe ee s = [ad's a2 ae
+[Total Now- Designated Languages [ENT siag27 | sas0s | s 8i7 |'s 18.080 | abs] 3%
+Prot sae e967 "saz727 gs asos sat |g “as asa | ane 190%]
+23
+
+[Page 51]
+_______ Tale 148: superior Court of San Luis Obispo County
+|... Epenaltures on Contract, Per Diem Interpretation, October 1, 2002 to June 30, 2003 pxeavags a
+cesses Ne eet aired tnnguage | a
+Certified — [Now Certified) Registered [Nom Total | % Certied, interpreter
+__ _ ee -pecivecea {| TO! | Recitered expenditures
+[Spanish $1330 14: (Rey 339,659 7000 3954
+[Tota! Designated Languages $ $53,659 | s Se 1.007%) 99%
+eh
+Mandarin eee ee esas 8 oH
+[Total Non-Designated Kanguages Soe | ss |g aevs is 975 | ‘ax 19%|
+[fetal Tg aszeso [ss gs aes Ts 135.6347 9%] 200%]
+Tree tare reensearenreenr oe AE SU perOL COME oF Salt Luis Oblspq County;
+Expenditures on Contract, Per Diem Interpretation, July 1, 2003 to September 30,2003 ee
+ee  asignatnd Languages | ___ Won-Besignated languages 3aaa| aoe at
+BiarTeripae | Catiied [NancCefed horTerpce] Aapsteed [Nom | Kanguage Rogitered | oer
+ContractiOxt| ComacivOnt | Recistered | Tokat | |esperctures
+as: pat is} ns emenenere —
+Spanish Fe MME ce ee Esa 3%
+[Fase ee $a es aL 0%) 0%
+fFotat Designated Languages $s aa.a26 sas es aan 83%) 93%
+Hiocero ee 34
+Other ee es Ts 3az | 2a | 3% Gl
+[Total Noa Designated Languages 0 ce ~ ss sis 518 QO! 18}
+frotat ss Ts 3.326 [5 asa e ns Ts sae Ts a4 305 | aavat a0}
+___Table 15a: Superior Court of Sutter County
+Expenditures on Contract, Por Diem Interpretation, October 1, 2002 t9 June 30, 2008, __[nouape asa
+ena Laravages. | Nor besraredtareuiaes T enguage )% Cee feet rcer
+eu: Rercouted Rancid were) TEaP” [Roce Me
+or —— 7 I Te __ oo eu
+ietaese Ts Ses sao oong 4
+an ei ee gc ee |
+Co nn PO. OO ee
+pot bssloeted tanavenes_—_{§- 50344 a ee ee 55%!
+Puna USER) sees oels zose| ain 2684
+Hi occ aoe 4 he [woe
+Heong a eee ed 434) Ea
+Resssvate Se EE ¢ aars [s — gute 22% 2944
+Meng ets ps ear] toons)
+ikomer Eee s 530] s {4 sao} 10096] 124
+[eens fs mse ae Site
+isi ee
+ani res) ee isi ox
+|Tatal Non-Designated Languages pe, $15,283 | § 12425) § 27,821 BS%0! 35%]
+nF 1585 Superte Court of Sutter Coumty,
+Expenditures on Contract, Pur Diem Interpretation, July 1, 2003 to September 30, 2003 | Laruage Es
+Desionated languages ‘en- Designated 2 % 0
+OT Cetted | Nowsthia] RerTae rae | | tanguage | scones, [tage
+ConvacOpt centmcyort | Registeres | Total | Registered [espenditures
+otic Oa: OE neal, a
+= en Sees ee l z =
+Sanh {es EO eae EE aes set
+aes as TRC Ae
+Hots! Designated Languages $ Gait | 4350 | ¢" 362 EO ee § 18.289 | ae 76%
+Punjabi Pee ese ids aaea[s Sse ts 2845 O% dee)
+Te a
+Find ee ce saz so |
+rence (es eae es ts |
+[Fotat Now-Degignated Languages 7) seats a.530 32 [$5723 20%! 2A
+24
+
+[Page 52]
+_ Table 1: Superior Court of Shasta County —_
+nonin Expenditures on Contract, Per Dlem nternretation, October 1, 2002 2 2une 30, 2003 <i
+Desired Larguager | Noo-Fespnated Languages | dal
+Zertied | fiondeniad | Registered Won Regeteral| Lanowege Total | % Ceres, iterate
+ft eee ee | ee
+ISoanish ¢ 459 f 36 372 Ys 2haat |” 90%)
+Pierce, TE cee 1293 | foo 2
+Hotal Designated Languages $6203 | 16972 eee eas 22.875 | 3% 43%)
+rey ERs towels 300s ass Taal a7
+us aes aa gto) el
+fib ee ec ee aes [tee
+unjao [eee fs 1989 | § Fanon 9] __ L008 44)
+[fetal Non-Desianated Languaves |e ys area [$s anasa ls 30221) 62yel 57%
+Tale 168 Superige Court of Shasts County —_
+Expenditures on Contract, Per Diem Interpretation, uly 4, 2003 to September 30,2008 anguige 38
+ne POSES CANOES [___Hsr-Despates angus au
+~~) reenree Certtiag Wan Coned | FroTemore | Ragitered "won | Language % cet, ere
+| contractiok | contaciOrt Ou | Registered | Total | Rogitaed epenetures
+i—__+ ee i Listener’
+[saris z 2 a ie a ae ae
+[rotel Designated Tanauages Te eT + 7Aa9 2%] 32%]
+eo [Ea 8 | ear GAS |$ 1da5 | $7,790 | 35%) 4%
+cs es [same 'sSibia | 9 7.866 fete
+run a 00
+vasan es Ls Se aiofs ao; oe
+|Forat Non-Designated Languages [iP es ‘6's Sasa s5a73 | ¢ 35.592 ia 68%)
+Pott ss 863g asav ig see fs 903s 5a7a [s 33,001 | 62m] 00%)
+. _ ‘Tabla 17A: Superior Court of Nevada County .
+_______..-_Eapenitures on Contract, Per Diom Interpretation, October 3, 2002 to June 30, 2003 fer
+Designated Languages | Non- Designated Lenauages | tangy \cerpreter
+— pet tomate | te egstered | so | 708089" | 6 certed, expenditures
+(aaaile en
+it it
+spans 56,008 [519,297 Ee Sees 25236, 25) 988
+ietnames SF SOE EN cc
+Portree sts eats ser [som 24
+Hratal Designated Languages $6948 |$ 19,207 oe § 26473 | BP _——«BB MI
+Punjabe Bs el 12 8.0 2
+Hfotal Non-Designated languages PTs : i6z[s 362 0.0%) roy
+Tabla 178: Superior Court of Nevada County ce
+Expenditures on Contrack Per Diem Interpeetatian, July 3, 2663 to September 30, 2003 aes
+i ‘Designated | ‘Wan-Decignated Languages Jaseor
+7 Pro-Tempore | Certified “| Non-Certified 'Pro-Tempore| Registered [ Non- Language |% Certified, \eoeanc
+| Contract Opt | ContrecWOnt | Rapistered | Total Registered experctures
+ene Se | a
+[Spanish 7 S_<e jon [ssa Cs nase] 47% aa%e|
+vietnamese § is aos [5 =_ BCR ES § 2038 | “hoot 10%
+Ppormguese a re ails 3 Aes at too ‘
+Hrotal Dosignatadtanguages $$ tone ys dae es gases | sate ome
+Russian ERs iss asi s mas) Oe 384
+Tots Nowbargutedinguges eg is ds Ts [sas 0% ae
+ol CS tas Ts enea ss Ls 2a sare [same 300%
+25
+
+[Page 53]
+__Table 184: Superior Court of Del Norte County
+Teanguage as
+Expenditures on Contract, Per Diem Interpretation, October 1, 2002 to June 30, 2003 a % of
+. Designated Languages | Non-Designated Languages| angnapal interpreter
+Cartified [Non-Certified! Registered Nan- t | % Certified, ‘expenditures
+| ‘otal i
+i Registered |__| Registered |
+$_4ais | § es iaaie 100% 100%
+frotal gisaie(s - [sis - | s 24aie | 200%) 100%
+Table 18B: Superior Court of Del Norte County
+Expenditures on Contract, Per Diem Interpretation, July 1, 2003 to September 30, 2003 Language as
+| Designated Languages Nor-Designated Languages "| | ee
+Pro“Tempore| Certified [Non-Gertfied|Pro-Tempore| Registered |” Wor | Language | dete
+| Total | % Certified, ;exPenditures
+: | antrat/Ot, {Contract/Ont! Registered al fed, |
+[a Out Registered _
+| | | | I
+[Spanish $ ~_ ig 5350 | $ - Ree ees 5350! 100% 100%
+Total gs o- [s s3s0[$ Us ss TS 5350 | 100% 100%]
+___Table 198: Superior Court of Tuloumne County
+[Expenditures on Contract, Per biem Interpretation, October 4, 2002 to June 36, 2003 Languane as @
+[a rte Languages |” Non esiprated dengan ike
+Grad” [Nance Reps | hon LanOWege | o, ceri, lnterpreter
+rs) ane aan il Recistered. ee
+[Saonish Ce AC ee 98% 7884
+Ce cc eT
+Cantonese dS CS ee sas 0% #
+[Total Designated Languages $ faa |s es Ts rsa9 | eae) ate
+lothe ss gos soo |e a
+ond Fd en 2h
+‘Total Non-Designated Languages ois aaa [s goo | gs 499 a) EA
+fot Tg asa sees [gs ies [soos gaze | ease] 10004]
+‘Table 190: Superior Court of Tuolumne County __
+Expenditures on Contract Per Diem Interpretation, July 1, 2003 to September 36, 2003 Tren]
+Pentre on Contes, Pet Diem Ineerpete ste 5s Sa ot
+if | i Certified, interpreter
+| ___pesirated torguages Aon Dewonated tonguages | Se
+neTenace] caticd | NCES roTewae | veaseed Na] Camguage [Feoses [orate
+Contract/Oxt| ConeracyOpt| Registered | Total i
+Z oe ! oe | i
+eam Ce ee Ce
+Total Designated Languages s > [s aam0ls _- SE EEE s 370] 100%] __s30
+lomner mapa ee es eee weenie ree ee ‘e] 13H
+ee see ons
+‘Total Now-Designated Languages. fo es vis = [sez B02 0% Be
+FFotal ra 3970/3 STs Ts 302s a772 | save __ 00%]
+
+[Page 54]
+_. _ ‘Table 20A: Superior Court of Lassen County oe.
+; Language as |
+Expenditures on Contract, Per Diem Interpretation, October 3, 2002 t9 June 30,2003 |
+aera Designated Languages | Nam Designated Languages! | anguage | lexpenditures: |
+| Certified |Non-Certified) Registered Non- | Tort | % Certified,
+ee sy Registered | | Registered |
+| a
+aac a i i —
+Spanish $4013 |$ 6835 ee s 7848. 13%| 100%)
+rota ['s to33 [seas [¢ ts Ts 7eaa | 13%) 200%
+Table 20B: Superior Court of Lassen County es
+Expenditures on Contract, Per Diem Interpretation, July 1, 2003 to September 30,2003 (Language as
+ae i Nor Designated Languages 2% of
+[Preteneore | Cereed ‘Non-Certified|Pro-Tempore | Registered | NonrRegistered | Language | interpreter
+Contract/Opt i ContractOpt Total | % Certified, Jexpenditures
+{ Out en | ee Out ee | Registre
+spanish [sss 270 RE $2,701 0% 100%
+(Fotal gs Ts 27s Ts Ts 1g 2,703 | ov] 300%
+af

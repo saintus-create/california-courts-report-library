@@ -1,0 +1,443 @@
+Title: Preliminary Proposition 36 Court Data (December 2024 to June 2025), as required by the Budget Act of 2025 (October)
+Report ID: 0037
+Source PDF: https://courts.ca.gov/system/files/legislative-reports/lr-2025-preliminary-proposition-36-court-data.pdf
+Extraction method: Native selectable text extracted from the source PDF
+NOTICE: Text is a reading aid and may not preserve the source PDF layout. The linked source PDF is authoritative.
+
+--- TRANSCRIPT TEXT ---
+455 Golden Gate Avenue
+San Francisco, CA 94102-3688
+                                          October 1, 2025
+Tel. 415-865-4200
+Fax 415-865-4205                          Ms. Cara L. Jenkins
+courts.ca.gov                             Legislative Counsel
+                                          1021 O Street, Suite 3210
+HON. PATRICIA GUERRERO                    Sacramento, California 95814
+Chief Justice of California
+Chair of the Judicial Council
+                                          Ms. Erika Contreras
+HON. BRAD R. HILL                         Secretary of the Senate
+Chair, Executive and Planning Committee   State Capitol, Room 305
+HON. STACY BOULWARE
+                                          Sacramento, California 95814
+EURIE
+Chair, Legislation Committee              Ms. Sue Parker
+                                          Chief Clerk of the Assembly
+HON. JOAN K. IRION
+Chair, Rules Committee                    State Capitol, Room 319
+                                          Sacramento, California 95814
+HON. MARIA D. HERNANDEZ
+Chair, Technology Committee
+                                          Re: Preliminary Proposition 36 Court Data (December 2024 to June 2025), as
+HON. ANN C. MOORMAN                       required by the Budget Act of 2025
+Chair, Judicial Branch Budget Committee
+Chair, Litigation Management Committee
+                                          Dear Ms. Jenkins, Ms. Contreras, and Ms. Parker:
+Hon. Maria Lucy Armendariz
+Hon. Bunmi O. Awoniyi
+Hon. Carol A. Corrigan
+                                          Under item 0250-101-0001, provision 19.5, of the Budget Act of 2025 (Stats.
+Hon. Charles S. Crompton                  2025, ch. 5), the Judicial Council is submitting this Preliminary Proposition 36
+Hon. Judith K. Dulcich
+Hon. Maureen F. Hallahan
+                                          Court Data (December 2024 to June 2025) report on case counts related to
+Ms. Rachel W. Hill                        Proposition 36 implementation. This preliminary report includes statistics from
+Hon. Ash Kalra
+Ms. Gretchen Nelson
+                                          December 18, 2024, through June 30, 2025, for each county regarding cases
+Hon. Ricardo R. Ocampo                    related to Health and Safety Code section 11395.
+Mr. Craig M. Peters
+Hon. Michael Rhoads
+Ms. Dena Stone
+                                          If you have any questions related to this report, please contact Ms. Francine
+Hon. Thomas J. Umberg                     Byrne, Director, Judicial Council Criminal Justice Services, at 415-865-8069 or
+Hon. Tamara L. Wood
+                                          Francine.Byrne@jud.ca.gov.
+ADVISORY MEMBERS
+Ms. Kate Bieker                           Sincerely,
+Hon. Ryan Davis
+Mr. Charles Johnson
+Hon. Jeffrey C. Kauffman
+Hon. Patricia L. Kelly                    Michelle Curran
+Mr. Darrel E. Parker
+Mr. David W. Slayton
+                                          Administrative Director
+                                          Judicial Council
+MS. MICHELLE CURRAN
+Administrative Director
+Judicial Council
+
+Ms. Cara L. Jenkins
+Ms. Erika Contreras
+Ms. Sue Parker
+October 1, 2025
+Page 2
+
+MC/FB/aw
+Attachments
+cc: Eric Dang, Counsel, Office of Senate President pro Tempore Mike McGuire
+Emelyn Rodriguez, General Counsel, Office of Assembly Speaker Robert Rivas
+Anita Lee, Principal Fiscal and Policy Analyst, Legislative Analyst’s Office
+Shaun Naidu, Policy Consultant, Office of Assembly Speaker Robert Rivas
+Gabriel Petek, Legislative Analyst, Legislative Analyst’s Office
+Mark Jimenez, Principal Program Budget Analyst, Department of Finance
+Henry Ng, Budget Analyst, Department of Finance
+Margie Estrada, Chief Counsel, Senate Judiciary Committee
+Sandy Uribe, Chief Counsel, Senate Public Safety Committee
+Liah Burnley, Principal Consultant, Senate Appropriations Committee
+Hans Hemann, Principal Consultant, Joint Legislative Budget Committee
+Eric Csizmar, Consultant, Senate Republican Policy Office
+Matt Osterli, Consultant, Senate Republican Fiscal Office
+Morgan Branch, Consultant, Senate Republican Policy Office
+Alison Merrilees, Chief Counsel, Assembly Judiciary Committee
+Andrew Ironside, Chief Counsel, Assembly Public Safety Committee
+Nora Brackbill, Consultant, Senate Budget and Fiscal Review Committee
+Jennifer Kim, Consultant, Assembly Budget Committee
+Annika Carlson, Principal Consultant, Assembly Appropriations Committee
+Lyndsay Mitchell, Consultant, Assembly Republican Office of Policy & Budget
+Gary Olson, Consultant, Assembly Republican Office of Policy & Budget
+Daryl Thomas, Consultant, Assembly Republican Office of Policy & Budget
+Cory T. Jasperson, Director, Governmental Affairs, Judicial Council
+Zlatko Theodorovic, Director, Budget Services, Judicial Council
+Fran Mueller, Deputy Director, Budget Services, Judicial Council
+Alona Daniliuk, Administrative Coordinator, Governmental Affairs, Judicial Council
+
+455 Golden Gate Avenue
+San Francisco, CA 94102-3688
+Tel. 415-865-4200
+                                          Report title: Preliminary Proposition 36 Court Data (December 2024 to
+Fax 415-865-4205                          June 2025)
+courts.ca.gov
+                                          Statutory citation: Budget Act of 2025 (Stats. 2025, ch. 5)
+HON. PATRICIA GUERRERO                    Date of report: October 1, 2025
+Chief Justice of California
+Chair of the Judicial Council
+                                          The Judicial Council has submitted a report to the Legislature in
+HON. BRAD R. HILL                         accordance with provision 19.5 of item 0250-101-0001 of the Budget Act
+Chair, Executive and Planning Committee
+                                          of 2025.
+HON. STACY BOULWARE
+EURIE                                     The following summary of the report is provided under the requirements
+Chair, Legislation Committee              of Government Code section 9795.
+HON. JOAN K. IRION
+Chair, Rules Committee
+                                          The report contains summary information about Health and Safety Code
+                                          section 11395 cases (hereafter “cases”) between December 18, 2024, and
+HON. MARIA D. HERNANDEZ                   June 30, 2025, as reported by trial courts. The report contains county-
+Chair, Technology Committee
+                                          level totals for the following metrics:
+HON. ANN C. MOORMAN
+Chair, Judicial Branch Budget Committee   • Number of cases filed;
+Chair, Litigation Management Committee
+
+Hon. Maria Lucy Armendariz
+                                          • Number of cases in which the defendant agreed to complete a detailed
+Hon. Bunmi O. Awoniyi                     treatment program;
+Hon. Carol A. Corrigan
+Hon. Charles S. Crompton
+Hon. Judith K. Dulcich                    • Number of cases in which the defendant was ordered into treatment;
+Hon. Maureen F. Hallahan
+Ms. Rachel W. Hill
+Hon. Ash Kalra
+                                          • Number of cases in which the court subsequently dismissed the charge
+Ms. Gretchen Nelson                       after the defendant successfully completed the treatment program; and
+Hon. Ricardo R. Ocampo
+Mr. Craig M. Peters
+Hon. Michael Rhoads                       • Number of cases for which the judgment was imposed and the
+Ms. Dena Stone                            defendant sentenced due to unsatisfactory outcomes.
+Hon. Thomas J. Umberg
+Hon. Tamara L. Wood
+
+ADVISORY MEMBERS
+Ms. Kate Bieker                           The full report can be accessed here: https://courts.ca.gov/news-
+Hon. Ryan Davis
+Mr. Charles Johnson                       reference/reports-publications/reports-legislature
+Hon. Jeffrey C. Kauffman
+Hon. Patricia L. Kelly
+Mr. Darrel E. Parker
+                                          A printed copy of the report may be obtained by calling 415-865-8994.
+Mr. David W. Slayton
+
+MS. MICHELLE CURRAN
+Administrative Director
+Judicial Council
+
+                         October 2025
+
+Preliminary Proposition 36
+Court Data
+(December 2024 to June 2025)
+
+JUDICIAL COUNCIL OF CALIFORNIA
+
+        Hon. Patricia Guerrero
+      Chief Justice of California and
+      Chair of the Judicial Council
+
+           Michelle Curran
+         Administrative Director
+           Judicial Council
+
+             Salena Chow
+         Chief Operating Officer
+
+    CRIMINAL JUSTICE SERVICES
+
+             Francine Byrne
+                Director
+
+            Randie Chance
+           Principal Manager
+
+           Audrey Webostad
+        Primary Author of Report
+
+                    2
+
+Introduction
+The Budget Act of 2025 provides funding for the courts to support the implementation of
+Proposition 36 (“The Homelessness, Drug Addiction, and Theft Reduction Act”). It appropriated
+$20 million to the Judicial Council and the trial courts to support the increased workload and
+expanding or establishing collaborative courts for the implementation of the act. This report
+fulfills the requirement under item 0250-101-0001 of the Budget Act of 2025 (Stats. 2025, ch. 5)
+that the Judicial Council submit preliminary data pertaining to cases filed under Proposition 36.
+
+Background
+Proposition 36 was passed by the voters in November 2024 and went into effect in California on
+December 18, 2024. It raised criminal penalties for some drug possession and theft convictions
+and created Health and Safety Code section 11395 and Penal Code section 666.1. Proposition 36
+authorizes prosecutors, under certain conditions, to charge some drug and theft cases as felonies
+that would have previously been charged as misdemeanors. It allows defendants facing drug
+possession charges who have two or more prior drug possession convictions to participate in
+drug treatment in lieu of custody time. These cases are known as “treatment-mandated felonies.”
+
+The Budget Act of 2025 provides the Judicial Branch with $20 million to support the
+implementation of Proposition 36 over the next three years, of which $19 million will be
+distributed to the trial courts. According to the Budget Act, the allocation shall be used to address
+increased workload and to expand or establish collaborative courts for the implementation of
+Proposition 36. The funding may be used on staffing, contracts to provide treatment or local
+supervision, data collection and reporting, training and other costs associated with the
+implementation of Proposition 36. The Judicial Council will use the funding to support data
+collection and reporting, research, training, technical assistance, and other administrative
+activities. Trial courts were required to transmit specified information to the Judicial Council to
+provide a preliminary data report to the Legislature by October 1, 2025.
+
+Survey Details
+To collect the required statistical information, the Judicial Council issued a survey to the 58
+California trial courts. The survey polled the courts on the required elements laid out in item
+0250-101-0001, provision 19.5, subprovisions (a) through (e), of the Budget Act of 2025:
+
+   (a) The number of cases filed that included a violation of a treatment-mandated felony under
+       section 11935 of the Health and Safety Code;
+   (b) The number of cases described in subprovision (a) in which the defendant elected
+       treatment by pleading guilty or no contest to a violation and agreed to complete a detailed
+       treatment program developed by a drug addiction expert and approved by the court, under
+       Health and Safety Code section 11395(d)(1)(A);
+   (c) The number of cases described in subprovision (a) in which the defendant was ordered
+       into treatment;
+
+                                                 3
+
+   (d) The number of cases described in subprovision (a) in which the defendant successfully
+       completed the treatment program and received the positive recommendation of the
+       treatment program, and the court subsequently dismissed the charge under Health and
+       Safety Code section 11395(d)(3); and
+   (e) The number of cases described in subprovision (a) for which judgment was imposed and
+       the defendant sentenced because the court found the defendant was performing
+       unsatisfactorily in the program, was not benefiting from treatment, was not being
+       amenable to treatment, was refusing treatment, or was convicted of a crime.
+
+Survey Results
+Please note the following information about the data contained in Table 1.
+
+   •    The counts contained in Table 1 reflect activity between December 18, 2024, and June
+        30, 2025. Data for courts denoted by a double asterisk reflect activity between December
+        18, 2024, and April 30, 2025.
+   •    57 trial courts (98 percent) provided data to the Judicial Council. These 57 courts
+        represent 99.95 percent of the 2024 California population.
+   •    Some courts noted that they were unable to provide the counts for subprovisions (b)
+        through (e). These courts commonly reported counts of zero in these fields. In these
+        cases, the listed count of zero is followed by an asterisk (*).
+
+               Table 1. Proposition 36 Health and Safety Code Section 11395 Cases,
+                            December 18, 2024, through June 30, 2025
+
+                     Subprovision    Subprovision     Subprovision   Subprovision   Subprovision
+                          (a)            (b)              (c)            (d)            (e)
+                     Health & Saf.
+       Court                           Elected        Ordered Into      Cases        Judgment
+                     Code, § 11395
+                                      Treatment        Treatment      Dismissed       Imposed
+                        Cases
+ Statewide              8,895           1,290             771             25            163
+ Alameda                   13             0                0              0              0
+ Alpine                   0**            0**              0**            0**            0**
+ Amador                    32             0                0              0              0
+ Butte                     18             5                5              0              0
+ Calaveras                 3              0                0              0*            0*
+ Colusa                    5              1                1              0              0
+ Contra Costa              34             1                1              0              4
+ Del Norte                 6              1                1              3              1
+ El Dorado                 44             5                5              0              0
+ Fresno                    40             4                1              0              0
+ Glenn                     5              2                2              0              0
+ Humboldt                  37             11               6              0              0
+ Imperial                14**            0**              0**            0**            0**
+
+                                                  4
+
+                 Subprovision    Subprovision     Subprovision   Subprovision   Subprovision
+                      (a)            (b)              (c)            (d)            (e)
+                 Health & Saf.
+    Court                          Elected        Ordered Into      Cases        Judgment
+                 Code, § 11395
+                                  Treatment        Treatment      Dismissed       Imposed
+                    Cases
+Inyo                  0**            0**              0**            0**            0**
+Kern                  539             87               87             0              6
+Kings                  1              1                1              0              1
+Lake                  62              0*               0*             0*            0*
+Lassen                 8              0                0              0              0
+Los Angeles           331             40               40             1             71
+Madera                62              5                5              0              0
+Marin                 13              0                0              0              0
+Mariposa               5              0                0              0              0
+Mendocino             69              13               13             2              1
+Merced                10              2                2              0              1
+Modoc                  4              0                0              0              0
+Mono                   4              0                0              0              0
+Monterey              74              30               30             0              3
+Napa                   1              1                1              0              0
+Nevada                 8              4                4              0              0
+Orange              2,395            144              144             0              8
+Placer                241             20               20             0              3
+Plumas               N/A             N/A              N/A            N/A            N/A
+Riverside             856             47               47             0              0
+Sacramento            296             0                0              0              0
+San Benito           16**            0**              0**            0**            0**
+San Bernardino        95              6                0              0              0
+San Diego           1,109            427               0*             0*            0*
+San Francisco          2              0                0              0              0
+San Joaquin           78              22               22             3              1
+San Luis
+                     177             84               31              0             44
+Obispo
+San Mateo           130**            0**              0**            0**            0**
+Santa Barbara         92             31               31              0              0
+Santa Clara          265              0                0              0              0
+Santa Cruz            82             0*               0*             0*             0*
+Shasta               125             28               28              1              0
+Sierra               2**             0**              0**            0**            0**
+Siskiyou              33              0                0              0              5
+Solano                59              4                4              0              0
+Sonoma               177              9                9              0              2
+Stanislaus           473             77               77              0              0
+Sutter               118             21               21              6              2
+
+                                              5
+
+                          Subprovision         Subprovision       Subprovision        Subprovision      Subprovision
+                               (a)                 (b)                (c)                 (d)               (e)
+                          Health & Saf.
+         Court                                   Elected          Ordered Into           Cases            Judgment
+                          Code, § 11395
+                                                Treatment          Treatment           Dismissed           Imposed
+                             Cases
+    Tehama                     26                    5                   5                   0                 0
+    Trinity                    14                    4                   4                   6                 1
+    Tulare                     169                   83                  58                  1                 2
+    Tuolumne                   40                    14                  14                  0                 6
+    Ventura                    211                   3                   3                   2                 0*
+    Yolo                       88                    7                   7                   0                 0
+    Yuba                       84                    41                  41                  0                 1
+    N/A = Data not available.
+    * The court responded with a count of zero for the given column but also notified the Judicial Council it was unable
+    to track the requested metric.
+    ** The court provided data spanning the period of December 2024 through April 2025. Counts of zero indicate the
+    data for the given column was not available.
+
+Summary of Findings
+During the initial six-and-a-half-months of implementation, the total number of reported felony
+Health and Safety Code section 11395 cases received in the 57 reporting trial courts was 8,895.
+These courts are in counties that contain 99.95 percent of the state’s residential population. Using
+this information to extrapolate an annual estimate for a statewide number of felony Health and
+Safety Code section 11395 cases, the state may anticipate approximately 16,000 to 17,000 felony
+Health and Safety Code section 11395 cases.
+
+Of the 8,895 total cases, courts reported that 1,290 defendants (15 percent) elected to participate
+in treatment. Of these defendants, 771 (60 percent) were ordered into treatment by the time the
+survey was due. 1 Of the participants who entered treatment, 25 cases (3 percent) were dismissed
+following the participants’ successful completion of their assigned treatment program.
+Conversely, 163 cases (21 percent) had judgment imposed on the participant due to
+unsatisfactory outcomes of, or during, the treatment program. 2 The survey did not expressly
+
+1
+  San Diego County accounted for nearly one-third (427 of 1,290) of all cases in which defendants elected to
+participate in treatment. However, San Diego could not report how many defendants were ordered into treatment,
+completed treatment, or had their participation in treatment terminated, due to limitations of its case management
+system. Therefore, a substantial portion of the drop-off between the number of defendants who elected to participate
+in treatment statewide and the number of participants who were referred into treatment is attributable to missing data
+from this single county. Treatment providers and district attorneys may be able to track this information more
+accurately.
+2
+  Some counties reported a higher number of cases where defendants had their sentence imposed than cases where
+defendants were referred into treatment. The Judicial Council sought clarification as why this was. Multiple counties
+that responded to this inquiry interpreted this question of the survey to include cases from subprovision (a) where
+
+                                                             6
+
+request the number of defendants that were referred into treatment whose participation in
+treatment was still ongoing. However, a substantial portion of the remaining defendants that
+were referred to treatment, whose cases had not been dismissed and had not received a final
+judgment, were likely at various stages of the treatment process at the time of the survey.
+
+Data Considerations
+Some of the responding trial courts provided additional contextual information that should
+inform the interpretation of the survey data:
+
+    •    As displayed in the table, some courts did not respond to the survey, as indicated in the
+         table with “N/A.” The case management systems at some courts were unable to extract
+         all the required case characteristics data, such as whether a defendant elected to
+         participate in a treatment program. Judicial Council staff is working with courts to
+         improve data reporting capacity for future reports.
+    •    A portion of the Health and Safety Code section 11395 cases were filed too recently for
+         other actions, such as referrals, to occur prior to submission of the survey.
+    •    Some cases initially charged under Health and Safety Code section 11395 result in pleas
+         to a lesser or different charge. These cases contribute to the gap between the number of
+         total cases and the defendants who elect for, and receive referrals to, treatment.
+    •    Some Health and Safety Code section 11395 cases were charged in conjunction with
+         more serious charges that precluded defendants from electing treatment.
+    •    Some of the trial courts send participants through previously existing processes for
+         diversion and treatment, rather than the new pathway under Proposition 36. One court
+         noted that it sends participants who failed the preexisting process for mental health
+         diversion through the Proposition 36 process.
+    •    Other justice system stake holders, such as treatment providers, district attorneys, or
+         public defenders, may be able to track the full trajectory of a case in ways that courts
+         cannot do due to the limitations of their case management systems.
+    •    Some courts reported having difficulty getting potential participants into treatment
+         programs due to availability of services and resource constraints. The survey data
+         collection period predates the allocation of state dollars to implement Proposition 36.
+    •    It is not uncommon for treatment programs to take upward of a year to complete, so
+         many cases simply have not had time to be resolved as of when the survey was issued.
+         Therefore, the low number of successful completions so early into the implementation of
+         Proposition 36 is expected.
+
+the defendants had not first been referred to treatment. Accordingly, some of the defendants counted under
+subprovision (e) may have been sentenced on a case that included a included a violation of a treatment-mandated
+felony but were never referred into treatment prior to sentencing. Therefore, the number of defendants that were
+referred into treatment and had judgment imposed due to unsatisfactory outcomes of, or during, the treatment
+program is likely an overcount. The Judicial Council will address this area of ambiguity in future data collection
+efforts.
+
+                                                          7
+
+Looking Forward
+This is a preliminary report and will be issued only one time. This report covers the period from
+December 18, 2024, to June 30, 2025, of initial implementation of Prop 36. The Budget Act of
+2025 also requires that the Judicial Council, in collaboration with the state Department of Health
+Care Services, develop a report that contains the subprovisions outlined in provision 20 of the
+Budget Act of 2025. These provisions outline more expansive data reporting on Proposition 36
+implementation. The Judicial Council will submit a subsequent report to the Legislature by
+March 1, 2026, and annually until the funds are spent.
+
+                                                8

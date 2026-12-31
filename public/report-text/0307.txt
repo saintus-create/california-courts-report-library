@@ -1,0 +1,1385 @@
+Title: Status of the Court Case Management System and Phoenix Program (Trial Court Financial and Human Resources System), 2015, as required under Government Code section 68511.8 (November)
+Report ID: 0307
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2016-status-of-phoenix-program.pdf
+Extraction method: Tesseract OCR (English; generated from rendered PDF pages)
+NOTICE: This is machine-generated OCR, not an official transcript. Recognition errors and layout loss are possible. Verify quotations, figures, and legal citations against the official PDF.
+
+--- TRANSCRIPT TEXT ---
+[Page 1]
+GNCIL 6,
+sf a
+SBSSZEEA
+cee ome: JUDICIAL COUNCIL OF CALIFORNIA
+ery en ied
+BY j
+aes
+1926
+455 Golden Gate Avenue November 17, 2016
+San Francisco, CA 94102-3688
+Tel 415.865.4200
+TDD 415-865-4272
+Fax 415-865-4205 Hon. Mark Leno
+wwwcourts.ca.gov Chair, Senate Budget and Fiscal Review Committee and
+| Chair, Joint Legislative Budget Committee
+HON, TANI G, CANTIL-SAKAUYE State Capitol, Room 5019
+Chief Justice of California Sacramento, California 95814
+Chair of the Judicial Council
+HON, DOUGLAS P. MILLER Hon. Shirley N. Weber
+Chair, Executive and Planning Committee Chair, Assembly Committee on Budget
+HON. DAVID M. RUBIN State Capitol, Room 6026
+Chair, Litigation Management Committee Sacramento, California 95814
+HON. KENNETH K. SO
+ae Tales Coordination and. Re: Status of the Phoenix Program (Trial Court Financial and Human
+iaison Committee
+Resources System), 2015
+HON. HARRY E. HULL, JR
+heen ees ad ope ori Dear Senator Leno and Assembly Member Weber:
+HON. MARSHA G. SLOUGH
+Ghai Tenors Connie The Judicial Council respectfully submits this report on the status of the
+HON: DAVIDM RUBIN Phoenix Program, as required by Government Code section 68511.8(a).
+Chair, Judicial Branch Budget Committee That section specifies that until project completion, the Judicial Council
+Hon. Marla’. Andémon shall provide an annual status report to the chairperson of the budget
+PEs Ben es Se committee in each house of the Legislature and to the chairperson of the
+fon. Richard Bloom : aa : ' a
+Hon, Stacy Boulwave Eurie Joint Legislative Budget Committee with regard to the California Court
+IE Kyle S. Brodit 8 e 2
+eee Case Management System (CCMS) and the Court Accounting and
+a is you Reporting System, which is now referred to as the Phoenix Financial
+on. Samuel K. Feng ‘ ‘ ‘
+Hon. James M. Hames System. (The final report on the CCMS project was issued in December
+ee enlist 2012 at the conclusion of the project. It can be found online at
+Mr. Pearick M. Kelly www.courts.ca.gov/7466.htm.)
+Hen. Dalila C. Lyons
+‘Ms. Donna D. Melby
+Se vas The Phoenix Program provides daily financial services to all 58 trial
+HoneiDeanT: Stent courts, and human resources capital management services to 11 trial
+iP 8
+ADVISORY MEMBERS courts. The program’s primary focus in 2015 was on continuing to
+Meme provide statewide comprehensive administrative infrastructure support.
+Mr. lake Chatters This report provides annual service metrics for the various fiscal and
+Mr. Richard D. Feldstein Pi PI
+Ms. Kimberly Flener human capital management areas, which specifically include Accounts
+Hon. Scott M, Gordon
+Hon. David E, Gunn
+MR. MARTIN HOSHINO
+Administrative Divector,
+Judicial Council
+
+[Page 2]
+Hon. Mark Leno
+
+Hon. Shirley N. Weber
+
+November 17, 2016
+
+Page 2
+
+Payable, General Ledger, Purchasing, Payroll, and Trust and Treasury Services.
+
+Within existing resources, implementation of the Phoenix Human Resources System (formerly
+referred to as the Courts Human Resources Information System (CHRIS)) was extended to one
+additional small court since the last report, bringing the total of courts on the system through
+December 2015 to 11. Because of budgetary constraints, deployment to the remaining 47 courts
+will not resume until additional resources are secured.
+
+If you have any questions, please contact Doug Kauffroath, Director, Judicial Council Branch
+Accounting and Procurement, at doug.kauffroath@jud.ca.gov or 916-263-2872.
+
+Sincerely,
+
+Martin Hoshino
+
+Administrative Director
+
+Judicial Council of California
+
+MH/DK/es
+
+Attachment available at www.courts.ca.gov/7466.htm.
+
+[Page 3]
+Hon. Mark Leno
+
+Hon. Shirley N. Weber
+
+November 17, 2016
+
+Page 3
+
+eG: Diane F. Boyer-Vine, Legislative Counsel
+Peggy Collins, Principal Consultant, Joint Legislative Budget Committee
+Daniel Alvarez, Secretary of the Senate
+E. Dotson Wilson, Chief Clerk of the Assembly
+Shaun Naidu, Policy Consultant, Office of Senate President pro Tempore Kevin de Leén
+Alf Brandt, Senior Counsel, Office of Assembly Speaker Anthony Rendon
+Anita Lee, Senior Fiscal and Policy Analyst, Legislative Analyst’s Office
+Tina McGee, Executive Secretary, Legislative Analyst’s Office
+Emma Jungwirth, Program Budget Analyst, Department of Finance
+Margie Estrada, Chief Counsel, Senate Judiciary Committee
+Julie Salley-Gray, Consultant, Senate Budget and Fiscal Review Committee
+Jolie Onodera, Consultant, Senate Appropriations Committee
+Matt Osterli, Consultant, Senate Republican Fiscal Office
+Mike Petersen, Consultant, Senate Republican Policy Office
+Alison Merrilees, Chief Counsel, Assembly Judiciary Committee
+Chuck Nicol, Principal Consultant, Assembly Appropriations Committee
+Marvin Deon, Consultant, Assembly Budget Committee
+Allan Cooper, Consultant, Assembly Republican Office of Policy & Budget
+Paul Dress, Consultant, Assembly Republican Office of Policy & Budget
+Cory T. Jasperson, Director, Governmental Affairs, Judicial Council
+Peter Allen, Director, Public Affairs, Judicial Council
+Laura Speed, Principal Manager, Governmental Affairs, Judicial Council
+Yvette Casillas-Sarcos, Administrative Coordinator, Governmental A ffairs, Judicial
+
+Council
+
+[Page 4]
+Zoncll of
+é a ©,
+2 hee AS Cc
+ase JUDICIAL COUNCIL OF CALIFORNIA
+55h eG) =
+Bs 3}
+Te
+1976
+455 Golden Gate Avenue Report Summary
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+TDD 415-865-4272
+Fax 415-665.4205 Report title: Status of the Phoenix Program, 2015
+SwWw.cOUrTS.ca.gov
+| Statutory citation: Senate Bill 1102 (Stats. 2004, ch. 227, § 60)
+HON. TANI G. CANTIL-SAKAUYE
+Chief Justice of Califormia ion: i
+eee Code section: Government Code section 6851 1.8(a)
+HON. DOUGLAS P. MILLER Date of report: October 2016
+Chair, Executive and Planning Committee
+HON, DAVID M. RUBIN The Judicial Council has submitted its annual status report to the
+‘Chath Eitgation Management Comrie ze Legislature, in accordance with Government Code section 68511.8, on
+HON. KENNETH K. $0 the Phoenix Program.
+Chair, Policy Coordination and
+Liaison Committee . 7 44 . . . woe
+This status report includes a description and discussion of major activities
+HON, HARRY E. HULL, JR undertaken in 2015 for the Phoenix Program, project accomplishments to
+Chair, Rules and Projects Committee 2 ¥
+date, and annual revenues and expenditures for these projects.
+HON. MARSHA G. SLOUGH
+hain, Technology Commitee The following summary of the report is provided under the requirements
+HON. DAVID M. RUBLN of Government Code section 9795,
+Chair, Judicial Branch Budget Committee
+ibs AGO Atterom The Phoenix Program’s primary focus in 2015 was on continuing to
+Hibs Epeoolag be rovide each trial court full comprehensive administrative support. This
+oats P | compre i PP
+Win Sia Babes report presents annual service metrics for the various fiscal and human
+Hon. Kile S. Bric ; i
+Hon, Daniel Bue capital management areas the program supports. These areas specificall
+ler P| 8 prog! PP: P iy
+= Uae te include Accounts Payable, General Ledger, Purchasing, Payroll, and
+Hon, James M, tee Trust and Treasury Services. The Phoenix Program provides daily
+Hon. Haxonah Beth lnckon fey os ‘
+Me Aida thane administrative support to all 58 trial courts.
+Mr Penick M. Kelly
+Hon. Dalila C. Lyons
+Ms. Donna Dd The full report can be accessed here: www.courts.ca.gov/7466.htm.
+Hon. Gary Nadler
+‘Ms. Debra Elaine Pole
+Hen Dear See A printed copy of the report may be obtained by calling Elaine Siega at
+ADVISORY MEMBERS 916-263-5561. ;
+Hon. Jeffrey B. Barton
+Hon. C. Todd Bottke
+Mr. Jae Chatters
+Mr. Richard D. Feldcetn
+Ms. Kisbely Fleer
+Hoon, Scot M. Gordon
+Hon, David E. Gunn
+MR, MARTIN HOSHINO
+Administrative Director,
+Judicial Council
+
+[Page 5]
+PAL Op Status of the
+HEE Kapa G ay Phoenix Program
+$ ae (Trial Court Financial and
+
+BENS H R
+
+wy: Za uman Resources System)
+
+EAN 4 |
+
+CAS IN ct 20150
+REPORT TO THE LEGISLATURE
+OCTOBER 2016
+Gags JUDICIAL COUNCIL
+SeZ9/ OF CALIFORNIA
+
+[Page 6]
+JUDICIAL COUNCIL OF CALIFORNIA
+Hon. Tani G. Cantil-Sakauye
+Chief Justice of California and
+Chair of the Judicial Council
+Mr. Martin Hoshino
+Administrative Director
+Judicial Council
+Mr. Mark Dusman
+Chief Administrative Officer, Acting
+ADMINISTRATIVE DIVISION
+BRANCH ACCOUNTING AND PROCUREMENT
+Mr. Doug Kauffroath
+Director and
+Primary Author of Report
+1
+
+[Page 7]
+Summary
+Government Code section 68511.8 requires the Judicial Council to report annually on the status
+of the California Court Case Management System (CCMS) and the Court Accounting and
+Reporting System (now referred to as the Phoenix Financial System). The statute specifically
+requires the report to include, but not be limited to, all of the following:
+1. Project accomplishments to date;
+2. Project activities underway;
+3. Proposed activities; and
+4. Annual revenues and expenditures to date in support of these projects, which shall
+include all costs for the Judicial Council of California and incremental court
+personnel, contracts, and hardware and software.
+This report is submitted consistent with that reporting requirement. As the Phoenix System also
+incorporates human resources services, the information provided on Phoenix covers both
+financial and human resources services. The final report on the CCMS project was issued in
+December 2012 at the conclusion of that project and can be found at
+www.courts.ca.gov/7466.him.
+Prior reports on the status of CCMS and Phoenix included background on each of the programs
+as well as descriptions of the vision, capabilities, and benefits of these systems. Those sections
+are omitted from this year’s report to avoid duplication, and to focus the current report on
+changes, updates, progress, and general status in 2015. For additional background information,
+all prior years’ reports are available at www.courts.ca.gow/7466.htm.
+Phoenix Program
+The Phoenix Program includes the support and deployment of an SAP (Systems, Applications
+and Products) Enterprise Resource Planning (ERP) system, as well as professional financial and
+human resources services for California’s 58 trial courts. This system is equivalent to the
+executive branch’s efforts to deploy an ERP system with FISCAL and the 21st Century
+(MyCalPAYS) Project. The Phoenix Financial System and the Phoenix Human Resources
+System—together referred to as the Phoenix System—replace systems and support previously
+provided to the courts by counties and private entities. This coordinated system provides end
+users with seamless interaction between the input and retrieval of financial information and
+support for human resources. The Judicial Council successfully deployed the financial system
+component of this new technology platform to all 58 courts between 2002 and 2009. In addition,
+I] of the 58 courts have implemented the fully integrated system by deploying the human
+resources system as well.
+2
+
+[Page 8]
+Phoenix Financial System
+The Phoenix Financial System enables the courts to produce a standardized set of monthly,
+quarterly, and annual financial statements that comply with existing statutes, rules, and
+regulations, prepared in accordance with generally accepted accounting principles. The Judicial
+Council has been providing professional accounting and business services to the trial courts
+using the Phoenix Financial System since 2002, with all 58 courts utilizing the services since
+July 2009. The Phoenix Financial System provides immediate access to data, enabling courts to
+make informed business decisions, thus improving day-to-day operations.
+This year, the Phoenix Program primarily focused on continuing to provide each trial court full
+comprehensive administrative support. The Phoenix Program is organized by areas of service
+provided to the courts, namely a Shared Services Center and a Center of Excellence.
+The Shared Services Center comprises six units that support a diverse range of services including
+a centralized treasury system, accounting and financial services, trust accounting services, and
+human capital management services. These units are the central points of contact for trial courts
+using the Phoenix System.
+The four financial services units perform collaboratively in support of the courts on the Phoenix
+Financial System. In the recent fiscal year, these units achieved the following:
+Accounts Payable Unit:
+© Posted 481,000 payments;
+e Issued 184,000 operations and trust checks;
+e Issued 244,000 jury checks;
+e Issued 44,000 electronic payments;
+e Issued approximately $2.37 billion of accounts payable; and
+e Issued 4,500 IRS Tax Forms 1099-MISC to court vendors for tax year 2014,
+General Ledger Unit:
+e Reconciled approximately 232 bank accounts monthly;
+* Prepared/assisted in preparation of year-end financial reports for all 58 courts;
+e Provided training on accounting and/or the Phoenix System to courts:
+e Assisted 58 courts with creating/reviewing/loading budgets into the Phoenix System;
+¢ Monitored over 90 General, Special Revenue, Grant, Capital Project, and F iduciary
+Funds;
+¢ Monitored over 100 general ledger accounts for all 58 courts;
+e Parked and posted over 15,500 journal entries;
+3
+
+[Page 9]
+e Assisted courts with completion of year-end close/open and preparation of year-end
+reports;
+e Performed 9 court visits to assist with reconciliations and staff training;
+e Assisted 58 courts with completion of 1% fund balance calculations;
+e Assisted 58 courts with completion of Schedule | reports; and
+e Assisted courts with grant reconciliations and preparation of invoices for reimbursement.
+Phoenix Purchasing Support Services Unit:
+e Processed 10,869 purchase orders (PO) with a value of $360,979,250 for all trial courts
+using the Phoenix System;
+e Reviewed and released 968 purchase orders in the Phoenix System;
+© Created 577 purchase orders, valued at $10,559,274, for 22 courts participating in the
+Virtual Buyer Program;
+e Maintained over 68,000 Vendor Master Data Records;
+¢ Processed an average of 199 Vendor Master Data Records (new and changes) weekly;
+e Processed 157 vendor garnishments; and
+e Managed 630 surplus material postings.
+Trust and Treasury Services Unit:
+e Reconciled and processed 47,792 deposits totaling $190 million;
+¢ Processed 1,013 electronic funds transfers (EFTs), totaling $935 million, through Bank of
+America online;
+e Reviewed and reconciled 58 Daily Cash Reports providing cash balances for all 243
+Bank of America bank accounts, including 200 zero-balance sweep accounts;
+¢ Reviewed 55,228 trust disbursements entered by court staff totaling $136 million;
+° Processed 2,907 trust disbursements and transfers totaling $7.3 million;
+e Calculated interest on 610 court case trust account disbursements; and
+e Performed monthly interest allocations for all trust and distribution Bank of America
+bank accounts.
+The Shared Services Center provides centralized administrative services to the trial courts on the
+Phoenix System and promotes best practices and operational consistency statewide. The center
+provides this diverse range of financial and human capital management services on a daily basis.
+4
+
+[Page 10]
+Accomplishments to Date’
+The accomplishments of each system are detailed below.
+Table 1: Phoenix Financial System
+The Administrative Office of the Courts (AOC) [now the Judicial Council] surveyed Early
+trial courts to determine interest in a statewide trial court financial system. 2001
+The AOC launched the implementation of the Phoenix Financial System (then known | Dec 2002
+as the Court Accounting and Reporting System). The Superior Court of Stanislaus
+County became the first court to use the new system.
+A five-year statewide rollout schedule was released, detailing the trial courts in line Feb/Mar
+for transition to the Phoenix Financial System from fiscal year (FY) 2003-2004 2003
+through FY 2008-2009.
+Six trial courts were added to the system: the Superior Courts of Lake, Madera, FY 2003-
+Placer, San Luis Obispo, Siskiyou, and Tulare Counties. 2004
+The Phoenix Financial System was installed at 10 trial courts: the Superior Courts of | FY 2004—
+Alameda, Calaveras, Contra Costa, Kings, Merced, Modoc, San Benito, San 2005
+Bernardino, Tehama, and Yolo Counties—bringing to 17 the number of courts on the
+statewide system.
+The position of assistant director of the Office of Trial Court Financial Services, in the July 2004
+AOC Finance Division, was established to oversee the Phoenix Financial System on
+the courts’ behalf. This position was filled in November 2004.
+The system was implemented in an additional 14 courts—the Superior Courts of FY 2005-—
+Colusa, El Dorado, Fresno, Humboldt, Kern, Marin, Napa, Plumas, San Joaquin, 2006
+Santa Cruz, Solano, Sonoma, Trinity, and Ventura Counties—bringing to 31 the
+number of courts on the statewide system.
+The Phoenix Financial System product was migrated to the newest version of MySAP Apr 2005
+(4.7c) for the statewide financial system, adding new functionality and reporting
+capabilities for use by the trial courts.
+Quarterly Phoenix Financial System user group meetings were held to enable the 2005
+courts to network with the AOC, to improve the level of services received from the
+accounting processing center, to serve as a forum to raise concerns regarding the
+functionality of the statewide system, and to help build professional relationships with
+the newly formed Office of Trial Court Financial Services.
+' Only the 2014-2015 entries in each of the following charts are new; all entries for prior-year accomplishments are
+carried over unchanged from prior reports.
+5
+
+[Page 11]
+A comprehensive governance structure for the Phoenix Financial System was Apr 2005
+established, encompassing a steering committee composed of AOC Finance, Human
+
+Resources, and Information Services divisions and the three regional administrative
+
+directors.
+
+The function of the Treasury Services unit was expanded to include trust accounting May 2005
+services, cash management, and banking services.
+
+A contractor was selected as a result of an RFP to study the court trust accounting June 2005
+processes, analyze court business requirements, and identify processing gaps between
+
+MySAP and the Phoenix Financial System environment to assess the latter’s readiness
+
+to include the trust accounting business processes within the statewide system.
+
+A study was conducted of the trial court cashiering processes to determine the impact | July 2005
+of pending and subsequently chaptered legislation affecting the collection of civil
+
+assessment and uniform civil filing fees (Assem. Bill 139, Stats. 2005, ch. 74; Assem.
+
+Bill 145, Stats. 2005, ch. 75).
+
+The Business Process Management section in the Finance Division was established to | Dec 2005
+provide planning and leadership for the Phoenix Financial System and to develop a
+
+strategic direction for the system and its future use by the courts.
+
+Based on a study of business requirements and a functional gap analysis beginning in | June 2006
+June 2005, the 12-member trial court working group and the AOC resolved to develop
+
+a new civil and criminal bail trust processing computer application for statewide
+
+implementation within SAP’s Public Sector Collections and Disbursement module.
+
+This new trust system application will be fully integrated with the Phoenix Financial
+
+System, which is also a SAP application. The development of this trust processing and
+
+accounting module is under way.
+
+The Phoenix Financial System was implemented in an additional 13 courts—the FY 2006-
+Superior Courts of Alpine, Amador, Glenn, Imperial, Inyo, Lassen, Mariposa, Mono, 2007
+Riverside, Sacramento, San Francisco, Shasta, and Sierra Counties—bringing to 44
+
+the number of courts on the statewide system.
+
+The project was renamed from Court Accounting and Reporting System to Phoenix July 2006
+Financial System, a component of the Phoenix Program that incorporates the Phoenix
+
+Financial System and the Phoenix Human Resources System.
+
+The SAP technical infrastructure was expanded to support higher system availability Dec 2006
+for users and the statewide implementation of the remaining courts. The new
+
+infrastructure also complies with higher security standards established by the AOC.
+The Phoenix Financial System was implemented in five additional courts—the July 2007
+Superior Courts of Butte, Monterey, San Diego, San Mateo, and Santa Barbara
+Counties—bringing to 49 the number of courts on the statewide system since its
+inception.
+
+6
+
+[Page 12]
+The services provided to the courts by Phoenix Financial Services increased FY 2007-
+significantly as more courts were added to the system. The Accounts Payable Unit 2008
+processed approximately 20,000 jury checks per month and printed and issued 20,000
+operations checks per month on behalf of the trial courts to pay their bills. The
+General Ledger and Reports Unit balanced 147 trial court bank accounts per month,
+and the Trust Services Unit tracked $500 million in trust monies for the trial courts
+annually. These numbers reflect the support provided to 49 trial courts on the Phoenix
+Financial System during that period.
+The AOC participated in an RFP process for a system upgrade (both financial and Jan 2008
+human resources), beginning in July 2008 with a 12-month preparation and testing
+period before implementation. The upgrade ensures the continuance of technical
+support of the system software and provides added system functionality such as
+enhanced statewide reporting and other features.
+The Phoenix Financial System was deployed to the Superior Courts of Del Norte and Jan 2008
+Mendocino Counties.
+The Phoenix Financial System was deployed to the Superior Courts of Nevada, Sutter, Apr 2008
+Tuolumne, and Yuba Counties.
+The Phoenix Financial System was live in all 58 courts, with deployment to the July 2008
+Superior Courts of Los Angeles, Orange, and Santa Clara Counties. In the 58th and
+final court, the Superior Court of Los Angeles County, implementation is occurring in
+phases because of the size and complexity of the court.
+The AOC received additional resources for the Phoenix Program through the budget July 2008
+change proposal process to assist with the development and deployment of the project.
+As a result of the RFP process in January 2008, contract services were obtained to July 2008
+assist with a system functionality assessment in preparation for the second phase of
+the project specific to a system software upgrade and its redeployment. EPI-USE
+America, Inc. was selected to assist in the final deployment of the Phoenix Financial
+System to the Superior Court of Los Angeles County and implementation of the
+Phoenix Human Resources System to the 52 remaining trial courts. That company will
+also perform the planned Phoenix Financial System SAP upgrade and redeployment to
+all 58 courts.
+Statistics indicated a significant increase in services provided to the 58 courts on the Oct 2008
+Phoenix Financial System, The Accounts Payable Unit processed approximately
+231,000 jury checks per month and also printed and issued 175,000 operation checks
+per month on behalf of the trial courts to pay their bills. The General Ledger and
+Reports Unit balanced 228 trial court bank accounts per month, and the Trust Services
+Unit tracked more than $1 billion in trust monies for the trial courts annually.
+Statewide regional forums were held in an effort to ensure that the vision, goals, and Oct 2008
+objectives of the Phoenix Program were conveyed to stakeholders, affording them the
+opportunity to provide essential input for various aspects of the project.
+7
+
+[Page 13]
+The project’s Blueprint Phase was completed in preparation for the SAP software Mar 2009
+upgrade from version 4.7 to 6.0 in collaboration with court staff.
+The testing and development for the planned statewide software upgrade was Apr 2009
+completed.
+The Phoenix Financial System software upgrade was successfully launched. The July 2009
+financial component of the Phoenix System was upgraded, migrating from SAP
+version 4.7 to 6.0. This statewide effort encompassed many months of planning and
+collaboration between Phoenix Program staff and court subject matter experts and
+users, as well as lengthy software testing and development and included new
+functionality.
+The Superior Court of Los Angeles County’s phased implementation on the Phoenix July 2009
+Financial System neared completion—a significant milestone that marked the final
+deployment of this component statewide. The size and complexity of this court
+presented challenges overcome through the successful partnering of AOC and superior
+court staff. Plans are currently being developed to complete this effort in 2010.
+The Procurement Program was initiated in the courts. The Procurement Program Aug 2009
+provides the courts with the option to elect a specific scenario to review and approve
+their internal purchase orders using the Phoenix Financial System, ensuring that there
+are checks and balances in place to meet the requirements of the Trial Court Financial
+Policies and Procedures Manual.
+Preparation began for the launch of SECUDE, security software designed to protect Feb 2010
+the data transmitted between the Phoenix System and SAP environments using a
+single sign-on configuration. This software will be installed on all finance and human
+resources users’ desktops in each court.
+The Bank Account Consolidation project was launched with the goal of seamlessly Feb 2010
+consolidating the structure of AOC-administered bank accounts, creating cost savings
+opportunities for the courts, and simplifying the overall cash management process.
+The collective cost savings is estimated at $600,000 per year. The phased
+implementation is planned to take place over seven months.
+The Phoenix Program’s flexible reporting project was launched to enhance the Mar 2010
+Phoenix System’s reporting solution to offer faster, more user-friendly, and more
+flexible online analytical functionality. Court staff benefit by faster data retrieval and
+an enhanced user interface.
+The deployment of Solution Manager to the Phoenix production landscape was a Apr 2010
+continuous-improvement initiative designed to increase effective support for the
+courts, the AOC, and the underlying information technology infrastructure. The
+initiative centralizes the handling of court-reported systems issues and allows for
+quick resolution and tracking. It supports a repository of project and maintenance
+documentation organized by business process, and it allows for systems monitoring
+for the application and its related infrastructure and hardware.
+8
+
+[Page 14]
+Efforts to finalize an encryption solution for a single sign-on for the courts were July 2010
+completed. SECUDE was successfully deployed to all 58 courts.
+
+The first phase of the Bank Account Consolidation project was successfully concluded | Aug 2010
+in all 58 courts as a cost-saving measure to reduce banking fees on AOC-administered
+
+bank accounts.
+
+The Phoenix team worked with the Superior Court of Los Angeles County to modify Sept—Dec
+the 2009 version of the data upload process for their general ledger accounts on the 2010
+Phoenix System. The new process allows the court to load detailed information from
+
+its legacy system (eCAPS) into the Phoenix System, providing a complete picture of
+
+the court’s financial activity. The Los Angeles court remains on its county system for
+
+certain other functions, including procurement and financial investment.
+
+Efforts for the update and revision of the current Trial Court Financial Policies and Dec 2010
+Procedures Manual began with a late-2011 anticipated release date for the 8th edition.
+
+New functionality for a Uniform Civil Fee System (UCFS) and Phoenix System Feb 2011
+interface was developed resulting in the automation of the daily bank balance and
+
+capital bank balance reports for each trial court. This interface is used by Treasury
+
+Services to determine trial court bank balances to verify that a court has a cash
+
+balance sufficient to cover the distribution of fees, and also generates reports for the
+
+State Controller’s Office and various entities that receive the distributed funds.
+
+‘The Phoenix System was reconfigured to enable it to capture court interpreter-specific | May 2011
+data including language spoken, case type, and type of proceeding as well as
+
+associated interpreter costs, including mileage and per diem rates, to enhance the
+
+courts’ ability to manage resources and better plan for accommodating local language
+
+trends. The Court Interpreter Data Collection program is being offered to the courts as
+
+an optional system feature.
+
+The AOC is developing interfaces between the Phoenix System and the California June 2011
+Court Case Management System (CCMS). The goal is to gain the ability to extract
+
+financial data from CCMS and load it directly into the Phoenix Accounting Module
+
+for accounting and reporting purposes.
+
+Pursuant to Senate Bill 78 and Public Contract Code section 19209 (Mandatory June 2011
+Reporting of Judicial Branch Contracting Information), the Phoenix Financial System
+has been modified to capture information regarding all trial court vendors or
+contractors receiving payments. This technical solution will provide the AOC with the
+ability to generate reports semiannually as mandated by statute.
+
+9
+
+[Page 15]
+In compliance with GASB Statement 54, Fund Balance Reporting and Governmental | July 2011
+Fund Type Definitions, the Judicial Council updated the fund balance policy at the
+October 2010 business meeting and directed that fund balances be reported using the
+five distinct classifications of Nonspendable, Restricted, Committed, Assigned, and
+Unassigned. The Phoenix System was configured to accommodate the council’s
+directive, establishing five GASB General Ledger categories for reporting year-end
+reserve amounts.
+New project codes were established in the Phoenix System to help courts that want to | Nov 2011
+track their expenses related to initiatives including Traffic Amnesty, the Criminal
+Justice Realignment Act, and Judicial Branch Contract Law for both one-time and
+ongoing costs.
+All Phoenix environments both in the AOC Development and California Courts Nov 2011
+Technology Center (CCTC) Data Centers were successfully upgraded to the latest
+version of SAP software (EHP 5).
+The complete Disaster Recovery Technical Recovery Plan including network, vendor, | Nov 2011
+and bank interfaces; security; and Phoenix Production data and system recovery was
+successfully executed.
+Completed product acceptance testing of the payment and disbursement interface with | Mar 2012
+CCMS V4. This interface automates the recording of deposit information and requests
+for trust money disbursement, which will reduce trial court staff time in recording this
+information in the Phoenix System.
+The Server Decommission and Consolidation project will remove several servers from | Mar 2012
+the Phoenix environment by both consolidating functionality from multiple boxes to
+fewer boxes, and through an advance virtualization strategy. Projected savings for
+both hardware one-time expenses and ongoing costs will be realized once the project
+is complete.
+Phase II of the Bank Account Consolidation project was launched. Historically, the Mar 2012
+trial courts maintained separate bank accounts with Bank of America. Leveraging
+functionality in the Phoenix System to keep funds separated, all courts can now be
+part of a single BOA account. This transition results in significant banking fee savings
+for the trial courts. The conversion of operations bank accounts has already occurred.
+This phase II project is to consolidate trust and distribution accounts. The current
+schedule has all courts converted to this new structure by the end of July 2012.
+Assistance was provided to the Superior Court of Alpine County with its effort to Mar 2012
+assume administrative functions previously provided by a private certified public
+accounting firm. Processes are now in place at the court and within Phoenix to fully
+manage budgetary and financial transactions, employee timekeeping and payroll, and
+all associated compliance reporting.
+10
+
+[Page 16]
+Phoenix Business Warehouse Reporting was delivered. New summary financial Apr 2012
+reporting was developed for court users and management to help meet new fund
+balance reporting requirements. Annual year-end training was announced and offered
+to court users. The invitations for training were met with great response, and
+additional sessions were added to satisfy demand.
+Twenty-seven courts have deployed the new Bank Account Consolidation Phase II May 2012
+structure and according to the current schedule, the 15 remaining courts with trust
+and/or distribution accounts will be converted to this new structure by the end of July
+2012.
+As of July 2, all courts were live on the new Bank Account Consolidation Phase II July 2012
+structure. This transition results in significant banking fee savings for the trial courts.
+The Storage Area Network (SAN) Conversion from Platinum to Nickel and July 2012
+Decommission of Expired Non-Production Servers projects were launched. Phoenix
+realized CCTC hosting expense savings as the result of two technical cost-saving
+initiatives. First, Phoenix spearheaded the prototype for SAN conversion of all
+nonproduction environments from the more expensive Platinum SAN to Nickel. This
+program produces savings without impacting any of the courts’ production
+environments. The second initiative evaluated current nonproduction environments
+and proposed both consolidation and decommission impacting four Phoenix
+nonproduction servers providing ongoing savings and a reduction of capital asset
+expenses.
+The Bulk Mailing Software Program was implemented. This is a bulk mailing Aug 2012
+software program that takes print jobs from the Phoenix System and presorts them by
+zip code. This new software and sorting process results in a reduction in postage from
+$0.45 to $0.38 per item. In the four-month period from April to August 2012, Phoenix
+processed approximately 104,000 pieces of mail using this software and saved the
+courts nearly $7,300. There are plans to incorporate additional mail items from
+Phoenix over the next couple of months, increasing the presorted mail from about
+20,800 pieces to about 37,300 pieces monthly.
+11
+
+[Page 17]
+The accounts payable module in the Phoenix System was configured to leverage an Sept 2012
+automated payment service offered by Bank of America (BOA). This payment service
+allows vendors to be paid via BOA’s electronic payment network via commercial
+credit card or Automated Clearing House (ACH) instead of more costly paper check
+issuance. As a benefit of the Comprehensive Payment Solution program, BOA will
+share a portion of the credit card association fee proceeds with the courts in the form
+of a rebate. Once the program is fully operational, the total rebate value across all
+courts has been estimated at $700,000. With recent assistance from the Kern, Orange,
+and Riverside superior courts, payments were successfully completed to pilot vendors.
+The vendor enrollment campaign has begun on a larger scale and the plan is to begin
+using the ePayables product to make payments to additional vendors over the next
+several weeks.
+The Phoenix Grant funds structure was consolidated reducing over 50 individual grant | Sept 2012
+funds (38 of which are active) to 5 grant funds (AOC, Federal, State, Local, Private).
+This streamlines processing and reporting on grant-related transactions for court and
+AOC users of the Phoenix System.
+The Phoenix Program was recently awarded SAP’s Customer Center of Expertise Sept 2012
+(COE) Primary certificate. This was the result of a successful certification audit
+conducted by SAP, assuring that all obligatory functions performed by the program’s
+COE met or exceeded industry standards.
+The Phoenix System was configured to allow for mail time on checks processed, Nov 2012
+providing the courts the ability to take advantage of discounts offered by vendors for
+timely payment.
+Orange Superior Court Bulk Purchase Order Interface project, successfully Nov 2012
+implemented for the court, enables the automated submittal of bulk purchase order
+data from its local CMS system for posting to the Phoenix Financial application.
+The Phoenix 2012 Disaster Recovery exercise was completed successfully and Dec 2012
+encompassed a full system recovery.
+Migration of 35+ Phoenix System interfaces to Axway FTP Services: Efforts began to | Jan 2013
+migrate all current Phoenix System interfaces to an upgraded file transfer service for
+all participating courts and vendor providers.
+Migration of all Phoenix back-end systems to Linux: The proof of concept for the Jan 2013
+migration from Solaris to Linux operating systems in the development environment is
+complete. Planning for implementation in all of the CCTC environments is under way.
+‘This two-phase project platform transition will save the Phoenix Program in one-time
+and ongoing expenses with no impacts to performance or operations and maintenance.
+Judicial Branch Contracting Law (JBCL) Report: Per Senate Bill 78, the Legislature Jan 2013
+requires the biannual submission of the JBCL report. The JBCL report contains all
+payments and contracts from the 58 trial courts for the reporting period of June 2012
+through December 2012. For the first time, this very large and comprehensive report
+12
+
+[Page 18]
+was generated by the Phoenix System, freeing the courts from the responsibility of
+
+individually preparing and submitting separate financial reports.
+
+Replacement of Phoenix Encryption Services: Phoenix uses encryption services to Mar 2013
+
+encrypt data from the courts’ desktops to the CCTC to ensure that sensitive data is
+
+protected. This replacement would have been necessary under any circumstance
+
+because the existing encryption tool for Phoenix would no longer have had support
+
+after November 2013. The technical team completed evaluation and selection of a new
+
+encryption service and began initial implementation in the development environments.
+
+The project began CCTC implementation in the spring 2013 quarter with court
+
+desktop changes beginning in the March 2013 time frame.
+
+Worked with Superior Court of Alameda County staff to transition an interest-bearing | Apr 2013
+trust to Phoenix. Court began depositing to and disbursing from the interest-bearing
+
+trust through the Phoenix System on April 5, 2013.
+
+Worked with Superior Court of Riverside County staff to provide accounting for an Apr 2013
+interface that brought over the court’s bail trust so the court could begin depositing to
+
+and disbursing from the bail trust through the Phoenix System.
+
+The new encryption tool, Netweaver Single Sign-on, was implemented. This July 2013
+implementation was complex as it required customization to the Phoenix System’s
+
+current infrastructure and required updates to the desktops of the end users.
+
+A new Business Warehouse report has been created in the Procurement Module Aug 2013
+named the Multi-Year Contract Report. This report differentiates between contracts
+
+for a single fiscal year and contracts that cross over multiple fiscal years. Its purpose is
+
+to assist the courts in tracking contract activity for blanket and contract purchase
+
+orders by pulling information from data fields used in the JBCL report and other
+
+relevant fields in the system.
+
+The final phase of the Comprehensive Payment Solution campaign was concluded. Aug 2013
+The Paymode and e-Payables payment processing programs were implemented and
+
+began to generate associated quarterly rebates for the trial courts.
+
+Phoenix System Audit: All requested data and documentation has been forwarded to Aug 2013
+the Bureau of State Audits as requested and is currently under review. The focus of
+the audit is to ensure that the Phoenix System possesses the proper level of checks and
+
+balances for all processes.
+
+Staff implemented several system changes to the Phoenix System Purchase Order Sept 2013
+functionality to streamline Judicial Branch Contract Law reporting.
+The Trial Court Administrative Services Office, in collaboration with the Information Sept 2013
+Technology Services Office, has created case management systems (CMS) integration
+standards which describe how CMSs should interface with the Phoenix Financial
+System. These standards are being distributed to courts for use in the development of
+their technology vendor contracts.
+
+13
+
+[Page 19]
+The Trial Court Administrative Services Office and the Information Technology Sept 2013
+Services Office worked with the Bureau of State Audits as they audited Phoenix
+
+System security and controls. A significant portion of this effort is to develop a
+
+business and technical solution to allow the BSA auditors access to all data in the
+
+Phoenix System. The teams successfully implemented a judicial branch licensed tool
+
+that connects ACL Audit Software (used by BSA, as well as the AOC Internal Audit
+
+Services Office) to the Phoenix SAP database to assist the auditors with the extraction
+
+of the data necessary to complete their review by December 2013.
+
+The Trial Court Administrative Services Office and the Information Technology Oct 2013
+Services Office are working on the migration of all Phoenix back-end systems to
+
+Linux. As part of the cost-saving effort and hardware upgrade, Phoenix is moving
+
+from a Solaris/Sparc to a Linux/x86 platform. The Proof of Concept (POC) for the
+
+migration from Solaris/Sparc to Linux/x86 in the Sandbox and Development
+
+environment is complete. Planning for implementation for all Phoenix CCTC
+
+environments is underway. This two-phase platform transition will save the Phoenix
+
+Program one-time and ongoing expenses, with no impacts on performance, operations
+
+or maintenance. This project is expected to go live in the first half of 2014.
+
+The technical development effort for the new Superior Court of Riverside County trust | Oct 2013
+account interfaces is complete. The court is currently completing file modifications
+
+and will go live once the development is finalized. The interfaces are in the production
+
+stage.
+
+Reporting of Contract and Payment Data: The Phoenix Purchasing Support Unit June 2014
+provided training and one-on-one support to the superior courts in preparing the
+
+contract data portion of the required Judicial Branch Contracting Law semiannual
+
+report to the Legislature for the period January 1—June 30, 2014. This report is based
+on data generated from the Phoenix Financial System.
+
+14
+
+[Page 20]
+Budget Period: TCAS implemented a new “Budget Period” feature to meet the July 2015
+
+requirement of tracking the year of encumbrance for Trial Court procurement. As of
+
+July 2015, this feature allows for the entry of an initial year on every contract, so that
+
+budget to actual reporting is possible for the new three-year encumbrance period for
+
+Trial Court contracts. At the end of the third year of encumbrance for a contract, the
+
+remaining encumbrance is returned to the Fund Balance and is subject to the 1% Fund
+
+Balance cap calculation.
+
+System Upgrade: In December 2015, TCAS completed a statewide “upgrade” of the Dec 2015
+
+Phoenix SAP. This was a significant, six months-long effort that was successfully
+
+accomplished with literally no issues. The upgrade was mostly technical in nature, to
+
+the most current “Enhancement Pack” (EhP7), offered by SAP. The Phoenix SAP
+
+system is now positioned to support the most current user experience functionality
+
+offered by SAP. This user experience functionality is being investigated for rollout to
+
+all 58 courts in the coming years.
+
+Case Management Integration: The first pilot of a standard Case Management Dec 2015
+
+Integration was deployed to the Superior Court of Orange County. Orange has
+
+implemented the Tyler Odyssey Case Management System for Juvenile and Family
+
+Court services, and deposit and disbursement details are interfaced with the Phoenix
+
+Public Sector Collections and Disbursement (PSCD) module for tracking trust fund
+
+balances at the case and business partner level for calculation of interest and
+
+reconciliation with the bank.
+Phoenix Human Resources System
+The Phoenix Human Resources System provides a comprehensive information system
+infrastructure that supports trial court human resources management and payroll needs. Designed
+for integration with the Phoenix Financial System and first deployed in July 2006, the system
+offers standardized technology for human resources administration and payroll processin Bs
+provides consistent reporting, ensures compliance with state and federal labor laws, collects data
+at the source, provides central processing, and provides manager and employee self-service
+functions to the courts.
+The human resources/payroll services component of the Shared Services Center comprises two
+units that provide HR structure, personnel administration, organizational management, benefits,
+time management, payroll, and employee and manager self-service.
+The HR Payroll Services Unit and the Payroll Financial Services Unit work collaboratively in
+support of the courts on the Phoenix Human Resources System, as well as those utilizing other
+payroll service providers.
+
+15
+
+[Page 21]
+This recent fiscal year, the Payroll Financial Services Unit:
+¢ Reconciled payroll and third party remittance postings for 11 courts weekly (courts using
+the Phoenix HR system);
+* Assisted with payroll file postings and reconciliations for 47 courts daily (courts not yet
+converted to the Phoenix HR system);
+e Reconciled payroll benefit liabilities and expenditures for 36 courts monthly;
+¢ Validated 160 system changes;
+e Conducted 28 continuous and advanced training workshops;
+e Received and responded to approximately 21,600 court payroll and tax inquiries:
+° Printed and distributed 36,000 checks and remuneration statements (¢.g., employee
+payments);
+e Prepared 408 benefit reconciliations for 11 courts in the 2015 calendar year;
+e Prepared 100 payroll quarterly tax filings and corrections for 12 courts in the 2015
+calendar year;
+e Reconciled 52,000 employee tax records for 11 courts in the 2015 calendar year; and
+e Printed and mailed 3,712 Wage and Tax Statements (W-2s) for 11 HR courts in the 2015
+calendar year.
+Although only 11 courts currently utilize the Phoenix HR System, all 58 courts receive
+assistance with the financial aspects of payroll matters through these Shared Services Center
+units.
+HR Payroll Services Unit (in support of the 11 courts currently on the payroll system):
+e Reviewed 447 tested system changes;
+e Created 2 new quick references, 34 work instructions, and 20 internal quick references;
+¢ Updated the Court Reference Manuals for all 11 courts and created new ones where
+needed;
+e Provided 292 main payrolls and 385 off-cycle payrolls for the 11 HR courts;
+e Processed 110,575 Direct Deposit Checks;
+e Responded to approximately 10,250 inquiries from a combination of e-mails and
+phone calls;
+e Processed payroll for 189 assigned judges; and
+e Processed 1,836 Organizational Action Requests for 11 HR courts.
+16
+
+[Page 22]
+Table 2: Phoenix Human Resources System?
+A steering committee formed by the AOC voted to support the Court Human Nov 2004
+Resources and Information System (CHRIS) project and defined the project scope.
+CHRIS was renamed as the Phoenix Human Resources System, which joined the June 2006
+Phoenix Financial System as part of an integrated system designed to serve the
+financial, human resources, and payroll needs of the trial courts.
+First installed in the Superior Court of Sacramento County, the Phoenix Human June 2006
+Resources System enabled electronic management of personnel administration,
+organizational management, payroll, time management, benefits administration,
+training and event tracking, and compensation administration.
+Five additional courts—the Superior Courts of Lake, Riverside, Santa Cruz, Siskiyou, Jan 2007
+and Stanislaus Counties—went live on the Phoenix HR System.
+Further deployment of the Phoenix Human Resources System was temporarily halted July 2008
+pending an upgrade of the system to be conducted during FY 2008-2009 and until
+additional resources are provided for this component of the project.
+Scheduled to begin after the planned upgrade to the SAP system in 2009, the Jan 2009
+deployment of the Phoenix Human Resources System to the remaining 52 courts will
+include additional modules such as recruitment, performance management, personnel
+cost planning, and e-learning.
+The project’s Blueprint Phase was completed in preparation for the SAP software Mar 2009
+upgrade from version 4.7 to 6.0 in collaboration with court staff.
+The testing and development for the planned statewide software upgrade was Apr 2009
+completed.
+The Phoenix System software was successfully upgraded in the six courts using the May 2009
+Phoenix Human Resources System, migrating from SAP version 4.7 to 6.0.
+Preparation for the statewide deployment of the Phoenix Human Resources System July 2009
+continues. The Global Blueprint phase determines the manner in which the payroll
+system will be designed and implemented in each of the remaining 51 courts based on
+the system requirements gathered as part of the extensive planning process. The recent
+budget reductions have had a significant impact on this critical step, but rather than
+ceasing the effort completely the Phoenix Program has slowed momentum and
+extended project completion to future fiscal years, contingent on the availability of
+resources,
+? Entries for prior-year accomplishments are carried over unchanged from prior reports.
+a4
+
+[Page 23]
+The Phoenix Human Resources System was initiated in the Superior Court of San Aug 2009
+Bernardino County. The AOC was approached by the court regarding implementation
+
+of the payroll system after receiving notification from San Bernardino County that it
+
+would no longer provide the court with payroll services for approximately 1,200
+
+employees. Implementation efforts began in August, and the Trial Court
+
+Administrative Services Division anticipates payroll activities to begin in June 2010.
+
+The Phoenix Maintenance and Operations Stabilization project was launched. The Dec 2009
+staff of the Phoenix Program collaborated with the six courts already on the system to
+
+carry out the redesign of specific technical elements of existing payroll, benefits, and
+
+time management functions to ensure the creation of a more stable Human Capital
+
+Management (HCM) system with the goal of enhanced flexibility and automation
+
+statewide.
+
+Refinement of the SAP database, comprising information about trial court bargaining Jan 2010
+contracts and other similar data, continues. Staff will develop additional reports that
+
+can be extracted from the database as management tools.
+
+The Phoenix Steering Committee reached consensus on a number of guidelines for Jan 2010
+best practices that have an impact on financial and payroll matters. The finalized best
+
+practices were shared with the trial courts over the next few months.
+
+The Phoenix HR System pilot for implementation of the HR system continued in the Feb 2010
+Superior Court of San Bernardino County. Program staff continued to configure the
+
+system according to the business rules necessary to support the day-to-day operations
+
+in the court. The system configuration is 50 percent complete.
+
+The Phoenix Program launched an initiative to further assist the courts in the area of Mar 2010
+benefits administration. An online benefits enrollment function will be added to the
+
+Phoenix Employee Self-Service (ESS) portal to assist court HR staff in administering
+
+qualified life and work events in compliance with federal regulations.
+
+The AOC completed redesign of specific technical elements of existing payroll, Mar 2010
+benefits, and time management functions, with the goal of enhanced flexibility and
+
+automation in the Phoenix HR System.
+
+Preparation and testing for the implementation of the Phoenix HR System in the May 2010
+Superior Court of San Bernardino County were successfully completed.
+
+The Phoenix Program’s Education Support Unit completed the Personnel June 2010
+Administration for Administrators and HR Analysts training for the Superior Court of
+
+San Bernardino County in anticipation of their Phoenix HR System launch. Additional
+training sessions on the payroll attributes of the system were conducted for 1,100
+court staff through August 2010.
+Parallel testing was successfully completed in the Superior Court of San Bernardino June 2010
+County. The Phoenix System and the court’s legacy system were tested within the
+same time frame using the same data to ensure that no discrepancies existed in any of
+the payroll configurations.
+
+18
+
+[Page 24]
+The Phoenix Program implemented a number of improvements within the SAP July 2010
+application for the Phoenix System, reconfiguring the HR component by incorporating
+
+the redesign of specific technical elements with the goal of enhancing flexibility and
+
+automation uniformly among the courts on the system.
+
+Before the launch of the Phoenix HR System, Superior Court of San Bernardino July 2010
+County system users engaged in user acceptance testing to determine that the system
+
+meets all mutually agreed upon requirements. This testing was successfully
+
+completed.
+
+Phoenix Program staff collaboratively worked with court staff to successfully and Aug 2010
+seamlessly implement the Phoenix HR System in the Superior Court of San
+
+Bernardino County. A total of seven courts benefit from a fully integrated financial
+
+and human resources management system. The configuration utilized for the
+
+implementation at San Bernardino will serve as a blueprint for any future deployments
+
+made to the courts.
+
+The AOC previously manually logged directly into the CalPERS ACES system to Oct 2011
+upload and otherwise send data directly for payroll reporting. The ACES system has
+
+been decommissioned. A set of myCalPERS interfaces will automate data transfer
+
+between the Phoenix System and the new myCalPERS system. All technical
+
+automation components were deployed November 2011 along with retirement file
+
+extraction for four (4) Phoenix payroll courts.
+
+The deployment of the Phoenix HR System to the Superior Court of San Bernardino Oct 2011
+County served as an exercise in configuration that will represent a template for future
+
+deployments to the balance of the courts. The AOC awaits resources for the
+
+continuance of the system deployments.
+
+The Phoenix functional and technical teams collaborated on identification, testing, and | Dec 2011
+implementation of appropriate critical year-end updates, including last-minute
+
+changes dictated by the Temporary Payroll Tax Cut Continuation Act of 2011.
+
+Implementation of these updates made it possible to process court employee payrolls
+
+with the most current reduced tax rates rather than wait to correct deductions in future
+
+payrolls, as the State Controller’s Office was unfortunately forced to do.
+The Phoenix Program established the Phoenix Payroll Advisory Working Group that Jan 2011
+includes the court executive and human resources officers of the seven courts
+currently on the Phoenix HR System. This group meets monthly to discuss any
+proposed Phoenix HR System modifications in the interest of fully understanding the
+overall effect and impact any implemented change may have on each court. The
+Phoenix Payroll Advisory Working Group also reviews and comments on Best
+Practices for HR processing in the Phoenix System.
+
+19
+de
+
+[Page 25]
+Phoenix staff worked with executives of the Phoenix Steering Committee, and the Mar 2012
+Phoenix Human Resources Courts’ Working Group to compile a set of Best Practice
+Guidelines for administration of certain human resources and payroll functions. These
+guidelines have helped to cement a common understanding of these functions from
+administrative and legal points of view, and will assist Phoenix with explanations of
+these common problem areas as the Phoenix Human Resources/Payroll System is
+deployed to remaining trial courts. The Best Practice Guidelines are available on the
+judicial branch website and will be continually updated and improved as needed.
+Phoenix myCalPERS development effort was completed. Interfaces with myCalPERS | June 2012
+for employee retirement, 457 savings plans, and the Judges’ Retirement System for
+courts that are currently using the Phoenix Human Resources/Payroll System are now
+live. Work with trial courts and CalPERS on the remaining conversion issues has been
+completed. Transition assistance to courts that subscribe to CalPERS but are not yet
+on the Phoenix Human Resources/Payroll System is being provided.
+The application and testing of critical, system-wide, year-end updates began. This is Oct 2012
+an annual two-to-three month project that incorporates technical and functional
+resources at the AOC and courts to ensure compliance with changes to tax reporting
+requirements and software maintenance and support agreements.
+Requirements gathering and configuration to accommodate the implementation of the | Nov 2012
+new Employee Pension Reform Act for the seven Phoenix payroll courts began.
+Phoenix Program staff attended a meeting with the Sacramento County Retirement
+System and the Superior Court of Sacramento County to discuss requirements under
+the act for new employees hired on or after January 1, 2013.
+Eight new benefit plans and several rate changes were implemented for all courts on Nov 2012
+the Phoenix HR Payroll System.
+Time and Payroll Management. New system configuration was implemented to: Nov 2012
+o Administer a new furlough program at the Superior Court of Stanislaus
+County;
+o Validate accounting codes in timesheet entry according to new financial
+reporting rules; and
+o Allow update of Phoenix HR Payroll for employee payments made outside the
+system.
+The Phoenix System underwent configuration changes meant to encompass necessary | Dec 2012
+pension reform components for the seven Phoenix HR courts. Final requirements were
+also gathered for system configurations related to JRS pension reform.
+The system reconfigurations covering all of the tax changes expiring on December 31, | Dec 2012
+2012, were completed to ensure accurate tax calculations.
+20
+
+[Page 26]
+The Portal Upgrade project was completed for all environments. This system upgrade | Dec 2012
+enhances the human resources Employee Self Service/Manager Self Service
+
+(ESS/MSS) services by improving performance, and transports the system to a more
+
+current, stable, and supportable software platform.
+
+Phoenix HR/Payroll Courts: The 2012 annual payroll tax process was successfully Jan 2013
+completed with the distribution of 3,668 Wage and Tax Statements (W-2s) to the
+
+employees of eight superior courts: Alpine, Lake, Riverside, Sacramento, San
+
+Bernardino, Santa Cruz, Siskiyou, and Stanislaus.
+
+The annual 1099’s for all 58 court vendor and juror payments over $600, including Jan 2013
+interest payments of $10 or more, were compiled, printed, and distributed prior to the
+
+IRS deadline of January 31. In total, 5,163 1099-MISC forms and 260 1099-INT
+
+forms were distributed to court payees. The 1099 process included year-end Phoenix
+
+System updates and customization that successfully combined different payment types
+
+and uploaded juror data into IRS-required forms and files.
+
+Migration of 35+ Phoenix System Interfaces to Axway FTP Services: Efforts to Jan 2013
+migrate all current Phoenix System interfaces to an upgraded file transfer service for
+
+all participating courts and vendor providers was completed in January.
+
+The Portal Upgrade Project: This project is underway for all environments. This Feb 2013
+system upgrade enhances the human resources Employee Self Service/Manager Self
+
+Service (ESS/MSS) services by improving performance and transports the system to a
+
+more current, stable, and supportable software platform.
+
+Three new Superior Court of Riverside County interfaces: The technical development | Mar 2013
+effort for the new Riverside superior court interfaces is complete. The project is
+
+expected to wrap up at the end of March once the court completes necessary file
+
+modifications.
+
+The Phoenix HR System was deployed to the Superior Court of Alpine County with June 2013
+the first payroll processed on June 14, 2013. Alpine is the 8th court to implement the
+
+system.
+
+The Trial Court Administrative Services Office began working with the Superior Oct 2013
+Court of Yuba County on automating their HR and payroll services using the Phoenix
+
+System with an anticipated launch date of April 2014.
+
+The planning and development of the inclusion of four new vendors participating in Oct 2013
+the Superior Court of Stanislaus County’s open enrollment cycle was completed. The
+
+deployment of these new system interfaces was scheduled for October 2013.
+The Phoenix HR System was successfully implemented in the Superior Court of Yuba Apr 2014
+County in April 2014, making it the ninth court to utilize the AOC’s human resources
+management system for their payroll needs. Their first payroll was processed in May
+2014, and the transition from their county’s system was seamless.
+eal
+
+[Page 27]
+The Phoenix deployment team began work on the implementation of the Phoenix May 2014
+payroll system in the Superior Court of Lassen County in May 2014 and anticipates
+completion in October 2014.
+The Phoenix HR System was successfully implemented in the Lassen superior court in | Sept 2014
+September 2014, making it the 10th court to utilize the Judicial Council’s human
+resources management system for their payroll needs.
+The Phoenix HR System was successfully implemented in the Superior Court of July 2015
+Trinity County, making it the 11th court to utilize the Phoenix human resources
+management system for their payroll needs.
+New functionality was deployed to support Affordable Care Act form generation and | Dec 2015
+electronic reporting for the 11 Phoenix Payroll courts.
+New functionality was deployed to support online generation of W-2s for all Jan 2016
+employees of the 11 Phoenix Payroll courts.
+Center of Excellence
+The Phoenix Program’s Center of Excellence (COE) performs complex analysis of the technical
+aspects of accounting/human resources/payroll processes, business procedures, and operations to
+produce efficiencies and promote consistency in trial court administrative functions. It also
+assists in formulation of new or revised policies and/or procedures to meet court administrative
+and business operations needs, and implements automated processes where possible. The COE
+includes a technical unit that maintains the SAP environment and programming. SAP technical
+skills are a unique field in the Information Technology industry.
+The Phoenix System runs on SAP Enterprise Resource Planning (ERP) software that integrates
+accounting, procurement, accounts payable, budgeting, human resource management, and
+payroll processing. This integration provides extreme efficiencies because accounting postings
+and personnel actions are automated based on industry and judicial branch standards. While this
+efficiency is recognized by all the trial courts, it does require the coordination of many skill sets
+to properly configure the system. Experts with knowledge in accounting, HR/payroll, SAP
+functional configuration, and technical development/architecture all exist within the COE.
+The Center of Excellence managed several improvement projects to enhance court finance/HR
+and procurement administration.
+This recent fiscal year, the COE:
+e Performed a major technical SAP Enhancement Pack upgrade;
+° Deployed the Phoenix HR System to the Superior Court of Trinity County in July 2015;
+22
+
+[Page 28]
+e Developed and deployed an automated interface from a court’s Case Management
+System (CMS) to Phoenix Financials, using a scalable standard for other courts soon
+implementing their own CMS;
+
+e Published additional procurement reports to the Business Warehouse providing a more
+robust solution for courts to monitor and reconcile purchasing activities;
+
+¢ Published automated data extracts for interface to two courts using local data marts for
+management reporting; and
+
+e Processed over 1,600 tickets for issues ranging from adding system users or
+authorization-level modifications to major configuration changes.
+
+Funding
+The Phoenix Program is or has been funded by the Judicial Administration Efficiency and
+Modernization Fund, the Trial Court Improvement Fund, the State Trial Court Improvement and
+Modernization Fund, the Trial Court Trust Fund, the state General Fund, and reimbursements
+from and expenses incurred directly by the trial courts.
+Challenges Facing the Phoenix Program
+Courts continue to express interest in various specific functions of the financial and human
+resources system. Within existing resources, the Phoenix Program has extended the
+implementation of the payroll system to one additional small court since the last report, bringing
+the total of courts currently on the system to 11. While there are several other larger courts
+requesting payroll services and the benefit of a fully integrated system, the program can only
+accommodate deploying small courts on the payroll system with existing resources. To fully
+continue expansion to serve more courts, additional judicial branch funding is needed.
+Total Phoenix Program Funding and Expenses to Date
+The attachment summarizes Phoenix Program revenues and expenses to date as well as projected
+expenditures through FY 2015-2016. Estimates reflect the full deployment of the Phoenix
+Financial System in all 58 superior courts and full deployment of the Phoenix Human Resources
+System in 11 courts.
+
+23
+
+[Page 29]
+€
+Fs
+=
+z
+Segng sa |e] seygig ‘" og ala
+SSkES ES] s] 82538 g gg
+EENS? S28 [gp S85 "es ® dg
+S88 82'\ 8 see's ‘''RB ae
+eehe 28 | 8 Sh 88 a 8 8
+ee ee | 8) Ga [8 eB
+aed 93/8] G88 [8 sa
+is
+LGRR E28 |e] S88 ie § a8
+gecg S28) S82 8 238
+5888 2) 8) See 18 °K gs
+ai8k oF fal 222 [a g 3g
+ASE TR) SER IR a 3) &
+gave fe S85 8 ak
+fi =
+ae 1 alow a a
+2
+a8 ghke Ge" BR) 68S 83e 8 SS
+fs 2RRB Se |g] #8 Bae a 3) 3
+Ze e458 59 [a §8 4g a a
+oc z
+20 wn «| a nw «|
+3 8 ge eat gl eansln 2 wo oO
+és ebok 2 |e fh ase gag
+a8 gaS8 2 |) 8) 82388 B 8 3
+gt g SB aM = He
+BR 7
+as . aw it a
+oe g$se''' rg esagie '''s gg
+eS $s Be, owe aa e 48
+Es gies a] 88 5 AR g Ag
+£8 ges 3 4 a 43
+ee: z
+ie ~ ae “=o “
+eo a G83 a] ggg ''g gig
+g&5 Lege a] gag |r 3g 3
+éf gh55 a Fae 5 8
+BS &
+En wo «| o nw |
+Zr nas
+x & 288 8} g88 18 °° 8
+as aoe a fas ls g 8
+g 3 223 a sae 1B 2 8 8
+Ze Z 3 $48
+gg ‘Ta 88 ''‘l8 ‘''s3 ‘Jaq
+gif S} 8s |g $4
+gee | en) 2 18
+5
+aE g :
+gb: Hl é
+2 aq : §
+8 EF £ €
+3 fe 5 5 2
+# $5 2 2 5
+z 25 fis £ H 2k
+Be Sy ga asl dl 38
+PE gg ee an
+Eee? ees3) 2, 6&4) Fee
+wpEBE SSI se = 2° e§) S) 232
+» FEeeaa| 5228 32 syle] ee
+ek f8egzi geese S24 258) 5] ERe
+Eeese gies s| 22228 255223) 2) o23
+geiitasss] S| Bef ees gyesie] S| 285
+SSPsSesss By 2e22a— 3388583] 3] Bes
+Z2eisezses| F Egg gslf ssegeq] g] BE?
+PesseZeeel S| s222e]3 ESE E] S| SEE
+
+[Page 30]
+SGRRSR2 F geese “Bak ga z
+feenage | g ZnS |g g 3 $
+t
+noununnnl wo! wunun vwuun af of =
+ae "i
+22° '8' Sas) seals °° ga al gl?
+BA s Gale aaé6 /§ ee 4 4
+I B FS) sl Bg s ls a8 8 &
+he s B13) BFR S a4 3
+FE # g
+ef (S829) 8) 8£8'§ | ' 88 8 al”
+of‘ aaea)s] 288 ls © ge gf al?
+is #°eslal age lg Se 3
+go € f|a s8n 8 Sag
+3 Ei $
+ge £'' Saag BEC ‘' ee al gfe
+B83 se SERS Shae Ee as
+28 2 a & = a
+eS ° al iw ln °
+g ag fseg a) 888 sf 35 8 4
+2s $8 RRR FRE IR *2 & &
+ar go oS S78 58s |S 2 48
+38 i 2 5 Ei 5
+es A Yen oe a
+BR aeee 1 Bt isi spe al ale
+gE y8he 28) 8) 288 8 ge #8
+es gekS RS 8 R28 LR ea 8
+Ge gfe 2°) B82 8 243
+ad =
+BE # al a ae |
+z2 S28R 29/8) R82 (FS Re Eg
+gs as SB) e] 886 [8 3 3 8
+58 ge wl x a EES o
+ES a he ks Sch hale: wai nese Sach
+a ef 8 ER | 8] 8288 a a a
+a2 ges So) a) S85 5 As
+ar ae «| - n_ nnnw a
+geeh2 82) R] Sage 8 ag
+EENS? aa 8 Sear i¢ 8 aq) 3
+3g. wl] a ae pcmazene | ae
+gs z é
+23] e
+s £2 A :
+ae : i as
+ge & ¢ 2
+2 af she i zo
+Ze 28 Sez) § 2 3
+beaGd Bess fe fa] sl P25
+. beeeae aeige §2 ,24] 3) 238
+ge,ebsiis 2] gioaho g25 224) 3] G23
+ERELESEZS S| SZEGeS SSR Sys] S| 8a
+S82eeseee] 3] 2EB SE Eee sss S) Be §
+eee eee ES G] GES SEs SES2E 5) 3] 2858
+seigSySS a) e22eae SSS58 4) 2] gee
+223223222] P| 288333 222822] 8] Fhe

@@ -1,0 +1,96 @@
+Title: Mental Health Diversion Data Report, as required under Supplemental Report of the 2019–20 Budget and funding Act (August)
+Report ID: 0194
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/mental-health-diversion-data-summary-report.pdf
+Extraction method: Native selectable text extracted from the source PDF
+NOTICE: Text is a reading aid and may not preserve the source PDF layout. The linked source PDF is authoritative.
+
+--- TRANSCRIPT TEXT ---
+Mental Health Diversion Data Summary Report
+
+Reported Petitions by Calendar Year
+                                                                                                               Petitions Denied due
+                     Counties Quarters                                                                         to Statutory
+Year                 Reporting Reported Petitions Received     Petitions Granted       Petitions Denied        Requirements
+                                         Total      Felonies   Total       Felonies    Total       Felonies    Total       Felonies
+CY 2020                      40        1        517        203         243          98          97          50          33          25
+Total                                  3        517        203         243          98          97          50          33          25
+
+Program Outcomes by Calendar Year
+                 Counties Quarters               Successful             Unsuccessful
+Year             Reporting Reported              Completions            Terminations
+                                                 Total      Felonies    Total      Felonies
+CY 2020                       40               1         37          14        27           1
+Total                                          3         37          14        27           1
+
+Total Petitions and Outcomes by County, January 2020 - March 2020. Due to the the COVID-19 pandemic, the Judicial Council is working with
+courts to further receive complete data, including further data from courts requesting extensions due to complications caused by court closures.
+                                                              Petitions
+                                                              Denied
+                                                              due to
+                     Petitions     Petitions    Petitions     Statutory    Successful             Unsuccessful
+County               Received      Granted      Denied        Reqs.        Completions            Terminations
+Alameda                        8            2             0            0                      0                        0
+Alpine                         1            1             0            0                      0                        0
+Amador                         0            0             0            0                      0                        0
+Butte                         51           28            13            1                      0                        2
+Calaveras                      0            3             0            0                      0                        3
+Colusa                         0            0             0            0                      0                        0
+Contra Costa2                  0            0             0            0                      0                        0
+Del Norte                      0            0             0            0                      0                        0
+El Dorado                      2            2             0            0                      0                        0
+Fresno                        14            3             1            0                      0                        0
+Glenn                          0            0             0            0                      0                        0
+Humboldt2                      0            0             0            0                      0                        0
+Imperial                       0            0             0            0                      0                        0
+Inyo                           1            1             0            0                      0                        0
+Kern2                          0            0             0            0                      0                        0
+Kings                          1            1             0            0                      0                        0
+Lake2                          0            0             0            0                      0                        0
+Lassen                         0            0             0            0                      0                        0
+Los Angeles2                   0            0             0            0                      0                        0
+Madera2                        0            0             0            0                      0                        0
+Marin                          0            1             0            0                      0                        0
+Mariposa                       0            0             0            0                      0                        0
+Mendocino                      1            1             0            0                      0                        0
+Merced2                        0            0             0            0                      0                        0
+Modoc2                         0            0             0            0                      0                        0
+Mono                           4            0             1            0                      0                        0
+Monterey                       1            2             1            1                      0                        0
+Napa2                          0            0             0            0                      0                        0
+Nevada                         6            0             0            0                      0                        0
+Orange                        35            2            10           10                      0                        0
+Placer                         2            2             0            0                      0                        0
+Plumas2                        0            0             0            0                      0                        0
+Riverside                      1            1             0            0                      0                        0
+Sacramento                    69           19             2            0                      3                        3
+San Benito                     7            5             0            0                      0                        0
+San Bernardino                36           32            15            0                      0                        0
+San Diego2                     0            0             0            0                      0                        0
+San Francisco                 35           36             8            1                     13                        0
+San Joaquin                   49           23            26            0                     16                       14
+San Luis Obispo                0            0             0            0                      0                        0
+San Mateo                      6            4             4            0                      0                        0
+Santa Barbara                  8            8             0            0                      0                        0
+Santa Clara                   66           27             0            0                      0                        3
+Santa Cruz                    39           10             0            0                      2                        0
+Shasta                         3            4             4            0                      0                        0
+Sierra2                        0            0             0            0                      0                        0
+Siskiyou                       8            3             0            0                      0                        0
+Solano                         0            3             0            0                      3                        0
+Sonoma                         4            2             0            0                      0                        0
+Stanislaus                    10            6             0            0                      0                        0
+Sutter2                        0            0             0            0                      0                        0
+Tehama                         0            0             0            0                      0                        0
+Trinity2                       0            0             0            0                      0                        0
+Tulare                        15            2             2            1                      0                        0
+Tuolumne                       0            0             0            0                      0                        0
+Ventura                       34            9            10           19                      0                        2
+Yolo2                          0            0             0            0                      0                        0
+Yuba                           0            0             0            0                      0                        0
+
+1
+ Subtotal of cases with at least one felony charge were not included in survey originally and so are not available for this period.
+2
+ Due to COVID-19 pandemic, these counties were not able to provide these items in time for inclusion in this report.
+
+Compiled by the Judicial Council of California, Criminal Justice Services                                                                          7/6/2020

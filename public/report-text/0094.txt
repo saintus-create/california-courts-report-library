@@ -1,0 +1,283 @@
+Title: Standards and Measures That Promote the Fair and Efficient Administration and technology of Justice, as required under Government Code section 77001.5 (October)
+Report ID: 0094
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2023-standards-measures-promote-fair-efficient-admin-justice-gov-77001.5.pdf
+Extraction method: Native selectable text extracted from the source PDF
+NOTICE: Text is a reading aid and may not preserve the source PDF layout. The linked source PDF is authoritative.
+
+--- TRANSCRIPT TEXT ---
+455 Golden Gate Avenue
+San Francisco, CA 94102-3688
+                                          October 4, 2023
+Tel. 415-865-4200
+Fax 415-865-4205
+www.courts.ca.gov
+
+                                          Ms. Cara L. Jenkins
+H O N . P A T R I CI A G U E R R E R O    Legislative Counsel
+Chief Justice of California               1021 O Street, Suite 3210
+Chair of the Judicial Council
+                                          Sacramento, California 95814
+HON. BRAD R. HILL
+Chair, Executive and Planning Committee
+                                          Ms. Erika Contreras
+HON. ANN C. MOORMAN
+                                          Secretary of the Senate
+Chair, Judicial Branch Budget Committee   State Capitol, Room 305
+                                          Sacramento, California 95814
+HON. MARLA O. ANDERSON
+Chair, Legislation Committee
+Chair, Litigation Management Committee    Ms. Sue Parker
+H O N . C A R I N T . F U J I S A KI
+                                          Chief Clerk of the Assembly
+Chair, Rules Committee                    State Capitol, Room 319
+                                          Sacramento, California 95814
+HON. KYLE S. BRODIE
+Chair, Technology Committee
+                                          Re: Standards and Measures That Promote the Fair and Efficient
+Hon. Maria Lucy Armendariz
+Hon. C. Todd Bottke
+                                          Administration of Justice, as required under Government Code section
+Hon. Jonathan B. Conklin                  77001.5
+Hon. Carol A. Corrigan
+Hon. Michelle Williams Court
+Hon. Charles S. Crompton                  Dear Ms. Jenkins, Ms. Contreras, and Ms. Parker:
+Hon. Samuel K. Feng
+Mr. David D. Fu
+Hon. Maureen F. Hallahan                  Under Government Code section 77001.5, the Judicial Council is
+Ms. Rachel W. Hill
+Hon. Brian Maienschein
+                                          submitting Standards and Measures That Promote the Fair and Efficient
+Ms. Gretchen Nelson                       Administration of Justice, on judicial administration standards and
+Mr. Maxwell V. Pritt
+Hon. Thomas J. Umberg
+                                          measures that promote the fair and efficient administration of justice.
+ADVISORY MEMBERS
+Ms. Kate Bieker
+Hon. Alin D. Cintean
+Hon. Judith K. Dulcich
+Hon. Maria D. Hernandez
+Mr. Charles Johnson
+Mr. Darrel E. Parker
+Mr. David H. Yamasaki
+Hon. Erica R. Yew
+
+MS. MILLICENT TIDWELL
+Acting Administrative Director
+Judicial Council
+
+Ms. Cara L. Jenkins
+Ms. Erika Contreras
+Ms. Sue Parker
+October 4, 2023
+Page 2
+
+If you have any questions related to this report, please contact Ms. Leah Rose-Goodwin, Chief
+Data and Analytics Officer, at 415-865-7708 or leah.rose-goodwin@jud.ca.gov.
+
+Sincerely,
+
+Millicent Tidwell
+Acting Administrative Director
+Judicial Council
+
+MT/kg
+Attachments
+cc: Eric Dang, Counsel, Office of Senate President pro Tempore Toni G. Atkins
+    Emelyn Rodriguez, Policy Consultant, Office of Assembly Speaker Robert Rivas
+    Anita Lee, Principal Fiscal and Policy Analyst, Legislative Analyst’s Office
+    Gabriel Petek, Legislative Analyst, Legislative Analyst’s Office
+    Mark Jimenez, Budget Analyst, Department of Finance
+    Henry Ng, Budget Analyst, Department of Finance
+    Margie Estrada, Chief Counsel, Senate Judiciary Committee
+    Mary Kennedy, Chief Counsel, Senate Public Safety Committee
+    Matthew Fleming, Consultant, Senate Appropriations Committee
+    Hans Hemann, Principal Consultant, Joint Legislative Budget Committee
+    Eric Csizmar, Consultant, Senate Republican Policy Office
+    Matt Osterli, Consultant, Senate Republican Fiscal Office
+    Morgan Branch, Consultant, Senate Republican Policy Office
+    Alison Merrilees, Chief Counsel, Assembly Judiciary Committee
+    Sandy Uribe, Chief Counsel, Assembly Public Safety Committee
+    Nora Brackbill, Consultant, Senate Budget and Fiscal Review Committee
+    Jennifer Kim, Consultant, Assembly Budget Committee
+    Jay Dickenson, Chief Consultant, Assembly Appropriations Committee
+    Lyndsay Mitchell, Consultant, Assembly Republican Office of Policy & Budget
+    Gary Olson, Consultant, Assembly Republican Office of Policy & Budget
+    Daryl Thomas, Consultant, Assembly Republican Office of Policy & Budget
+    Cory T. Jasperson, Director, Governmental Affairs, Judicial Council
+    Leah Rose-Goodwin, Chief Data and Analytics Officer, Judicial Council
+    Jenniffer Herman, Administrative Coordinator, Governmental Affairs, Judicial Council
+
+                  November 1, 2023
+
+Standards and Measures
+That Promote the Fair and
+Efficient Administration
+of Justice
+
+REPORT TO THE LEGISLATURE UNDER
+GOVERNMENT CODE SECTION 77001.5
+
+Introduction
+Government Code section 77001.5 requires the Judicial Council to adopt and annually report on
+judicial administration standards and measures that promote the fair and efficient administration
+of justice, including but not limited to:
+
+    •   Provision of equal access to courts and respectful treatment for all court participants;
+    •   Case processing, including the efficient use of judicial resources; and
+    •   General court administration.
+
+Standards and Measures
+This report identifies Judicial Council–adopted measures and collected data that are responsive
+to the reporting requirements. The following standards and measures of judicial administration,
+included in this report since inception, are reported in the annual Court Statistics Report: 1
+
+    •   Caseload clearance rates;
+    •   Time to disposition;
+    •   Stage of case at disposition; and
+    •   Trials by type of proceeding.
+
+Judicial Workload and Other Branch Programs and Resources
+The need for new judgeships is a calculation of the judicial need among the courts that have
+fewer judgeships than their workload demands. Based on the most recent Judicial Needs
+Assessment (2022), 17 courts need new judgeships, for a total need of 98 full-time equivalent
+judicial officers statewide (see Appendix A).
+
+Although the conversion of subordinate judicial officer (SJO) positions does not provide the
+courts with much-needed additional judicial officer positions, it does provide the courts with
+greater flexibility in the assignment of its judicial officers. Specifically, judges are authorized to
+preside over a broader range of proceedings than subordinate judicial officers are. A total of 157
+SJO positions have been converted to judgeships since fiscal year 2007–08. There are five
+positions remaining to convert (see Appendix B).
+
+Workload Models Update
+Finally, this report provides a brief narrative describing the Judicial Council–approved weighted
+caseload models, both judicial and staff, and how they relate to standards and measures of
+judicial administration.
+
+The Judicial Council has approved workload models that use weighted caseloads to assess where
+new judgeships and additional nonjudicial resources are most urgently needed and will have the
+biggest impact. The relative weight applied to different types of cases, however, requires
+
+1
+  Judicial Council of Cal., 2023 Court Statistics Report: Statewide Caseload Trends 2012–13 Through 2021–22,
+www.courts.ca.gov/13421.htm.
+
+                                                    Page 1
+
+periodic review because of changes in the law, rules of court, technology, and practice, all of
+which affect the average amount of time required for case processing. Periodic review and,
+where necessary, revision of caseweights ensure that the allocation formulas reported to the
+Legislature and the Governor accurately reflect the current average amount of time required to
+resolve cases.
+
+The Judicial Council’s Workload Assessment Advisory Committee recommended that judicial
+and staff workload models be updated every five years to ensure that the models used to measure
+workload and to allocate resources use the most up-to-date information possible. 2 The staff
+workload model was updated and new weights finalized in 2017. The judicial workload model
+was updated in 2018, and new weights were finalized in 2019. Because of the COVID-19
+pandemic, the next scheduled update to the staff workload model will be delayed beyond the
+five-year update goal.
+
+Conclusion
+This report has highlighted quantitative measures of trial court performance that promote the fair
+and efficient administration of justice.
+
+Appendixes
+1. Appendix A: 2022 Judicial Needs Assessment
+2. Appendix B: SJO Conversions to Date
+
+2
+  The Workload Assessment Advisory Committee sunsetted on September 14, 2022, and its duties and
+responsibilities were assumed by the Data Analytics Advisory Committee, which was formed on March 11, 2022.
+
+                                                   Page 2
+
+Appendix A. 2022 Judicial Needs Assessment
+
+                 Authorized and                       Number of        Percentage
+                                    2022 Assessed
+Court            Funded Judicial                     Judgeships       Judicial Need
+                                    Judicial Need
+                 Positions                          Needed (B − A)   Over AJP (C / A)
+
+Tehama                        4.3             5.6                1               23%
+
+Lake                          4.7             5.5                1               21%
+
+Humboldt                      8.0             9.3                1               13%
+
+Shasta                       13.0            14.9                1                8%
+
+Orange                      144.0           145.3                1                1%
+
+Madera                       10.3            12.3                2               19%
+
+Kings                        10.6            13.0                2               19%
+
+Placer                       15.5            17.5                2               13%
+
+Merced                       13.0            15.1                2               15%
+
+Stanislaus                   26.0            28.1                2                8%
+
+Tulare                       25.0            28.6                3               12%
+
+Sacramento                   77.5            82.2                4                5%
+
+San Joaquin                  35.5            41.8                6               17%
+
+Fresno                       53.0            60.0                7               13%
+
+Kern                         47.0            58.8               11               23%
+
+Riverside                    89.0           111.7               22               25%
+
+San Bernardino              100.0           130.5               30               30%
+
+             Total                                              98
+
+Appendix B. SJO Conversions to Date
+                                                                                                      Summary of SJO Conversions
+
+                       Positions                                                                                                                                                                                            Total       Positions
+                                                                                                  SJO Conversions
+                      Eligible for                                                                                                                                                                                       Conversions   Remaining to
+                      Conversion                                                                                                                                                                                           to Date       Convert
+                                         07-08       08-09       09-10       10-11      11-12*        12-13      13-14       14-15       15-16     16-17      17-18      18-19     19-20      20-21      21-22   22-23
+Courts Still Eligible for SJO Conversions
+Placer                         2        0                 0           0           0           0           0          0           0           0          0          0         0          0         0         0       0              0              2
+
+Unallocated SJO Conversion Positions**
+                                  3                                                                                                                                                                                                               3
+
+Courts That Have Completed Their SJO Conversions
+Alameda                    6         0        0                       1          2           3           0           0           0           0          0          0         0          0         0         0       0              6              0
+Contra Costa               4         3        0                       1          0           0           0           0           0           0          0          0         0          0         0         0       0              4              0
+El Dorado                  2         0        1                       0          1           0           0           0           0           0          0          0         0          0         0         0       0              2              0
+Fresno                     3         0        1                       0          1           0           0           1           0           0          0          0         0          0         0         0       0              3              0
+Imperial                   1         0        0                       0          1           0           0           0           0           0          0          0         0          0         0         0       0              1              0
+Kern                       1         0        1                       0          0           0           0           0           0           0          0          0         0          0         0         0       0              1              0
+Los Angeles               79         4        5                       7          7           8           6           7           7           7          5          5         9          1         1         1       0             79              0
+Marin                      2         0        0                       0          0           1           1           0           0           0          0          0         0          0         0         0       0              2              0
+Merced                     2         0        1                       0          0           1           0           0           0           0          0          0         0          0         0         0       0              2              0
+Napa                       1         0        0                       0          0           0           0           0           0           0          0          0         1          0         0         0       0              1              0
+Orange                    17         1        2                       2          2           3           2           2           0           0          0          0         3          0         0         0       0             17              0
+Riverside                  6         1        1                       0          0           1           3           0           0           0          0          0         0          0         0         0       0              6              0
+Sacramento                 6         1        2                       0          0           2           0           0           0           0          1          0         0          0         0         0       0              6              0
+San Diego                  7         2        0                       0          0           0           1           1           0           2          0          1         0          0         0         0       0              7              0
+San Francisco              2         1        0                       1          0           0           0           0           0           0          0          0         0          0         0         0       0              2              0
+San Luis Obispo            2         1        0                       0          0           0           0           0           0           1          0          0         0          0         0         0       0              2              0
+San Mateo                  2         0        0                       0          0           0           0           0           0           0          0          0         2          0         0         0       0              2              0
+Santa Barbara              2         0        0                       2          0           0           0           0           0           0          0          0         0          0         0         0       0              2              0
+Santa Cruz                 2         0        0                       0          0           1           0           0           0           1          0          0         0          0         0         0       0              2              0
+Solano                     3         1        2                       0          0           0           0           0           0           0          0          0         0          0         0         0       0              3              0
+Sonoma                     2         0        0                       1          1           0           0           0           0           0          0          0         0          0         0         0       0              2              0
+Stanislaus                 1         0        0                       0          1           0           0           0           0           0          0          0         0          0         0         0       0              1              0
+Tulare                     2         0        0                       1          0           0           0           0           1           0          0          0         0          0         0         0       0              2              0
+Yolo                       2         1        0                       0          0           0           0           0           1           0          0          0         0          0         0         0       0              2              0
+Total                    162        16       16                      16         16          20          13          11           9          11          6          6        15          1         1         0       0            157              5
+                                                                                                           Last Updated: September 2023
+
+* Note: The total conversions in FY 2011–12 exceed 16 because of the enactment of Senate Bill 405, which increased the number of allowable conversions in specific circumstances for this fiscal year.
+** Note: Three positions became newly available for reallocation as a result of the Contra Costa Superior Court's elimination of 3 conversion-eligible SJO positions.
+Shaded rows represent courts that have completed all of the conversions for which they are eligible.

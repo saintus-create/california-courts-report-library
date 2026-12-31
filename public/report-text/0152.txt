@@ -1,0 +1,493 @@
+Title: Report on State Trial Court Electronic Filing and Document Service Accessibility Compliance, as required under Code of Civil Procedure section 1010.6(h)(5)(A) (December)
+Report ID: 0152
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2021-state-trial-court-electronic-filing-and-document-service-accessibility-compliance-civil-procedure-10106h5a.pdf
+Extraction method: Native selectable text extracted from the source PDF
+NOTICE: Text is a reading aid and may not preserve the source PDF layout. The linked source PDF is authoritative.
+
+--- TRANSCRIPT TEXT ---
+J UDICIAL C OUNCIL OF C ALIFORNIA
+
+455 Golden Gate Avenue                    December 31, 2021
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+TDD 415-865-4272
+Fax 415-865-4205                          Hon. Nancy Skinner
+www.courts.ca.gov
+                                          Chair, Senate Committee on Budget and Fiscal Review
+                                          Chair, Joint Legislative Budget Committee
+HON. TANI G. CANTIL-SAKAUYE               Legislative Office Building
+Chief Justice of California
+Chair of the Judicial Council
+                                          1020 N Street, Room 502
+                                          Sacramento, California 95814
+HON. MARSHA G. SLOUGH
+Chair, Executive and Planning Committee
+                                          Hon. Thomas J. Umberg
+HON. DAVID M. RUBIN                       Chair, Senate Judiciary Committee
+Chair, Judicial Branch Budget Committee
+Chair, Litigation Management Committee    State Capitol, Room 2187
+                                          Sacramento, California 95814
+HON. MARLA O. ANDERSON
+Chair, Legislation Committee
+                                          Hon. Philip Y. Ting
+HON. CARIN T. FUJISAKI                    Chair, Assembly Committee on Budget
+Chair, Rules Committee
+                                          Vice-Chair, Joint Legislative Budget Committee
+HON. KYLE S. BRODIE                       State Capitol, Room 6026
+Chair, Technology Committee
+                                          Sacramento, California 95814
+Hon. Richard Bloom
+Hon. C. Todd Bottke
+Hon. Stacy Boulware Eurie                 Hon. Mark Stone
+Hon. Kevin C. Brazile
+Hon. Jonathan B. Conklin
+                                          Chair, Assembly Judiciary Committee
+Hon. Carol A. Corrigan                    1020 N Street, Room 104
+Hon. Samuel K. Feng
+Mr. David D. Fu                           Sacramento, California 95814
+Hon. Brad R. Hill
+Ms. Rachel W. Hill
+Hon. Harold W. Hopp                       Re: Report on State Trial Court Electronic Filing and Document Service
+Hon. Dalila Corral Lyons
+Ms. Gretchen Nelson                       Accessibility Compliance, as required under Code of Civil Procedure
+Mr. Maxwell V. Pritt
+Hon. Thomas J. Umberg
+                                          section 1010.6(h)(5)(A)
+
+ADVISORY MEMBERS
+Hon. Rupert A. Byrdsong                   Dear Senator Skinner, Senator Umberg, Assembly Member Ting, and
+Ms. Rebecca J. Fleming                    Assembly Member Stone:
+Mr. Kevin Harrigan
+Mr. Shawn C. Landry
+Hon. Glenn Mondo
+Hon. Ann C. Moorman                       Under Code of Civil Procedure section 1010.6(h)(5)(A), the Judicial
+Hon. Theodore C. Zayner                   Council is submitting State Trial Court Electronic Filing and Document
+                                          Service Accessibility Compliance.
+MR. MARTIN HOSHINO
+Administrative Director
+Judicial Council
+
+December 16, 2021
+Page 2
+
+If you have any questions related to this report, please contact Ms. Kathleen Fink, Manager,
+Judicial Council Information Technology, at (415) 865-4094 or kathleen.fink@jud.ca.gov.
+
+Sincerely,
+
+Martin Hoshino
+Administrative Director
+Judicial Council
+
+MH/KF/cc
+Enclosure
+cc: Cara L. Jenkins, Legislative Counsel
+    Erika Contreras, Secretary of the Senate
+    Sue Parker, Chief Clerk of the Assembly
+    Eric Dang, Policy Consultant, Office of Senate President pro Tempore Toni G. Atkins
+    Alf Brandt, Senior Counsel, Office of Assembly Speaker Anthony Rendon
+    Shaun Naidu, Policy Consultant, Office of Assembly Speaker Anthony Rendon
+    Anita Lee, Principal Fiscal and Policy Analyst, Legislative Analyst’s Office
+    Gabriel Petek, Legislative Analyst, Legislative Analyst’s Office
+    Jessie Romine, Budget Analyst, Department of Finance
+    Margie Estrada, Chief Counsel, Senate Judiciary Committee
+    Mary Kennedy, Chief Counsel, Senate Public Safety Committee
+    Nora Brackbill, Consultant, Senate Budget and Fiscal Review Committee
+    Mark McKenzie, Staff Director, Senate Appropriations Committee
+    Hans Hemann, Principal Consultant, Joint Legislative Budget Committee
+    Eric Csizmar, Consultant, Senate Republican Policy Office
+    Matt Osterli, Consultant, Senate Republican Fiscal Office
+    Morgan Branch, Consultant, Senate Republican Policy Office
+    Alison Merrilees, Chief Counsel, Assembly Judiciary Committee
+    Sandy Uribe, Chief Counsel, Assembly Public Safety Committee
+    Jennifer Kim, Consultant, Assembly Budget Committee
+    Jay Dickenson, Chief Consultant, Assembly Appropriations Commit tee
+    Kimberly Horiuchi, Principal Consultant, Assembly Appropriation s Committee
+    Lyndsay Mitchell, Consultant, Assembly Republican Office of Policy & Budget
+    Gary Olson, Consultant, Assembly Republican Office of Policy & Budget
+    Daryl Thomas, Consultant, Assembly Republican Office of Policy & Budget
+    Amy Leach, Minute Clerk, Office of Assembly Chief Clerk
+    Cory T. Jasperson, Director, Governmental Affairs, Judicial Council
+    Fran Mueller, Deputy Director, Budget Services, Judicial Counci l
+    Zlatko Theodorovic, Deputy Director, Budget Services, Judicial Council
+    Jenniffer Herman, Administrative Coordinator, Governmental Affairs, Judicial Council
+
+                                          J UDICIAL C OUNCIL OF C ALIFORNIA
+
+455 Golden Gate Avenue                    Report title: Report on State Trial Court Electronic Filing and Document
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+                                          Service Accessibility Compliance
+TDD 415-865-4272
+Fax 415-865-4205                          Statutory citation: Assembly Bill 103 (Stats. 2017, ch. 17)
+www.courts.ca.gov
+                                          Code section: Code of Civil Procedure section 1010.6(h)
+
+HON. TANI G. CANTIL-SAKAUYE               Date of report: December 31, 2021
+Chief Justice of California
+Chair of the Judicial Council
+                                          The Judicial Council has submitted a report to the Legislature in
+HON. MARSHA G. SLOUGH
+Chair, Executive and Planning Committee   accordance with Code of Civil Procedure section 1010.6(h).
+HON. DAVID M. RUBIN
+Chair, Judicial Branch Budget Committee   The following summary of the report is provided under the requirements
+Chair, Litigation Management Committee
+                                          of Government Code section 9795.
+HON. MARLA O. ANDERSON
+Chair, Legislation Committee
+                                          Assembly Bill 103, the public safety bill approved by the Governor on
+HON. CARIN T. FUJISAKI                    June 27, 2017, amended Code of Civil Procedure section 1010.6(h),
+Chair, Rules Committee
+                                          which requires that any system for the electronic filing and service of
+HON. KYLE S. BRODIE                       documents used by a California trial court be accessible to individuals
+Chair, Technology Committee               with disabilities, as provided.
+Hon. Richard Bloom
+Hon. C. Todd Bottke                       This report provides an overview of efforts to date to determine the trial
+Hon. Stacy Boulware Eurie
+Hon. Kevin C. Brazile                     courts’ level of compliance with AB 103. It identifies all the courts that
+Hon. Jonathan B. Conklin
+Hon. Carol A. Corrigan                    have implemented a system of electronic filing and service of documents,
+Hon. Samuel K. Feng
+Mr. David D. Fu                           the name of the entity or entities providing the system, and whether the
+Hon. Brad R. Hill
+Ms. Rachel W. Hill
+                                          system complies with the specified requirements.
+Hon. Harold W. Hopp
+Hon. Dalila Corral Lyons
+Ms. Gretchen Nelson                       In March 2018, the Judicial Council’s Information Technology office
+Mr. Maxwell V. Pritt
+Hon. Thomas J. Umberg
+                                          conducted a survey of the 58 trial courts to determine compliance with
+                                          AB 103, and during subsequent years courts were contacted to update the
+ADVISORY MEMBERS
+Hon. Rupert A. Byrdsong                   information. Based on the information received, currently 33 of the 58
+Ms. Rebecca J. Fleming
+Mr. Kevin Harrigan                        trial courts provide electronic filing and electronic document service and
+Mr. Shawn C. Landry
+Hon. Glenn Mondo
+                                          88% of those courts are compliant with AB 103.
+Hon. Ann C. Moorman
+Hon. Theodore C. Zayner
+                                          The full report can be accessed here: www.courts.ca.gov/7466.htm. A
+                                          printed copy of the report may be obtained by calling (415) 865-4600.
+MR. MARTIN HOSHINO
+Administrative Director
+Judicial Council
+
+JUDICIAL COUNCIL OF CALIFORNIA
+
+      Hon. Tani G. Cantil-Sakauye
+      Chief Justice of California and
+       Chair of the Judicial Council
+
+           Martin Hoshino
+         Administrative Director
+            Judicial Council
+
+OPERATIONS AND PROGRAMS DIVISION
+            Robert Oyung
+        Chief Operating Officer
+
+    INFORMATION TECHNOLOGY
+          Heather Pettit
+             Director
+
+            Kathleen Fink
+             Manager and
+        Primary Author of Report
+
+Report on State Trial
+Court Electronic Filing
+and Document
+Service Accessibility
+Compliance
+REPORT TO THE LEGISLATURE
+DECEMBER 2021
+
+             Report on State Trial Court Electronic Filing and
+              Document Service Accessibility Compliance
+
+Code of Civil Procedure section 1010.6(g)
+Assembly Bill 103 amended Code of Civil Procedure section1010.6(g), which requires any
+system for the electronic filing and service of documents—including any information technology
+applications, internet websites, and web-based applications—used by an electronic service
+provider or any other vendor or contractor that provides an electronic filing and service system to
+a trial court, regardless of the case management system used by the trial court, must satisfy both
+of the following requirements:
+
+       (A) The system shall be accessible to individuals with disabilities, including
+       parties and attorneys with disabilities, in accordance with Section 508 of the
+       federal Rehabilitation Act of 1973 (29 U.S.C. Sec. 794d), as amended, the
+       regulations implementing that act set forth in Part 1194 of Title 36 of the Code of
+       Federal Regulations and Appendices A, C, and D of that part, and the federal
+       Americans with Disabilities Act of 1990 (42 U.S.C. Sec. 12101 et seq.).
+
+       (B) The system shall comply with the Web Content Accessibility Guidelines 2.0
+       at a Level AA success criteria.
+
+Further, the amendment requires the Judicial Council to submit four reports between June 2018
+and December 2023 to the appropriate committees of the Legislature relating to the trial courts
+that have implemented a system of electronic filing and service of documents.
+
+These reports must include the following information:
+
+   •   The name of each court that has implemented a system of electronic filing and service of
+       documents;
+   •   A description of the electronic filing and service system;
+   •   The name of the entity or entities providing the system; and
+   •   A statement as to whether the system complies with subdivision (g) and, if the system is
+       not fully compliant, a description of the actions that have been taken to make the system
+       compliant.
+
+The first report was due by June 30, 2018; the second by December 31, 2019; the third is due by
+December 31, 2021; and the fourth is due by December 31, 2023.
+
+Report on Trial Court Electronic Filings and Service of Documents
+In March 2018 the Judicial Council’s Information Technology office conducted a survey of the
+58 trial courts, seeking information on electronic filing and electronic service of documents.
+Based on survey results included in the first report dated June 30, 2018, 24 of the 58 trial courts
+provided electronic filing and electronic document service, either directly through vendor
+
+                                        Electronic Filing and Document Service Accessibility Compliance
+
+services or a combination of vendor and in-house services. Information gathered from the court
+survey included (1) the extent of deployment of electronic filing and document services,
+(2) whether the services were in-house or outsourced, and (3) the vendors providing those
+services. The second report, dated December 31, 2019, found that the number of trial courts
+providing electronic filing and electronic document service had increased to 29.
+
+The Information Technology office has continued to follow up with the 58 trial courts, and the
+vendors providing electronic filing and electronic document service, to monitor any changes in
+the information previously provided. Since the last report, 33 of the 58 trial courts now provide
+some form of electronic filing and electronic document service.
+
+Courts That Provide Electronic Filing, Electronic Service of Documents, or Both,
+and the Entities Providing the Service
+Table 1 below provides a summary of the survey results and follow-up based on data gathered
+from the trial courts, the case management system (CMS) vendors, and the electronic filing
+service providers (EFSPs) providing the electronic filing and electronic document service. The
+results from the survey indicate various stages of development and deployment of electronic
+services. The results indicate:
+
+   •      43 percent (25 trial courts) do not provide public electronic services.
+   •      57 percent (33 trial courts) do provide public electronic services. Of those courts:
+          o 88 percent are compliant with AB 103; and
+          o 12 percent are not yet compliant with AB 103.
+
+Table 1. Summary of Court Survey Results
+ Superior                                                                         AB 103         Data
+                    Provider           Service Description
+ Court                                                                            Compliant?     Source
+ Alameda            Journal Tech.      Electronic filing and electronic service      Yes         Vendor
+ Alpine             No public electronic services
+ Amador             No public electronic services
+ Butte              Tyler Tech.        Electronic filing and electronic service      Yes         Vendor
+ Calaveras          Tyler Tech.        Electronic filing and electronic service      Yes         Vendor
+ Colusa             No public electronic services
+ Contra Costa       No public electronic services
+ Del Norte          No public electronic services
+ El Dorado          No public electronic services
+ Fresno             Tyler Tech.        Electronic filing and electronic service      Yes         Vendor
+ Glenn              No public electronic services
+ Humboldt           No public electronic services
+
+                                                     2
+
+                                     Electronic Filing and Document Service Accessibility Compliance
+
+Superior                                                                         AB 103       Data
+                 Provider           Service Description
+Court                                                                            Compliant?   Source
+                                    eDelivery portal for electronic
+Imperial         Journal Tech.                                                       No       Vendor
+                                    submission of files
+Inyo             No public electronic services
+Kern             Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Kings            Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Lake             No public electronic services
+Lassen           No public electronic services
+                 Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Los Angeles
+                 Journal Tech.      Electronic filing and electronic service        Yes       Vendor
+Madera           No public electronic services
+Marin            No public electronic services
+Mariposa         No public electronic services
+Mendocino        Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Merced           Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Modoc            No public electronic services
+Mono             No public electronic services
+Monterey         Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Napa             Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Nevada           No public electronic services
+                 Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+
+Orange                              Locally developed e-service
+                 Court-managed
+                                    application with e-filing provided              Yes       Court
+                 system
+                                    through multiple EFSPs
+Placer           Journal Tech.      Electronic filing and electronic service        Yes       Vendor
+Plumas           No public electronic services
+                 Journal Tech. &
+Riverside                           Electronic forms and filing                     Yes       Vendor
+                 in-house system
+                                    Small claims and unlawful detainer
+                                    electronic filing. Utilizes fillable Adobe
+Sacramento       In-house system                                                     No       Court
+                                    forms that can be submitted directly to
+                                    the court via embedded controls.
+San Benito       No public electronic services
+San Bernardino   Tyler Tech.        Electronic forms and filing                     Yes       Vendor
+                                    Electronic filing and service for family
+San Diego        Tyler Tech.                                                        Yes       Vendor
+                                    cases
+
+                                                  3
+
+                                    Electronic Filing and Document Service Accessibility Compliance
+
+Superior                                                                        AB 103       Data
+                Provider           Service Description
+Court                                                                           Compliant?   Source
+                One Legal          Electronic filing and service                   Yes       Vendor
+                                   14 court-approved EFSPs available for
+San Francisco   Court managed                                                      Yes       Court
+                                   public use
+                                   Court portal for electronic filing (civil,
+San Joaquin     Court managed                                                       No       Court
+                                   small claims, and probate)
+San Luis
+                Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Obispo
+San Mateo       Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Santa Barbara   Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Santa Clara     Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Santa Cruz      Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Shasta          No public electronic services
+Sierra          No public electronic services
+Siskiyou        No public electronic services
+Solano          No public electronic services
+Sonoma          Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Stanislaus      Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Sutter          Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Tehama          Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Trinity         No public electronic services
+Tulare          Journal Tech.      Electronic filing and electronic service        Yes       Vendor
+Tuolumne        No public electronic services
+                                   eDelivery portal for electronic
+Ventura         Journal Tech.                                                       No       Vendor
+                                   submission of files
+Yolo            Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+Yuba            Tyler Tech.        Electronic filing and electronic service        Yes       Vendor
+
+                                                  4
+
+                                      Electronic Filing and Document Service Accessibility Compliance
+
+Electronic Filing Service Provider Compliance with AB 103
+Table 2 below provides a summary of the survey results and follow-up based on data gathered
+from the trial courts, the CMS vendors, and the EFSPs providing the electronic filing and
+electronic document service. More than 100 EFSPs offer e-filing services to California courts.
+While the list of EFSPs is lengthy, most of the EFSPs utilize an e-filing interface powered by
+either LegalConnect or Green Filing. Only 17 are distinct e-filing providers. Of these:
+
+   •   1 requires compliance verification; and
+   •   16 are currently compliant.
+
+The table below shows the status of each EFSP that has created an e-filing interface or portal for
+e-filing.
+
+Table 2. Summary of EFSP Compliance Survey Results
+                                                     AB 103
+                    EFSP Vendor
+                                                   Compliant?
+ American LegalNet                                     Yes
+ Continuing Education of the Bar (CEB)                 Yes
+ DDS Legal Support                                     Yes
+ eFilings of America (EOA)                             Yes
+ Express Network                                       Yes
+ File & ServeXpress                                    Yes
+ Green Filing                                          Yes
+ InfoTrack/One Legal                                   Yes
+ Intresys/TurboCourt                                   Yes
+ Journal Technologies                                  Yes
+ LegalConnect                                          Yes
+ Nationwide Legal                                      Yes
+ Paszko Attorney Service/Efficient Legal Support       Yes
+ Tristar Software                                  Unverified
+ Tyler Technologies                                    Yes
+ US Legal PRO                                          Yes
+ W-W-OneTouch                                          Yes
+
+The firms listed in table 3 below offer either courier or concierge e-filing services and do not
+provide direct e-filing for the public.
+
+                                                   5
+
+                                          Electronic Filing and Document Service Accessibility Compliance
+
+Table 3. Concierge or Courier Service Firms
+Attorney’s Messenger Service                              On-Call Legal
+Cutting Edge Legal Services, LLC                          Prime Solutions 4 U
+Freewheelin’ Attorney Service                             ProVest
+LawHelp Interactive                                       S&R Services
+Legal Lawgic                                              United Process Servers
+Legal Photocopy Service                                   Wheels of Justice
+NorCal Courier and Legal Services
+
+The firms listed in table 4 are individual EFSPs that offer services to the public and have verified
+compliance either by utilizing the interfaces offered by Green Filing or LegalConnect, or by
+certifying their own portal.
+
+Table 4. AB 103–Compliant EFSPs
+123 E-File (Green Filing)                                 Continuing Education of the Bar
+2 Filing California                                       Countrywide Process, LLC (LegalConnect)
+A&A Legal Service, Inc. (Green Filing)                    County Legal Attorney & Notary Service
+A&M Attorney Services (LegalConnect)                         (LegalConnect)
+AAA E-Filing (Green Filing)                               County Process Service, Inc. (Green Filing)
+ABC Legal                                                 Court Connection (Green Filing)
+ACE Attorney Services, Inc. (Green Filing)                Court Filing California (Green Filing)
+Advanced Attorney Services (LegalConnect)                 Court Link (LegalConnect)
+Aggressive Legal Services (Green Filing)                  Creekside e-filing (Green Filing)
+ALL-N-ONE Legal Support, Inc. (LegalConnect)              D&T Legal Services (LegalConnect)
+Allstar Attorney Service (Green Filing)                   Dauntless Legal Services
+American Legal Net                                        DDS Legal Support
+AmStar Express (Green Filing)                             Direct Legal Support
+Angeles Legal Services (LegalConnect)                     Downtown Documents LTD (LegalConnect)
+Apex Legal Services                                       Eddings Attorney Services (Green Filing)
+ASAP Legal Solution (LegalConnect)                        Efficient Efiling/Paszko Attorney Services
+Attorney Related Services Inc. (LegalConnect)             e-Legal Services, Inc. (Green Filing)
+Attorney Services (LegalConnect)                          Express Network (LegalConnect)
+Attorney’s Certified Services                             File & ServeXpress
+Bender’s Legal Service (Green Filing)                     First Legal
+Beyond e-Discovery (LegalConnect)                         Flat Rate Process Service (Green Filing)
+BFRM Legal Support Services (LegalConnect)                Golden State Attorney Service (LegalConnect)
+Bosco Legal Services, Inc. (LegalConnect)                 Green Filing
+By the Book Attorney Service (Green Filing)               Janney & Janney (LegalConnect)
+Calwest Attorney Services                                 Journal Technologies
+Case Anywhere (LegalConnect)                              Judy’s Roadrunners (LegalConnect)
+Commercial Process Serving, Inc.                          Kern Legal Services, Inc. (LegalConnect)
+   (LegalConnect)                                         L&L Legal Assistance (LegalConnect)
+
+                                                     6
+
+                                       Electronic Filing and Document Service Accessibility Compliance
+
+LegalConnect                                           Rezac-Meyer Attorney Service (LegalConnect)
+LegalConnect/Rapid Legal Inc.                          Run With It (Green Filing)
+Legal Document Server (LegalConnect)                   Sables Servco Service of Process
+Legal Document Specialist (LegalConnect)                  (LegalConnect)
+Legal e-File (Green Filing)                            Saddleback Attorney Service (LegalConnect)
+Legend Legal Services (LegalConnect)                   Santoni Investigations (LegalConnect)
+LSS Legal Services (LegalConnect)                      Sayler Legal Service (Green Filing)
+Nationwide Legal (LegalConnect)                        Signal Attorney Service (Green Filing)
+Odyssey eFileCA                                        Sterling Madison Company (LegalConnect)
+One Hour Delivery (Green Filing)                       Swift Attorney Services (LegalConnect)
+One Legal                                              Temecula Attorney Services (LegalConnect)
+Online Legal Courier (Green Filing)                    USA Legal Network Inc. (LegalConnect)
+Pacific Coast Legal Services (Green Filing)            USA Express (LegalConnect)
+PacTrack Legal                                         WIN-WIN ALSSI Inc. (Green Filing)
+ProLegal (LegalConnect)                                W-W-OneTouch Inc. (Green Filing)
+Rapid Legal (LegalConnect)                             Zachs Legal Services (Green Filing)
+
+                                                  7

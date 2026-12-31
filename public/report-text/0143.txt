@@ -1,0 +1,217 @@
+Title: Potential adjustments of dollar amounts of homestead exemptions, as required under Code of Civil Procedure section 703.150(c) (March)
+Report ID: 0143
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2022-potential-adjustments-of-dollar-amounts-of-homestead-exemptions-ccp-703-150d.pdf
+Extraction method: Native selectable text extracted from the source PDF
+NOTICE: Text is a reading aid and may not preserve the source PDF layout. The linked source PDF is authoritative.
+
+--- TRANSCRIPT TEXT ---
+J UDICIAL C OUNCIL OF C ALIFORNIA
+
+455 Golden Gate Avenue                    March 30, 2022
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+TDD 415-865-4272
+Fax 415-865-4205                          Ms. Cara L. Jenkins
+www.courts.ca.gov
+                                          Legislative Counsel
+                                          1021 O Street, Suite 3210
+HON. TANI G. CANTIL-SAKAUYE               Sacramento, California 95814
+Chief Justice of California
+Chair of the Judicial Council
+                                          Ms. Erika Contreras
+HON. MARSHA G. SLOUGH                     Secretary of the Senate
+Chair, Executive and Planning Committee
+                                          State Capitol, Room 3044
+HON. DAVID M. RUBIN                       Sacramento, California 95814
+Chair, Judicial Branch Budget Committee
+Chair, Litigation Management Committee
+                                          Ms. Sue Parker
+HON. MARLA O. ANDERSON
+Chair, Legislation Committee
+                                          Chief Clerk of the Assembly
+                                          State Capitol, Room 319
+HON. CARIN T. FUJISAKI                    Sacramento, California 95814
+Chair, Rules Committee
+
+HON. KYLE S. BRODIE                       Re: Report required under Code of Civil Procedure section 703.150(c)
+Chair, Technology Committee
+
+Hon. Richard Bloom                        Dear Ms. Jenkins, Ms. Contreras, and Ms. Parker:
+Hon. C. Todd Bottke
+Hon. Stacy Boulware Eurie
+Hon. Kevin C. Brazile                     The Judicial Council respectfully submits this report as required by Code
+Hon. Jonathan B. Conklin
+Hon. Carol A. Corrigan                    of Civil Procedure section 703.150(d). That statute provides that at three-
+Hon. Samuel K. Feng
+Mr. David D. Fu                           year intervals beginning on April 1, 2013, the Judicial Council shall
+Hon. Brad R. Hill                         submit to the Legislature the amount by which the dollar amounts of the
+Ms. Rachel W. Hill
+Hon. Harold W. Hopp                       homestead exemptions in effect immediately before that date as provided
+Hon. Dalila Corral Lyons
+Ms. Gretchen Nelson                       in section 704.730(a) may be increased under the formula set forth in
+Mr. Maxwell V. Pritt                      section 703.150(e), should the Legislature approve such an adjustment.
+Hon. Thomas J. Umberg
+                                          The council notes, however, that it is no longer clear how to make that
+ADVISORY MEMBERS
+Hon. Rupert A. Byrdsong
+                                          calculation and, even if it were, the adjusted dollar amounts no longer
+Ms. Rebecca J. Fleming                    seem to be needed in light of recent legislation that provides for
+Mr. Kevin Harrigan
+Mr. Shawn C. Landry                       automatic adjustments of the homestead exemption amounts.
+Hon. Glenn Mondo
+Hon. Ann C. Moorman
+Hon. Theodore C. Zayner                   Since the Judicial Council last reported on potential adjustments to dollar
+                                          amounts of homestead exemptions in 2019, the Legislature amended
+MR. MARTIN HOSHINO                        section 704.730. (See Assem. Bill 1885; Stats. 2020, ch. 94.) The
+Administrative Director
+Judicial Council                          Legislature substantially increased the amounts of the homestead
+
+Ms. Cara L. Jenkins
+Ms. Erika Contreras
+Ms. Sue Parker
+March 30, 2022
+Page 2
+
+exemption effective January 1, 2021, and included in the amended statute provisions by which
+the amounts of the exemption automatically adjust every year based on changes in the California
+Consumer Price Index, starting January 1, 2022. (Code Civ. Proc. § 704.730(b).)
+
+Although the adjustments have now been made automatic, the Legislature did not, when
+amending section 704.730, eliminate the provision for triannual reports for potential adjustments.
+If the Legislature should continue to want the council to calculate and report on such
+adjustments, however, it is unclear how to calculate the requested dollar amounts, because the
+formula for annual adjustments in section 704.730(b) regarding homestead exemptions is
+different than the formula for triannual adjustments for other exemptions set forth in section
+703.150(e).
+
+    •    Section 703.150(e) requires the Judicial Council to calculate an adjustment based on the
+         change in the annual California Consumer Price Index for All Urban Consumers (CCPI)
+         for the prior three-year period ending December 31, to the dollar amount of exemptions
+         “in effect immediately before” April 1 of every third year.
+
+    •    Section 704.730(b) provides that, as of January 1, 2022, the amount of the homestead
+         exemptions shall adjust annually based on the change in the annual CCPI for the prior
+         fiscal year, published by the Department of Industrial Relations.
+
+To adjust the dollar amounts of the homestead exemptions in effect immediately before April 1,
+2022 (as required under section 703.150(e)), the council must first determine what those amounts
+are. Although section 704.730(b) provides that the amounts adjusted as of January 1, 2022 are
+based on the change in CCPI over the prior fiscal year, it is unclear what that change is. The
+Department of Industrial Relations updates the CCPI every two months, and provides an annual
+average for the calendar year, but does not publish a fiscal year CCPI. There is no definition of
+fiscal year in the Code of Civil Procedure; there is one in the Government Code, with the fiscal
+year beginning July 1 through June 30. However, because the Department of Industrial Relations
+does not publish a CCPI amount for July (it only publishes amounts for even numbered months),
+even using that definition does not clarify exactly how to calculate the adjusted amount. The
+dollar amounts of the homestead exemptions in section 704.730 could, as of January 1, 2022, be
+adjusted by 4.4% or 4.7%, or something else altogether, depending on what figures from the
+Department of Industrial Relations are considered to constitute CCPI for the prior fiscal year. 1
+
+1
+  Assuming the fiscal year is from July 1 to June 30, the change could be measured using the change in the figures
+published for June 2020 and June 2021 (4.4%) or for August 2020 (the first CCPI published in that fiscal year) and
+August 2021 (4.7%). Other options exist, such as the change in figures published for August 2020 and June 2021
+(the last CCPI during that fiscal year, but only 11 months later, with a 3.9% change). Calculating an annual CPI for
+
+Ms. Cara L. Jenkins
+Ms. Erika Contreras
+Ms. Sue Parker
+March 30, 2022
+Page 3
+
+Moreover, once the current homestead exemption amounts are calculated, applying the
+adjustments required in section 703.150 would result in duplicative adjustments because, unlike
+the other exemptions to which that section applies, the homestead exemptions have already been
+increased twice during the three-year period that is considered under 703.150, with one of the
+increases based directly on changes in CCPI within that period.
+
+For the above reasons, the council has not included specific dollar amounts in this report.
+However, the council reports that, should the Legislature decide to adjust the current homestead
+exemptions in section 704.730 based on the provisions for adjusting exemption amounts under
+section 703.150(e), the current dollar amounts of the homestead exemptions would be increased
+by 9.123%. The calculation for making the adjustments is attached.
+
+If you have any questions related to this report, please contact Deborah Brown, Chief Counsel, at
+415-865-7667, deborah.brown@jud.ca.gov.
+
+Sincerely,
+
+Martin Hoshino
+Administrative Director
+Judicial Council of California
+
+MH/AMR
+Attachment
+Links: Code Civ. Proc., § 703.150:
+       https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=703.150
+       .&lawCode=CCP
+       Code Civ. Proc., § 704.730:
+       https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=704.730
+       .&lawCode=CCP
+
+each of those periods (which is not a figure published by Department of Industrial Relations), and comparing it to an
+annual CPI from the prior fiscal year, could result in yet different percentages.
+
+Ms. Cara L. Jenkins
+Ms. Erika Contreras
+Ms. Sue Parker
+March 30, 2022
+Page 4
+
+cc:    Eric Dang, Counsel, Office of Senate President pro Tempore Toni G. Atkins
+       Alf Brandt, Senior Counsel, Office of Assembly Speaker Anthony Rendon
+       Shaun Naidu, Policy Consultant, Office of Assembly Speaker Anthony Rendon
+       Anita Lee, Principal Fiscal and Policy Analyst, Legislative Analyst’s Office
+       Gabriel Petek, Legislative Analyst, Legislative Analyst’s Office
+       Jessie Romine, Budget Analyst, Department of Finance
+       Margie Estrada, Chief Counsel, Senate Judiciary Committee
+       Mary Kennedy, Chief Counsel, Senate Public Safety Committee
+       Eric Csizmar, Consultant, Senate Republican Policy Office
+       Morgan Branch, Consultant, Senate Republican Policy Office
+       Alison Merrilees, Chief Counsel, Assembly Judiciary Committee
+       Sandy Uribe, Chief Counsel, Assembly Public Safety Committee
+       Jennifer Kim, Consultant, Assembly Budget Committee
+       Lyndsay Mitchell, Consultant, Assembly Republican Office of Policy & Budget
+       Gary Olson, Consultant, Assembly Republican Office of Policy & Budget
+       Daryl Thomas, Consultant, Assembly Republican Office of Policy & Budget
+       Amy Leach, Minute Clerk, Office of Assembly Chief Clerk
+       Cory T. Jasperson, Director, Governmental Affairs, Judicial Council
+       Jenniffer Herman, Administrative Coordinator, Governmental Affairs, Judicial Council
+
+Ms. Cara L. Jenkins
+Ms. Erika Contreras
+Ms. Sue Parker
+March 30, 2022
+Page 5
+
+                                          Attachment 1
+
+                      Calculation of Potential Increases to Dollar Amounts
+                        Under Code of Civil Procedure Section 704.730
+                                       (for April 1, 2022)
+
+Formula
+Under Code of Civil Procedure section 703.150(d) and (e), the potential adjustments to the dollar
+amount of the exemptions in sections 704.730 would be calculated as follows:
+
+   Adjusted                annual CCPI (2021) – annual CCPI (2018)                      Previous
+    dollar =                                                                 +1       ˟ dollar
+   amount                              annual CCPI (2018)                               amount
+
+Definition
+“CCPI” means the California Consumer Price Index for All Urban Consumers published by the
+Department of Industrial Relations, Division of Labor Statistics.
+
+Calculation (as of April 1, 2022)
+The calculation for potential adjustments to the dollar amounts in Code of Civil Procedure
+sections 704.730 et seq. is based on the following formula:
+
+    Adjusted             297.371 – 272.51                   Previous                   Previous
+                                              +1
+     dollar     =                                      ˟     dollar = 1.09123
+                                                                                  ˟     dollar
+    amount                    272.51                        amount                     amount
+
+The adjusted amounts for each of the exemption amounts in section 703.740 would be calculated
+by increasing the individual dollar amounts by 9.123 percent with each adjusted amount rounded
+to the nearest $25. (See Code Civ. Proc., § 703.150(e).)

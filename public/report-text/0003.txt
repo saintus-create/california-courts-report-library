@@ -1,0 +1,1952 @@
+Title: Report on the California Community Corrections Performance Incentives Act of 2009: Findings From the SB 678 Program (2026), as required under Penal Code section 1232 (October)
+Report ID: 0003
+Source PDF: https://courts.ca.gov/system/files/legislative-reports/lr-2026-ca-community-corrections-performance-incentives-act-2026.pdf
+Extraction method: Native selectable text extracted from the source PDF
+NOTICE: Text is a reading aid and may not preserve the source PDF layout. The linked source PDF is authoritative.
+
+--- TRANSCRIPT TEXT ---
+455 Golden Gate Avenue
+                                          October 19, 2026
+San Francisco, CA 94102-3688
+Tel. 415-865-4200
+Fax 415-865-4205                          Ms. Cara L. Jenkins
+courts.ca.gov                             Legislative Counsel
+                                          1021 O Street, Suite 3210
+H O N . P A T R I CI A G U E R R E R O
+                                          Sacramento, California 95814
+Chief Justice of California
+Chair of the Judicial Council
+                                          Ms. Erika Contreras
+HON. BRAD R. HILL                         Secretary of the Senate
+Chair, Executive and Planning Committee   State Capitol, Room 305
+                                          Sacramento, California 95814
+HON. STACY BOULWARE
+EURIE
+Chair, Legislation Committee              Ms. Sue Parker
+                                          Chief Clerk of the Assembly
+HON. TAMARA L. WOOD
+Chair, Rules Committee                    State Capitol, Room 319
+                                          Sacramento, California 95814
+H O N . M A R I A D . HE R N A N D E Z
+Chair, Technology Committee
+                                          Re: Report on the California Community Corrections Performance
+HON. ANN C. MOORMAN                       Incentives Act of 2009: Findings From the SB 678 Program (2026), as
+Chair, Judicial Branch Budget Committee
+                                          required under Penal Code section 1232
+Chair, Litigation Management Committee
+
+Ms. Marta Ann Alcumbrac
+                                          Dear Ms. Jenkins, Ms. Contreras, and Ms. Parker:
+Hon. Maria Lucy Armendariz
+Hon. Bunmi O. Awoniyi
+Hon. Carol A. Corrigan
+                                          Under Penal Code section 1232, the Judicial Council is submitting the
+Hon. Charles Crompton
+Hon. Judith K. Dulcich                    Report on the California Community Corrections Performance Incentives
+Hon. Mary J. Greenwood
+                                          Act of 2009: Findings From the SB 678 Program (2026) on Senate
+Hon. Ash Kalra
+Hon. Ricardo R. Ocampo                    Bill 678.
+Mr. Craig M. Peters
+Hon. Michael Rhoads
+Ms. Dena Stone                            If you have questions related to this report, please contact Francine
+Ms. Alekxia Torres Stallings
+                                          Byrne, Interim Director, Criminal Justice Services, at 415-865-8069.
+Hon. Thomas J. Umberg
+Hon. Eric J. Wersching
+                                          Sincerely,
+A D V I S OR Y M E M B E R S
+Hon. Nicole C. Bershon
+Ms. Kate Bieker
+Hon. Benjamin J. Cassady
+Hon. Rodney A. Cortez
+Mr. Chad Finke                            Michelle Curran
+Mr. Charles Johnson
+Mr. David W. Slayton
+                                          Administrative Director
+                                          Judicial Council
+MS. MICHELLE CURRAN
+Administrative Director
+Judicial Council
+
+MC/FB/rl
+Enclosure
+cc: Eric Dang, Counsel, Office of Senate President pro Tempore Mike McGuire
+     Emelyn Rodriguez, General Counsel, Office of Assembly Speaker Monique Limón
+     Shaun Naidu, Policy Consultant, Office of Assembly Speaker Robert Rivas
+     Drew Soderborg, Deputy Legislative Analyst, Legislative Analyst’s Office
+     Gabriel Petek, Legislative Analyst, Legislative Analyst’s Office
+     Mark Jimenez, Principal Program Budget Analyst, Department of Finance
+     Henry Ng, Budget Analyst, Department of Finance
+     Margie Estrada, Chief Counsel, Senate Judiciary Committee
+     Stephanie Jordan, Chief Counsel, Senate Public Safety Committee
+     Eric Csizmar, Consultant, Senate Republican Policy Office
+     Morgan Branch, Consultant, Senate Republican Policy Office
+     Nicholas Liedtke, Chief Counsel, Assembly Judiciary Committee
+     Andrew Ironside, Chief Counsel, Assembly Public Safety Committee
+     Nora Brackbill, Consultant, Senate Budget and Fiscal Review Committee
+     Jennifer Kim, Consultant, Assembly Budget Committee
+     Lyndsay Mitchell, Consultant, Assembly Republican Office of Policy & Budget
+     Gary Olson, Consultant, Assembly Republican Office of Policy & Budget
+     Elizabeth Enea, Consultant, Assembly Republican Office of Policy & Budget
+     Cory T. Jasperson, Director, Governmental Affairs, Judicial Council
+     Alona Daniliuk, Administrative Coordinator, Governmental Affairs, Judicial Council
+
+455 Golden Gate Avenue
+San Francisco, CA 94102-3688
+                                          Report title: Report on the California Community Corrections
+Tel. 415-865-4200                         Performance Incentives Act of 2009: Findings From the SB 678 Program
+Fax 415-865-4205                          (2026)
+courts.ca.gov
+
+                                          Statutory citation: Penal Code section 1232
+H O N . P A T R I CI A G U E R R E R O
+Chief Justice of California               Date of report: October 19, 2026
+Chair of the Judicial Council
+
+HON. BRAD R. HILL                         The Judicial Council has submitted a report to the Legislature in
+Chair, Executive and Planning Committee   accordance with Penal Code section 1232.
+HON. STACY BOULWARE
+EURIE                                     The following summary of the report is provided under the requirements
+Chair, Legislation Committee              of Government Code section 9795.
+HON. TAMARA L. WOOD
+Chair, Rules Committee                    The Judicial Council is required to submit a comprehensive report to the
+                                          Legislature and Governor on the implementation of Senate Bill 678,
+H O N . M A R I A D . HE R N A N D E Z
+                                          including information on the effectiveness of the SB 678 program. This
+Chair, Technology Committee
+                                          year’s report provides background on the SB 678 program and
+HON. ANN C. MOORMAN                       summarizes program results for calendar year 2025. The report also
+Chair, Judicial Branch Budget Committee
+Chair, Litigation Management Committee
+                                          describes the Judicial Council’s role in the collection, monitoring, and
+                                          reporting of program outcome and implementation data.
+Ms. Marta Ann Alcumbrac
+Hon. Maria Lucy Armendariz
+Hon. Bunmi O. Awoniyi                     The full report can be accessed on the “Reports and Publications” page of
+Hon. Carol A. Corrigan
+Hon. Charles Crompton
+                                          the California Courts website.
+Hon. Judith K. Dulcich
+Hon. Mary J. Greenwood
+Hon. Ash Kalra
+                                          A printed copy of the report may be obtained by calling 415-865-8994.
+Hon. Ricardo R. Ocampo
+Mr. Craig M. Peters
+Hon. Michael Rhoads
+Ms. Dena Stone
+Ms. Alekxia Torres Stallings
+Hon. Thomas J. Umberg
+Hon. Eric J. Wersching
+
+A D V I S OR Y M E M B E R S
+Hon. Nicole C. Bershon
+Ms. Kate Bieker
+Hon. Benjamin J. Cassady
+Hon. Rodney A. Cortez
+Mr. Chad Finke
+Mr. Charles Johnson
+Mr. David W. Slayton
+
+MS. MICHELLE CURRAN
+Administrative Director
+Judicial Council
+
+                      October 19, 2026
+
+Report on the
+California Community
+Corrections
+Performance Incentives
+Act of 2009
+Findings From the SB 678 Program
+(2026)
+
+JUDICIAL COUNCIL OF CALIFORNIA
+       Hon. Patricia Guerrero
+     Chief Justice of California and
+      Chair of the Judicial Council
+
+          Michelle Curran
+        Administrative Director
+          Judicial Council
+
+           Francine Byrne
+        Chief Operating Officer
+           Judicial Council
+
+   CRIMINAL JUSTICE SERVICES
+         Francine Byrne
+         Interim Director
+
+            Kevin Walker
+          Supervising Analyst
+
+            Robert Lower
+        Senior Research Analyst
+
+                                                      Table of Contents
+Executive Summary ........................................................................................................ 1
+Introduction .................................................................................................................... 3
+I.   Program Results ........................................................................................................ 6
+     A. SB 678 Program Impact on Revocation Rates and Public Safety Outcomes ................................. 6
+     B. Allocation of State Savings to County Probation Departments: Reported Use of Funds
+        for Evidence-Based Practices and Evaluation ...............................................................................12
+     C. Implementation of Evidence-Based Practices ...............................................................................17
+Conclusion .................................................................................................................... 20
+Appendix A: Percentage of Failure/Return-to-Prison Rates by County, 2018–2025 ... 21
+Appendix B: SB 678 Funding Methodology ................................................................. 24
+     Background...........................................................................................................................................24
+     Revised Funding Methodology, FY 2025–26 .......................................................................................24
+Appendix C: SB 678 Allocation Payments, FY 2020–21 to FY 2025–26, and Spending
+  by Category, FY 2024–25 ......................................................................................... 26
+Appendix D: SB 678 Monitoring, Reporting, and Evidence-Based Practice
+  Implementation ........................................................................................................ 31
+     Validated Risk and Needs Assessments ..............................................................................................33
+     Evidence-Based Supervision Practices ................................................................................................34
+     Programs, Treatment, Services, and Targeted Intervention ................................................................34
+     Collaboration Among Justice System Partners ....................................................................................35
+     Management and Administrative Practices ..........................................................................................36
+Appendix E: Performance Outcome Measures for the SB 678 Program ..................... 38
+     Supervision Policies, Procedures, Programs, or Practices That Were Eliminated or Added to Increase
+        the Use of Evidence-Based Practices in 2025 ...............................................................................40
+
+                                                                            ii
+
+                                 Executive Summary
+
+The California Community Corrections Performance Incentives Act of 2009 (Sen. Bill 678;
+Stats. 2009, ch. 608) was designed to alleviate state prison overcrowding and save state General
+Fund by reducing the number of adult felony probationers sent to state prison—and to meet these
+objectives without compromising public safety. The SB 678 program allocates a portion of state
+savings from reduced prison costs to county probation departments that implement evidence-
+based supervision practices and achieve a reduction in the number of locally supervised felony
+offenders revoked to state prison. The program has been successful in supporting the increased
+use of evidence-based practices by probation departments and lowering the percentage of
+individuals returned to custody without evident negative impact to public safety.
+
+By lowering the number of supervised offenders sent to state prison through the SB 678
+performance-based funding mechanism, the program has resulted in allocations to county
+probation departments ranging from $88.6 million to $138.3 million per fiscal year (FY), for a
+total of $1.8 billion—including $128 million in FY 2025–26 alone. In addition, in each of the
+years since the start of the SB 678 program, the state’s overall revocation rate has been lower
+than the original baseline rate of 7.9 percent. The number of offenders revoked has decreased,
+and California’s crime rates have remained below the 2008 baseline levels, suggesting that
+public safety has not been negatively affected by the SB 678 program.
+
+A fundamental component of SB 678 is the implementation of evidence-based supervision
+practices by county probation departments. SB 678 defines evidence-based practices as
+“supervision policies, procedures, programs, and practices demonstrated by scientific research to
+reduce recidivism among individuals under probation, parole, or postrelease supervision.”1
+Although no probation department in the state has fully implemented evidence-based practices in
+all facets of supervision, findings from an annual survey indicate that the SB 678 program has
+been highly successful in increasing the levels of evidence-based practice implementation
+throughout the state. All components of evidence-based practices measured in the survey are
+substantially higher than they were at baseline when the program began. The Judicial Council
+also collected additional information on how a sample of county probation departments have
+spent their SB 678 program funds to implement evidence-based practices and ensure that the
+funding is being used appropriately in the past year, details of which are presented in this report.
+
+California has made significant changes in criminal justice policies since SB 678 was passed in
+2009. These changes prompted modifications to the SB 678 allocation methodology and data
+collection processes. The COVID-19 pandemic disrupted local practices and data collection
+capacity. From FY 2021–22 through FY 2024–25, the Legislature departed from incentive
+payments based on probation failures data and instead used a set allocation amount based on
+previous years’ payments for each county to ensure continued funding for evidence-based
+
+1
+    Pen. Code, § 1229(d).
+
+                                                 1
+
+programs. For FY 2025–26, the Legislature enacted a new, revised version of the allocation
+formula, again based on the probation failure-to-prison rate that county departments submit
+quarterly. In that same year, the Judicial Council began gathering additional information from
+county probation departments through its annual assessment and site visits to ensure that funding
+was used effectively to support program goals and outcomes.
+
+In calendar year 2025, the statewide probation failure-to-prison rate remained at one of the lower
+levels on record after its decline the previous year. Statewide felony probation populations
+remained significantly lower than their pre-pandemic levels as well.
+
+Since its inception in 2009, SB 678 has matured from a program that focused on implementing
+evidence-based practices to one that focuses on their sustainability and expansion. Many of the
+recommendations made by the Judicial Council in previous years have been realized.
+
+                                                2
+
+                                               Introduction
+
+The California Community Corrections Performance Incentives Act of 2009 (implementation of
+which is hereafter referred to as the “SB 678 program”) is designed to alleviate state prison
+overcrowding and save state General Fund by reducing the number of county-supervised adult
+felony offenders sent to state prison for committing new crimes or violating the terms of their
+supervision and to meet these objectives without compromising public safety. The SB 678
+program allocates a portion of reduced incarceration costs to county probation departments to
+support the use of evidence-based supervision practices and achieve a reduction in the number of
+supervised felony offenders who are revoked to state prison or sent to state prison on a new
+charge.
+
+Through the SB 678 performance-based funding mechanism, county probation departments have
+received over $1.8 billion since program inception, including allocations totaling $128 million in
+fiscal year (FY) 2025–26. Allocations to county probation departments have ranged from
+$88.6 million to $138.3 million per fiscal year.
+
+The Legislature tasked the Judicial Council with reporting annually on the implementation and
+outcomes of the SB 678 program. This report:
+
+      •   Presents a brief background on the SB 678 program and documents changes made to
+          the program due to criminal justice policy changes and the impact of the COVID-19
+          pandemic;
+
+      •   Provides results from the first 17 years of the program, including the impact of the
+          SB 678 program on revocation rates, the amount of state savings from the reduction in
+          revocations to prison, and funding allocations to the counties; and
+
+      •   Provides information on trends in public safety and the reported use of funds and
+          evidence-based practices by county probation departments.
+
+Courts have the authority to order defendants to be placed on probation (a judicially imposed
+suspension of sentence and a form of community supervision) in lieu of a long-term jail or prison
+sentence.2 If an individual successfully completes probation without a violation or a new charge,
+the probationer will not be required to serve any further custody time in jail or prison. If the
+individual violates the conditions of supervision or commits a new offense, supervision may be
+revoked and the individual sent to state prison or county jail, resulting in incarceration costs to
+the state or county.
+
+2
+ Pen. Code, § 1228(c): “Probation is a judicially imposed suspension of sentence that attempts to supervise, treat,
+and rehabilitate offenders while they remain in the community under the supervision of the probation department.
+Probation is a linchpin of the criminal justice system, closely aligned with the courts, and plays a central role in
+promoting public safety in California’s communities.”
+
+                                                           3
+
+Each of California’s 58 counties administers its own adult felony probation system.3 In a 2009
+report, the Legislative Analyst’s Office (LAO) estimated that 40 percent of new prison
+admissions from the courts were the result of probation revocations.4 The report also noted that
+in the preceding years, many county probation departments had insufficient resources to
+implement evidence-based probation supervision practices that could help reduce probation
+failures.5 The LAO recommended creation of a program to provide counties with a financial
+incentive to improve their community corrections practices and lower their probation failure
+rates.
+
+Subsequently, in 2009, the Legislature enacted the California Community Corrections
+Performance Incentives Act (SB 678) with bipartisan support. This legislation created an
+incentive program designed to improve public safety, alleviate state prison overcrowding, and
+save state General Fund by supporting effective supervision practices and reducing the number
+of adult felony probationers sent to state prison for committing new crimes or violating the terms
+of probation.
+
+In FY 2009–10, the state Legislature appropriated $45 million for county probation departments
+to begin expanding the use of evidence-based practices with adult felony probationers. After the
+first year of the program, probation departments received a portion of the state’s savings
+attributed to avoided incarceration costs resulting from a reduction in the probation failure rate
+(PFR) compared to a baseline PFR.6
+
+The amount of savings the state shared with probation departments each year was originally
+determined by each county’s improvement in its probation failure rate as compared to its
+2006–2008 baseline rate.7 A county that sent fewer individuals to prison than would be expected
+(applying its baseline rate to the current year’s felony probation population) would receive a
+
+3
+ Probation differs from parole, which is a form of supervision that takes place upon release from prison for
+specified offenders and is administered by the California Department of Corrections and Rehabilitation.
+4
+    Legislative Analyst’s Office, Achieving Better Outcomes for Adult Probation (May 2009), pp. 19–20.
+5
+ Evidence-based practices are defined as “supervision policies, procedures, programs, and practices demonstrated
+by scientific research to reduce recidivism among individuals under local supervision.” (Pen. Code, § 1229(d).)
+6
+  Pen. Code, § 1233.1(a). The PFR was initially defined in statute as the number of adult felony probationers
+revoked to state prison in a year as a percentage of the average probation population during the same year.
+7
+  The baseline probation failure rate is a weighted average of the PFR in 2006, 2007, and 2008. After the conclusion
+of each calendar year, the California director of finance—in consultation with the California Department of
+Corrections and Rehabilitation, Joint Legislative Budget Committee, Chief Probation Officers of California, and
+Judicial Council—calculates for that calendar year an estimate of the number of adult felony offenders, supervised
+by probation, that each county successfully prevented from being sent to prison (or to jail, following Realignment)
+based on the reduction in the county’s return-to-prison rate. In making this estimate, the director of finance is
+required to adjust the calculations to account for changes in each county’s adult felony caseload in the most recently
+completed calendar year, as compared to the county’s adult felony population during the baseline period. (Pen.
+Code, § 1233.1(c), (d).)
+
+                                                          4
+
+share of the state savings from reduced incarceration costs.8 Counties that were unsuccessful in
+reducing their PFRs were also provided with a small amount of funding to bolster their efforts to
+implement evidence-based practices and reduce recidivism, while counties with PFRs more than
+50 percent below the statewide average were given high-performance awards to support the
+ongoing use of evidence-based practices in counties.9
+
+There have been numerous policy changes since the original implementation of SB 678 that
+impacted the program and how its funds are allocated to counties. These include 2011 Public
+Safety Realignment, which restricted the ability of counties to sentence individuals to state
+prison for probation failure convictions; Proposition 47 in 2014,10 which reduced certain crimes
+from felony to misdemeanor status, allowed for retroactive application, and resulted in reducing
+the felony probation population; and Assembly Bill 1950 in 2020, which introduced new limits
+to the lengths of probation terms that could be imposed. Changes to the SB 678 allocations and
+data collection reflecting these changes include the incorporation of mandatory supervision and
+postrelease community supervision (PRCS) populations and a focus on admissions to prison
+instead of probation failures. In addition, the COVID-19 pandemic had a substantial impact on
+program activities, resulting in allocations for FY 2021–22 through FY 2024–25 determined not
+by allocation formula but by a schedule given in Penal Code section 1233.12. In 2025 the
+Legislature introduced a new allocation formula to determine county probation department
+funding based on reported felony probation population and prison commitment data.
+
+County departments have also seen their roles and responsibilities change, and in many cases
+increase, in conjunction with other statewide policy changes since 2009 that do not necessarily
+impact the felony probation population directly, as with the above. Nearly all county probation
+departments play some role in assessment and supervision of those booked and released from the
+local jail on certain types of pretrial release granted by the county superior court. Additionally,
+changes in state law have led to an increase in pretrial diversion programs, which often require
+some level of supervision.
+
+Finally, Proposition 36, passed by the voters in 2024, will both impact felony probation
+populations, by reversing some of the sentencing changes that Proposition 47 introduced, and
+add to the non-sentenced population under probation department supervision, by increasing the
+numbers of those eligible for diversion programs statewide.
+
+8
+  Depending on how a county’s PFR compared to the statewide average, a county received either 40 or 45 percent of
+the state savings. Counties with a PFR no more than 25 percent above the statewide PFR received 45 percent of the
+state savings. Counties with a PFR greater than 25 percent above the statewide PFR received 40 percent of the state
+savings.
+9
+ From FY 2010–11 to FY 2014–15, these awards were funded with 5 percent of the overall savings to the state. A
+county could receive an award based on state incarceration cost savings, or a high-performance grant payment, but
+not both; the county could choose which award to receive in a year when it qualified for both.
+10
+     Prop. 47 was approved by the voters at the November 2014 general election.
+
+                                                          5
+
+                                        I.    Program Results
+
+The analysis of SB 678’s effectiveness is guided by the Legislature’s stated intent11 and
+summarized in three overarching questions:
+
+      •   How did the SB 678 program affect revocation rates, and what was the effect on public
+          safety?
+
+      •   Did the state save money because of reductions in locally supervised populations sent
+          to state prison, and was a portion of these savings directed to county probation
+          departments to implement evidence-based practices?
+
+      •   Did county probation departments implement evidence-based practices, and how did
+          these practices affect the outcomes of locally supervised populations?
+
+A. SB 678 Program Impact on Revocation Rates and Public Safety Outcomes
+
+Revocation rates during the SB 678 program
+Changes in criminal justice policies and the SB 678 funding formula have altered the way
+program effectiveness is measured.12 The following analysis focuses mainly on the adult felony
+probation population because data on this group have been tracked since the project inception;
+however, some data on the supervised populations created after Realignment are also displayed.
+
+Because of the COVID-19 pandemic and its effect on supervision and correction practices,
+statewide rates of revocation to prison and revocation to jail declined significantly in 2020. In
+2025 the revocation-to-prison figure (2.4 percent) leveled off after declining the previous year
+(Figure 1). The rate for 2025 is the second lowest of any year since the SB 678 program began,
+
+11
+  “Providing sustainable funding for improved, evidence-based probation supervision practices and capacities will
+improve public safety outcomes among adult felons who are on probation. Improving felony probation performance,
+measured by a reduction in felony probationers who are sent to prison because they were revoked on probation or
+convicted of another crime while on probation, will reduce the number of new admissions to state prison, saving
+taxpayer dollars and allowing a portion of those state savings to be redirected to probation for investing in
+community corrections programs.” (Pen. Code, § 1228(d).)
+12
+   The SB 678 program’s effectiveness was originally measured annually by comparing each probation department’s
+probation failure rate (the percentage of felony probationers sent to prison) to a baseline period before the program
+was implemented (a weighted average of the PFR in 2006, 2007, and 2008). The return-to-prison rate was initially
+calculated as the total number of adult felony probationers sent to prison in the year as a percentage of the average
+statewide adult felony probation population for that year. (Pen. Code, § 1233.1(b).) Penal Code section 1233.1(b)
+was revised by Senate Bill 105 (Stats. 2013, ch. 310) to include commitments to county jail under section 1170(h)
+and to place this formula in effect each year, beginning with calendar year 2013. Section 1233.1(c) was also revised
+by SB 105 to include felony probationers sent to state prison or county jail and to place this revised county probation
+failure rate formula in effect each year, beginning with calendar year 2013.
+
+                                                          6
+
+behind only that for 2020. The statewide revocation rate for prison and jail (3.8 percent) was
+down slightly from what was seen in 2024 (3.9 percent).13
+
+FIGURE 1. PERCENTAGE OF FELONY PROBATION INCARCERATION RATES
+
+     9.0%
+            7.9%
+
+                                                                                            COVID-19
+                                                        Prop. 47
+     8.0%
+
+     7.0%          6.1%         5.9%
+     6.0%             5.5% 5.4%      5.6%                                 5.5% 5.5% 5.6%
+                                                                   5.1%
+     5.0%                                               4.2%                                                       4.3%
+                                                                                                           4.0%           3.9% 3.8%
+     4.0%
+                                                                                                   3.6%
+                                                                                                3.1%
+     3.0%
+                       Realignment
+
+                                                                                     3.1%
+     2.0%                            2.6%
+                                            2.9%                   2.9% 3.1% 3.1%                                  2.8%
+                                                   2.6% 2.5%                                           2.4% 2.6%          2.4% 2.4%
+     1.0%                                                                                   1.9%
+
+     0.0%
+
+                                                      Prison & Jail               Prison Only
+
+Source: Probation revocation data reported by probation departments to the Judicial Council.
+
+Note: Incarceration rate includes only those supervised under adult felony probation.
+
+The proportion of revocations to incarceration to prison rather than to jail was also constant from
+that seen for 2024 (see Figure 2, noting the lower overall instances of these revocations for
+2020–2025 than for previous years).
+
+13
+  See Appendix A: Percentage of Failure/Return-to-Prison Rates by County for each county probation department’s
+annual rates from 2018 through 2024.
+
+                                                                              7
+
+FIGURE 2. PERCENTAGE OF FELONY PROBATION FAILURES TO JAIL AND PRISON
+
+  n=17,157 n=18,384 n=17,176 n=11,833 n=13,633 n=14,725 n=14,564 n=14,741 n=7,879 n=8,394 n=9,046 n=9,882 n=8,866   n=8,498
+
+                                                                         37%      35%     35%      36%      38%      38%
+                              41%     44%      44%      44%     44%
+    52%     51%      54%
+
+                                                                         63%      65%     65%      64%      62%      62%
+                              59%     56%      56%      56%     56%
+    48%     49%      46%
+
+    2012    2013    2014     2015     2016    2017     2018 2019 2020            2021     2022     2023    2024     2025
+                                                        Prison Jail
+
+Source: Revocation data reported by probation departments to the Judicial Council.
+
+Note: Chart includes only those supervised under adult felony probation.
+
+Following Realignment, Senate Bill 85 (Stats. 2015, ch. 26) revised the SB 678 program to
+include all supervised felony populations—under felony probation, postrelease community
+supervision, and mandatory supervision—and to focus exclusively on revocations to state prison.
+These additional supervision categories were added to the quarterly data reported by probation
+departments. Revocation-to-prison rates (RPR) for all supervision types are shown in Figure 3.
+
+                                                                  8
+
+FIGURE 3. FELONY SUPERVISION REVOCATION-TO-PRISON RATES
+
+                      Overall                                          Felony Probation
+ 8%                                                          8%
+
+ 6%                                                          6%
+
+ 4%                                                          4%
+
+ 2%                                                          2%
+
+ 0%                                                          0%
+
+       Mandatory Supervision                                                         PRCS
+ 8%                                                          8%
+
+ 6%                                                          6%
+
+ 4%                                                          4%
+
+ 2%                                                          2%
+
+ 0%                                                          0%
+
+Source: Revocation data reported by probation departments to the Judicial Council.
+
+PRCS = postrelease community supervision.
+
+When reporting on all felony supervision types that began in 2013, the combined RPR (including
+all supervision types) averaged 3.2 percent. There was an uptick in RPR across all supervision
+types between 2015 and 2019, with the overall rate approaching 3.6 percent of the average
+felony supervision population. In 2025 the overall revocation-to-prison rate remained constant
+with the previous year’s rate. The overall rate largely reflects the felony probation population’s
+rate, due to that population composing 83 percent of the total population. The rate for the
+postrelease community supervision population in California (6.5 percent) was up slightly in 2025
+from what it was in 2024 but remained lower than the three years prior to that. The 2025
+revocation-to-prison rate for the mandatory supervision population (1.9 percent) was down
+slightly from the 2024 rate. Overall RPR rates by county from 2018 through 2025 are found in
+Table A.1. of Appendix A.
+
+For the third year in a row, the share of the overall felony supervision population that represents
+those on postrelease community supervision grew slightly in 2025 to 13.8 percent, the highest
+
+                                                         9
+
+share seen. The proportions representing the felony probation and mandatory supervision
+populations were both down slightly as a result (see Figure 4).
+
+FIGURE 4. AVERAGE POPULATION DISTRIBUTION BY SUPERVISION TYPE, 2025
+
+               PRCS
+               36,966
+                14%
+ Mandatory
+ Supervision
+    7,506
+     3%
+
+                                               Felony
+                                              Probation
+                                               222,497
+                                                 83%
+
+Source: Quarterly population data reported by probation departments to the Judicial Council.
+
+Risk level of locally supervised populations
+An important tenet of evidence-based practices in probation relates to ensuring that a
+probationer’s assessed risk level informs supervision practices, with the highest-risk individuals
+receiving the most intensive supervision. Distribution of risk levels in 2025 was mostly
+consistent with those seen from 2022 through 2024, with individuals assessed as low risk again
+making up the largest group (Figure 5).14
+
+14
+  See notes for Table , Reported Use of Funds for Evidence-Based Practices, for a list of county probation
+departments and years for which survey responses were missing.
+
+                                                          10
+
+FIGURE 5. PERCENTAGE OF SUPERVISED CASELOAD BY RISK LEVEL
+
+     45%
+
+     40%
+
+     35%
+
+     30%
+
+     25%
+
+     20%
+
+     15%
+                  Realignment
+
+     10%
+
+                                                                                                           COVID-19
+                                                          Prop. 47
+
+                                                                                                                         AB 1950
+     5%
+
+     0%
+                                                                                                  2018
+                                                                                 2016
+
+                                                                                        2017
+
+                                                                                                         2019
+
+                                                                                                                      2020
+
+                                                                                                                                     2021
+
+                                                                                                                                               2022
+
+                                                                                                                                                      2023
+
+                                                                                                                                                             2024
+
+                                                                                                                                                                    2025
+            FY 10-11
+
+                                FY 11-12
+
+                                           FY 12-13
+
+                                                      FY 13-14
+
+                                                                      FY 14-15
+
+                                                                     Low Risk                  Medium Risk                         High Risk
+
+Source: Implementation of Evidence-Based Practices: Annual Assessment Survey (data reported by probation
+departments to the Judicial Council).
+
+Notes: Percentages represent statewide averages. Caseload includes those supervised under felony probation,
+mandatory supervision, and postrelease community supervision.
+
+SB 678 program and public safety outcomes
+The Legislature designed the SB 678 program to save state funds and improve the effectiveness
+of community supervision practices without compromising public safety.15 The sweeping
+changes to the criminal justice system over the past 17 years, including Public Safety
+Realignment and Proposition 47, make it impossible to isolate and measure the impact of the
+SB 678 program on public safety. However, data suggest that public safety has not been
+compromised in the years since the program was initially implemented.
+
+Data presented in Figure 6 indicate that the property crime rate per 100,000 population in
+California has continued to decrease for the third straight year to its lowest rate since SB 678 was
+enacted (1,785.8). The violent crime rate fell for the second straight year to 431.1 per
+100,000 population. Annual increases or decreases in the rates for these broad categories of
+
+15
+     Pen. Code, §§ 1228(c), 1229(c)(1).
+
+                                                                                                 11
+
+crimes at the statewide level are influenced by a complex array of underlying factors that can be
+difficult to fully measure or isolate.
+
+FIGURE 6. PROPERTY AND VIOLENT CRIME RATES IN CALIFORNIA
+
+                                      3,500
+                                              3,043
+      Crimes per 100,000 population
+
+                                      3,000                              2,773
+                                                                                           2,620
+                                      2,500                                                                   2,290           2,314
+                                                       2,715
+                                                                 2,594                             2,491
+                                                                                   2,459
+                                      2,000
+                                                                                                                      2,114
+                                      1,500                                                                                                 1,786
+
+                                      1,000
+                                              524       471              425                        451                               511
+                                       500
+                                                                  413              393                         434                          431
+                                         0
+                                              2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+
+                                                                           Property Crimes         Violent Crimes
+
+Source: California Department of Justice, Office of the Attorney General, Crime in California, 2025 (Table 1).
+
+B. Allocation of State Savings to County Probation Departments: Reported Use
+   of Funds for Evidence-Based Practices and Evaluation
+
+State savings and allocation to county probation departments
+The SB 678 program has been effective in reducing state General Fund expenditures associated
+with incarceration. Past iterations of the SB 678 funding model have been outlined in detail in
+previous reports to the Legislature on the SB 678 program.16 The new SB 678 funding formula in
+place beginning with FY 2025–26 has three funding components and is discussed in greater
+detail in Appendix B.
+
+16
+     Previous reports are available on the “Reports to the Legislature” webpage on the California Courts website.
+
+                                                                                           12
+
+TABLE 1. REPORTED USE OF SB 678 FUNDS FOR EVIDENCE-BASED PRACTICES AS AVERAGE PERCENTAGE
+SPENT PER CALENDAR YEAR
+
+ Spending                 CY 2018     CY 2019     CY 2020         CY 2021    CY 2022    CY 2023    CY 2024     CY 2025
+ Category                 (N = 52)    (N = 49)    (N = 58)        (N = 58)   (N = 49)   (N = 54)   (N = 58)    (N = 58)
+
+ Hiring, support,
+ and/or retention of
+                             59          57          63             60         58         57          59           57
+ case-carrying
+ officers/supervisors
+ Evidence-based
+                             18          17          16             16         17         18          19           20
+ treatment programs
+ Improvement of data
+                             4            5           4              5          5          6           4           5
+ collection and use
+ Use of risk and
+                             6            6           4              6          6          4           4           4
+ needs assessment
+ Use/implementation
+ of intermediate             3            4           3              5          5          4           4           4
+ sanctions
+ Evidence-based
+ practices training for      3            4           3              3          4          4           4           3
+ officers/supervisors
+ Other evidence-
+                             7            8           7              6          6          7           7           7
+ based practices1
+
+Notes: The following counties provided incomplete or invalid responses to these questions and were excluded from
+these analyses:
+CY 2018—El Dorado, Glenn, Los Angeles, Mendocino, Stanislaus, Tehama
+CY 2019—Del Norte, El Dorado, Glenn, Inyo, Kings, Los Angeles, Modoc, San Diego, Santa Cruz
+CY 2022—Amador, Glenn, Imperial, Mariposa, Modoc, Mono, San Joaquin, Shasta, Trinity
+CY 2023—El Dorado, Mariposa, Sacramento, Santa Cruz
+1
+  Includes operational costs, administration and clerical support, materials, incentives, and associated startup costs. A
+number of counties reported placing some funds in a reserve account for program maintenance, additional positions,
+and services related to their SB 678 program.
+
+Supporting program compliance: Probation departments’ reported use of funds for
+evidence-based practices and evaluation
+The State Controller’s Office allocates SB 678 funding directly to the counties, and the Judicial
+Council has no mechanism in place, nor governing authority, to audit the specific use of these
+funds. The Judicial Council annually conducts assessments of county probation departments to
+measure implementation of evidence-based practices, however, and requires probation
+departments to provide information on how the funds are used. Additionally, site visits are
+conducted annually to ensure that the departments continue to use program funding to support
+program objectives. This section provides information on how the funding was used as well as
+summaries of site visits conducted in the past year.
+
+                                                             13
+
+County probation departments across California reported17 using SB 678 program funds to
+implement a variety of evidence-based practices (Table 1).18 The Judicial Council uses probation
+departments’ responses to an annual, standardized survey to provide context for the ways in
+which resources are allocated. In addition, a sample of county departments are selected during
+some years, including in 2025 and 2026, for follow-up interviews in which they provide
+additional detail and context about their experience with the SB 678 program. These interviews
+include questions about the use of SB 678 funds as well as changes in and challenges with the
+use of various evidence-based practices they have reported using previously. Findings from some
+of these interviews can be found below.
+
+In 2025, for the first time, the Legislature mandated counties report the amount of SB 678
+funding spent on each type of evidence-based practice in addition to the percentage of spending.
+Given the wide range of allocation amounts between counties of different sizes, the overall
+amount of money spent statewide differs from the average percentage each county is spending on
+each of the categories listed in Table 1. See Table C.2 in Appendix C for the dollar amounts
+departments reported spending on each of the evidence-based practice categories.
+
+Probation departments have consistently reported using most of their SB 678 funds on the hiring,
+retention, and training of probation officers to supervise moderate- and high-risk probationers
+consistent with evidence-based practices. The number of officers supervising those on probation
+is the primary way departments can control the number of individuals each officer is supervising
+at any given time. Research has shown that reducing this ratio of supervised population to
+supervising officers, also known as caseload sizes, can improve the outcomes for those being
+supervised.19 Smaller caseload sizes provide supervising officers with more capacity to
+implement other evidence-based practices for all of the individuals assigned to them. The
+
+17
+  Each year, the Judicial Council surveys probation departments through the Implementation of Evidence-Based
+Practices: Annual Assessment Survey. This assessment requires each probation department to measure its current
+level of implementation of evidence-based practices, as well as the programs and practices used or funded during the
+previous fiscal year. The annual assessment is used to satisfy the outcome-based reporting requirements outlined in
+SB 678. (See Pen. Code, § 1231(b).) This survey also fulfills the requirement in Penal Code section 1231(c) that
+counties provide an annual written report to the Judicial Council. The annual assessment has been administered each
+year beginning in FY 2010–11. In 2016 the report time frame was revised to the calendar year rather than fiscal
+year.
+18
+  Caution is advised when interpreting these results. Spending categories are neither mutually exclusive nor
+exhaustive. For example, funds for support of officers may be used for training or for the improvement of data
+collection because case-carrying officers often perform these data collection functions. Reported proportions are
+representative of the SB 678 funds spent on the implementation of evidence-based practices, not the amount of
+funds received.
+19
+  See, e.g., Sarah Kuck Jalbert and William Rhodes, “Reduced caseloads improve probation outcomes” (July 2012)
+35 Journal of Crime and Justice 221–238.
+
+                                                         14
+
+Judicial Council collects data that can be used to determine average caseload sizes. These
+figures, as of the last day of each calendar year, can be found in Table .20
+
+TABLE 2. AVERAGE STATEWIDE CASELOAD SIZE BY YEAR, MODERATE TO HIGH RISK
+
+                       2017       2018      2019      2020       2021      2022      2023       2024       2025
+
+        Average
+     caseload size
+       statewide,       43.4      48.7      45.0       37.0      29.1      24.4       32.2      34.3       36.4
+      moderate to
+        high risk
+
+Source: Implementation of Evidence-Based Practices: Annual Assessment Survey (data reported by probation
+departments to the Judicial Council).
+
+Probation departments also report using a sizable proportion of their SB 678 funds on evidence-
+based treatment programs and services. The departments reported spending funds on five major
+categories of treatment programs and services:
+
+       •   Cognitive behavioral therapy
+       •   Outpatient substance abuse treatment programs
+       •   Day reporting centers
+       •   Vocational training/job readiness programs
+       •   Other treatment programs/services
+
+In the past year, the Judicial Council conducted site visits to the following counties to ensure that
+probation department are using SB 678 funding to implement evidence-based practices: Contra
+Costa, San Benito, San Luis Obispo, Santa Barbara, and Santa Clara.
+
+Contra Costa County Probation Department collaborates with local partners to implement
+evidence-based practices and ensure their adherence to best practices. Through its Office of
+Reentry and Justice, the probation department takes an active role in helping its contracted
+providers to best meet the needs of supervisees referred to them. Providers are given direct
+support to help them understand, on an individual level, how referred services meet a particular
+need as determined by probation. This process also involves the collection and use of data to
+measure effectiveness of programs and guide decision-making. Requiring data collection for the
+purpose of evaluation is a practice that is embedded in the contracts the county uses to engage
+with local service providers. The county also works with private contractors specializing in
+policy evaluation to study program effectiveness and identify the types of interventions to best
+help the department ensure supervisees’ identified needs are met.
+
+20
+  The American Probation and Parole Association recommends a standard ratio of 50:1 cases to staff for this
+population. American Probation and Parole Association, National Standards for Community Supervision (June
+2024), Standard 6.3, p. 77.
+
+                                                       15
+
+On-site monitoring to ensure adherence to best practices, another requirement that is written into
+the contracts, is undertaken by the county to ensure fidelity to the identified intervention model.
+Ongoing communication and monitoring to assess contractors' adherence to best practices
+ensures fidelity and alignment with the identified intervention model. Finally, there exists a
+strong level of collaboration with the local superior court to respond to violations and
+revocations in ways that further support the department’s goals of ensuring public safety using
+the least restrictive means possible.
+
+San Benito County Probation Department has focused on improving its use of evidence-based
+practices in the past five years. The department now uses a strength-based and trauma-informed
+care lens in assessing, developing case plans for, and working with those under its supervision.
+The department observed that a formal case-planning process established during that time has
+benefited both supervising officers, illustrating to them how they can better benefit those they are
+supervising through individualized treatment planning, and those being supervised, resulting in
+more buy-in to the plans in place. In keeping with proven evidence-based practices, the
+department has built a graduated sanctions matrix in recent years. This practice ensures
+consistency and fairness in responses to supervisee behavior. The Judicial Council learned that
+the department’s use of the matrix has also improved the collaborative relationship between
+probation and the court in responding to that behavior.
+
+San Luis Obispo County Probation Department allocates SB 678 funds to a full-time
+evaluator position to conduct regular examinations of department practices and perform
+evaluations of its adopted programs. The department has formed a collaborative relationship with
+the University of California, Santa Barbara, which has allowed it to produce validation studies
+conducted locally for multiple risk assessments that are in use by the department, including the
+Level of Service/Case Management Inventory. The department has plans to continue this
+collaboration to perform additional validation studies in the future.
+
+Another portion of the funding helps support an information technology position to assist with
+pulling data for evaluations and creating reports for supervisors to review with staff—this helps
+break down data silos and increase the usage of data in monitoring supervision practices. The
+department also reports that the use of evidence-based practices in San Luis Obispo County starts
+with training officers in practices such as cognitive behavioral therapy and motivational
+interviewing, including the practice of interactive journaling to guide supervisees toward positive
+behavioral change as part of their case plan.
+
+Santa Clara County Probation Department has a dedicated Research and Development unit,
+the purpose of which is to perform evaluations of its practices and programs to ensure that
+evidence-based practices are used. This unit is responsible for developing evaluation plans,
+collecting data, and conducting evaluative research. To assist in these research efforts, as well as
+to support the flow of information that may assist in the implementation of effective supervision
+and treatment practices, the department has entered into collaborative data-sharing agreements
+with local and state partners. These partnerships have allowed the department to gather the
+outcome data necessary for its program evaluations and to inform its practices. Evaluation results
+
+                                                16
+
+are distributed to staff throughout the department and are often also included in reports that are
+shared with the county board of supervisors.
+
+Collaboration with outside agencies such as the superior court, the Department of Reentry
+Services, county behavioral health, and the Sheriff’s Office strengthens the department’s ability
+to engage with supervisees. Data shared with the probation department on supervisees’ use of
+programs and services can also be used to drive supervision decisions on a case-by-case basis,
+for example by giving the department access to information about people following through on
+their referrals. This allows the probation department to follow up more quickly when contacts
+have not been made, reduce the lag in connecting supervisees to services, and adjust the level of
+treatment provided as needed.
+
+C. Implementation of Evidence-Based Practices
+The SB 678 program was designed specifically to improve the effectiveness of probation
+departments’ supervision practices through increased use of evidence-based practices. The
+SB 678 program recognizes five areas of evidence-based practices as most critical for
+implementation for county probation departments:21
+
+      •   Use of risk and needs assessments
+      •   Effective supervision practices
+      •   Collaboration with justice partners
+      •   Effective management and supervision
+      •   Effective treatment and intervention
+
+More information about each of these areas can be found in Appendix D. To measure probation
+departments’ self-reported evidence-based practice implementation levels22 and changes in
+evidence-based practice implementation over time,23 the Judicial Council created the
+Implementation of Evidence-Based Practices: Annual Assessment Survey.24 Each probation
+department is required to provide assessment results annually to the Judicial Council. This
+
+22
+   The annual assessment includes 41 scaled items designed to measure the level in which specific evidence-based
+practice focus areas have been implemented by probation departments. Scaled items are scored on a four-point scale
+from 0 to 3, with 3 as a gold standard for a given aspect of evidence-based practice. Implementation levels for the
+five evidence-based practice categories are calculated by adding a department’s responses in a particular category
+and dividing that sum by the total possible points for that category. Overall evidence-based practice implementation
+levels for each probation department are calculated by taking the average of a department’s scores across the five
+evidence-based practice categories.
+23
+   Increases in the self-reported levels of evidence-based practice implementation have flattened over time given the
+structure of the annual assessment’s scoring scheme. It may be challenging for counties to achieve the gold standard
+across multiple items and categories. As a result, increases in the percentage change in evidence-based practice
+implementation in the future may be smaller than those reported in the current or previous years.
+24
+  Because the survey was developed before Realignment, it initially focused solely on the felony probation
+supervision population. Beginning in 2014, probation departments were asked about their use of evidence-based
+practices in supervising all felony populations, including individuals on mandatory supervision and PRCS.
+
+                                                         17
+
+survey is based on extensive research and consultation with leading experts in the study of
+probation practices and contains items related to quantitative measures of departments’
+implementation of certain established evidence-based practices as well as descriptions of various
+levels of implementation of certain practices that departments can choose between to best match
+the way these are implemented locally.
+
+The annual assessment survey relies on the county probation departments to conduct their own
+internal research into these levels of implementation and report those to the Judicial Council. For
+the 2025 survey, new SB 678 outcome reporting requirements that were added to statute by the
+Legislature25 were included for the first time. These provided additional levels of detail for
+certain information that had been asked about previously: the numbers of individuals supervised
+according to evidence-based practices, in addition to a percentage of the population; and any
+policies, procedures, or programs that were added to increase the use of evidence-based
+practices, in addition to those eliminated. Response data for these new items can be found with
+other outcome data reported in Appendix E. The Legislature also introduced a requirement that
+chief probation officers affirm the accuracy of their responses regarding their intention to use
+funding on evidence-based practices, which all were able to do in this year’s survey.
+
+Findings from the annual assessment indicate that the SB 678 program has been highly
+successful in increasing the levels of evidence-based practice implementation throughout the
+state. In 2025 the Judicial Council performed additional follow-up work, including site visits,
+with a sample of county probation departments. Staff followed up with departments’ responses to
+the annual written survey and gathered additional information about the use of evidence-based
+practices, changes and challenges in implementation over time, and what specific programs exist
+locally.
+
+All components of evidence-based practices measured in the survey are indicative of
+substantially higher rates of implementation of evidence-based practices than at baseline. Survey
+responses for 2025 show reported implementation remained at the same level reported for 2024
+overall (see Appendix D). Figure 7 shows the statewide implementation of evidence-based
+practice rates for CY 2025 versus the baseline level (FY 2010–11), based on survey responses.
+
+25
+     Sen. Bill 157 (Stats. 2025, ch. 111).
+
+                                                18
+
+FIGURE 7. REPORTED USE OF EVIDENCE-BASED PRACTICES BY TYPE, BASELINE VERSUS 2025
+
+        All Evidence-Based
+              Practices
+
+           Risk and Needs
+            Assessments
+
+        Evidence-Based
+      Supervision Practices
+
+     Programs, Treatment,
+         and Services
+
+ Collaboration With Justice
+      System Partners
+
+     Management and
+   Administrative Practices
+
+                              0%   10%   20%      30%        40%       50%   60%     70%     80%      90%
+
+                                             FY 2010-11      CY 2025
+
+Source: Data reported by probation departments to the Judicial Council. Percentage of individuals assessed upon
+beginning a supervision term from Implementation of Evidence-Based Practices: Annual Assessment Survey. Number
+of new grants per county from quarterly data surveys.
+
+                                                        19
+
+                                        Conclusion
+
+It has been 17 years since the California Community Corrections Performance Incentives Act
+(SB 678) passed. Sixteen years of data have shown this to be an effective incentive program that
+is operating as the Legislature intended when it created the program for county probation
+departments.
+
+The SB 678 program was designed to:
+
+    •   Alleviate state prison overcrowding;
+
+    •   Save state General Fund monies by reducing the number of individuals supervised by
+        probation who are sent to state prison for committing a new crime or violating the
+        terms of supervision;
+
+    •   Increase the use of evidence-based supervision practices; and
+
+    •   Achieve these goals without compromising public safety.
+
+SB 678 has been successful in each of these areas. Despite changes in the law resulting in higher-
+risk individuals constituting an increasing proportion of felony supervision, county probation
+departments have maintained lower rates of prison returns. Probation departments around the
+state have implemented and continue to support important evidence-based practices. Since its
+inception in 2009, SB 678 has matured from a program that focused on implementing evidence-
+based practices to one that focuses on the sustainability and expansion of these practices. The
+Judicial Council will continue to support probations departments efforts to effectively utilize SB
+678 funding through site visits and the annual assessment process.
+
+                                               20
+
+                             Appendix A:
+         Percentage of Failure/Return-to-Prison Rates by County,
+                               2018–2025
+
+The return-to-prison rate used in Table A.1 is calculated using the reported number of
+individuals who were sent to state prison for either a supervision violation or a new offense,
+across all types of local felony supervision—felony probation, mandatory supervision, and
+postrelease community supervision. It should be noted that although the term “return to prison”
+is used to indicate probation revocations, many individuals supervised by probation departments
+have never been in prison custody.
+
+TABLE A.1. PERCENTAGE OF FAILURE/RETURN-TO-PRISON RATES BY COUNTY, 2018–2025
+
+                    2018      2019      2020        2021   2022      2023      2024     2025
+
+ Statewide Total     3.5       3.6       2.3        3.0     3.2       3.3      3.0       2.9
+ Alameda             3.4       2.9       1.0        1.4     1.8       1.7      1.3       1.4
+ Alpine              0.0       0.0       0.0        0.0     0.0       7.4      0.0       12.5
+ Amador              7.0       4.0       7.9        4.7     6.5       7.3      1.9       8.1
+ Butte               7.7       9.1       5.4        8.7     6.7       8.5      9.1       9.1
+ Calaveras           2.8       0.3       4.7        3.9     4.2       6.8      8.6       7.7
+ Colusa              7.8       3.0       7.0        3.7     5.1       4.3      7.4       7.2
+ Contra Costa        2.3       2.5       0.9        1.0     0.5       0.9      0.5       0.6
+ Del Norte           9.4       7.2       7.6        10.1    8.0       9.0      10.7      10.5
+ El Dorado           3.2       5.0       3.0        2.5     2.9       5.3      3.7       2.7
+ Fresno              6.1       5.5       3.1        5.5     5.6       6.4      6.0       5.6
+ Glenn               2.8       3.0       3.0        0.8     3.6       8.2      4.6       3.6
+ Humboldt            7.3       3.5       2.9        4.5     5.2       5.3      4.7       5.5
+ Imperial            4.1       4.8       2.4        3.4     3.7       3.6      3.5       2.0
+ Inyo                3.4       2.6       4.0        5.1     9.1       6.8      4.9       6.5
+ Kern                3.9       5.0       4.0        4.5     5.3       4.1      4.0       3.7
+ Kings               6.6       6.7       7.6        4.8     3.4       3.8      5.0       4.8
+ Lake                5.9       6.1       4.2        5.5     5.6       5.7      6.6       7.2
+ Lassen             11.7       3.6      22.2        23.7    1.0       8.9      7.2       6.0
+ Los Angeles         2.2       2.2       1.2        1.6     1.8       1.6      1.3       1.2
+ Madera              2.5       2.9       1.7        1.8     0.5       0.2      0.3       0.7
+ Marin               2.8       2.5       1.2        2.0     1.7       1.7      1.6       2.2
+ Mariposa            2.8       1.6       1.8        4.3     4.4       0.0      0.0       0.0
+ Mendocino           4.7       5.4       3.5        5.8     9.0       9.3      4.9       5.3
+ Merced              3.7       5.1       3.4        4.8     4.2       2.3      2.4       1.2
+
+                                               21
+
+                         2018        2019        2020          2021       2022        2023        2024        2025
+ Modoc                    1.3         7.7         5.1          34.1        8.0        20.7        21.1         2.7
+ Mono                     2.8         0.0         0.0          0.0         0.0         3.6         2.6         0.0
+ Monterey                 4.7         5.0         3.9          4.7         4.8         4.7         2.9         2.7
+ Napa                     3.7         4.4         3.8          2.9         3.6         2.2         3.6         3.1
+ Nevada                   1.2         1.8         2.6          3.9         4.0         3.1         1.6         3.8
+ Orange                   2.3         3.0         2.2          2.2         2.0         2.9         3.1         2.5
+ Placer                   3.0         3.9         2.6          3.1         2.4         4.4         3.8         2.8
+ Plumas                   0.8         3.2         1.9          1.0         6.3         4.3         2.5         4.2
+ Riverside                4.5         4.4         3.5          4.0         3.9         4.3         3.7         4.1
+ Sacramento               4.0         4.0         2.5          3.5         4.1         3.2         2.3         2.2
+ San Benito               2.7         2.0         2.2          2.2         2.1         2.9         1.8         2.7
+ San Bernardino           4.8         4.7         3.4          5.9         5.2         4.9         4.1         4.4
+ San Diego                6.2         6.7         3.8          4.3         6.5         7.5         7.1         7.8
+ San Francisco            1.2         1.1         0.3          0.4         0.3         0.2         0.5         0.3
+ San Joaquin              2.4         2.8         1.8          2.0         2.3         2.6         2.8         3.2
+ San Luis Obispo          4.4         5.0         4.5          4.2         5.3         5.2         5.1         4.9
+ San Mateo                3.4         3.2         1.6          3.4         3.8         4.3         4.6         5.2
+ Santa Barbara            2.1         2.3         1.4          4.2         6.0         4.8         3.9         4.8
+ Santa Clara              3.1         3.1         1.9          2.0         2.3         3.0         2.8         2.4
+ Santa Cruz               2.8         2.4         1.2          1.5         1.6         1.2         1.0         1.0
+ Shasta                   9.8         11.1        6.5          7.4         6.5         7.4         9.9         5.7
+ Sierra                   3.8         0.0         4.1          14.5        0.0        25.8         0.0         6.7
+ Siskiyou                 6.4         5.1         2.3          2.2         3.8         2.8         4.3         4.1
+ Solano                   4.5         3.3         1.9          2.4         2.7         2.5         1.8         1.2
+ Sonoma                   3.3         2.6         2.1          2.9         4.1         4.0         4.7         3.6
+ Stanislaus               5.3         4.5         2.0          3.2         4.6         6.9         6.0         6.6
+ Sutter                   7.4         5.7         3.8          8.1         7.9         6.7         4.6         6.6
+ Tehama                   5.7         3.1         2.6          2.9         2.7         3.0         2.9         2.9
+ Trinity                  8.1         6.8         3.4          5.4         6.8         2.2         1.2         2.2
+ Tulare                   3.1         3.2         2.0          3.1         3.3         3.6         3.3         3.3
+ Tuolumne                 3.1         3.1         2.2          3.8         4.0         3.2         6.4         4.1
+ Ventura                  8.0         7.6         4.9          8.0         8.1         7.9         5.9         6.4
+ Yolo                     3.2         2.7         2.0          2.1         3.3         3.8         2.8         1.6
+ Yuba                     9.1         8.5         9.5          13.4       13.4        14.5        10.1        12.9
+
+Note: Counties with smaller felony offender populations will be more reactive to small changes in the actual number of
+revocations. For example, in a county with 1,000 felony offenders, an increase of five revocations would increase the
+return-to-prison rate (RPR) slightly, from 5 to 5.5 percent, whereas in a county with only 100 felony offenders, an
+increase of five revocations would double the RPR, from 5 to 10 percent.
+
+                                                          22
+
+In previous reports, this appendix reported the felony offender failure rate using combined
+failures to state prison and county jail for individuals on probation only. These reports are
+available on the “Reports to the Legislature” webpage of the California Courts website.
+
+                                                 23
+
+                                   Appendix B:
+                             SB 678 Funding Methodology
+
+Background
+Senate Bill 678, the California Community Corrections Performance Incentives Act of 2009,
+established a system of performance-based funding that shares state General Fund savings with
+county probation departments that reduce their probation failure rate, originally defined in statute
+as the number of adult felony probationers who are revoked to state prison in a year as a
+percentage of the average probation population during the same period. At the center of SB 678
+is the use of evidence-based practices to improve public safety and incentive-based funding.
+
+Since the passage of SB 678, the State of California has seen significant changes in criminal
+justice policies and practices that impacted the data used in calculating SB 678 allocations,
+including the 2011 Public Safety Realignment and the COVID-19 pandemic. The changes
+introduced by Realignment prompted a revision of the original SB 678 allocation formula to one
+incorporating the new felony probation populations created under that law that remained in place
+from FY 2015–2016 through FY 2020–2021. The state’s response to the COVID-19 pandemic
+disrupted the data that had been used for that formula, prompting the Legislature to allocate
+funds in the ensuing years not by a formula based on each year’s data but based on the highest
+amount each county department received in the three years prior to the formula’s suspension.
+These amounts were held constant from FY 2021–2022 through FY 2023–2024, then reduced by
+5.5 percent for FY 2024–25. SB 157, adopted as a trailer bill to the 2025–26 state budget,
+introduced a newly revised SB 678 funding formula.
+
+Revised Funding Methodology, FY 2025–26
+Below is a summary of the SB 678 funding formula as revised in 2025, which includes three
+funding components.
+
+Funding component 1: Performance maintenance payments
+The first funding component, the performance maintenance payments, begins with a department-
+specific amount specified in Penal Code section 1233.2(a). This amount is based on the highest
+payment a department received between FY 2018–2019 and FY 2020–2021 (under the previous
+formula), reduced by 15.6 percent.
+
+Not all counties will receive a performance maintenance payment equal to the full amount listed
+in statute. The new formula also includes reductions in these amounts for counties where the
+combined felony probation, mandatory supervision, and PRCS failure-to-prison (FTP) rates are
+above a certain threshold. The threshold is determined by the new baseline FTP rates, calculated
+by averaging the rates reported by each county for CY 2022 and CY 2023. If a department’s
+most recent year’s combined FTP rate surpasses its baseline rate by more than half a percentage
+point, then that department’s performance maintenance payment will be reduced by the amount
+the most recent year’s rate is over that threshold times 10.
+
+                                                24
+
+For example, if a department’s combined baseline FTP rate is 1.75 percent, then its maintenance
+payment would not be reduced as long as the reported rate for the previous calendar year is at or
+below 2.25 percent (1.75 + 0.5). If the reported FTP rate for the previous calendar year is
+2.51 percent, then the maintenance payment would be reduced by 2.6 percent—the difference
+between the reported rate and the threshold times 10 (2.51 – 2.25 = 0.26; 0.26 × 10 = 2.6).
+
+Funding component 2: Savings from avoided prison stays
+The second funding component is based on how many avoided prison stays each department had
+in the previous calendar year for each of the three felony supervision populations: felony
+probation, mandatory supervision, and PRCS. Avoided prison stays are calculated using each
+department’s baseline FTP rate for each of those populations separately, also using CY 2022 and
+CY 2023 data as in the combined rate used above. Departments’ baseline FTP rates are applied
+to their current year’s felony supervised populations to calculate the expected number of prison
+revocations. If a county sends fewer individuals on felony supervision to prison than the
+expected number, the county will receive 25 percent of the state’s costs to incarcerate an
+individual in prison multiplied by the number of avoided prison stays. The number of avoided
+prison revocations is calculated separately for each felony supervised population (i.e., felony
+probation, mandatory supervision, PRCS).
+
+For example, if a county had a baseline FTP rate of 3.2 percent for its felony probation
+population and 10,000 people on felony probation in 2024, the county’s expected number of
+felony probation prison revocations in 2024 would be 320 (3.2 percent of 10,000). If 300 felony
+probationers were sent to prison in 2024, then the county avoided sending 20 (320 – 300)
+individuals to prison and would receive 25 percent of the state’s cost to incarcerate and supervise
+on parole those 20 individuals. Probation departments will only receive this funding component
+if their failure-to-prison rate for at least one felony supervision population is below their
+corresponding baseline rate for that population.
+
+Funding component 3: $200,000 minimum payment
+The third funding component guarantees a minimum payment of $200,000 to support ongoing
+implementation of evidence-based practices. If a department’s total payment from funding
+components 1 and 2 is less than $200,000, provided that department has provided all program
+information required by statute to the Judicial Council, the Department of Finance will increase
+the final award amount so that it totals $200,000.
+
+                                                25
+
+                             Appendix C:
+         SB 678 Allocation Payments, FY 2020–21 to FY 2025–26,
+                 and Spending by Category, FY 2024–25
+
+TABLE C.1. SENATE BILL 678 ALLOCATION PAYMENTS
+
+                FY 2020–21     FY 2021–22     FY 2022–23     FY 2023–24     FY 2024-25     FY 2025-26
+
+  Statewide     $112,514,699   $122,829,397   $122,829,397   $122,829,397   $116,144,900   $127,958,220
+
+ Alameda           2,760,919      2,760,919      2,760,919      2,760,919      2,609,068      2,721,310
+ Alpine              200,000        200,000        200,000        200,000       200,000        200,000
+ Amador              233,777        233,777        233,777        233,777       220,919        420,790
+ Butte               200,000        416,404        416,404        416,404       393,502        369,665
+ Calaveras           512,027        512,027        512,027        512,027       483,866        322,520
+ Colusa              267,749        267,749        267,749        267,749       253,023        200,000
+ Contra Costa      4,590,826      6,643,176      6,643,176      6,643,176      6,277,801      5,699,959
+ Del Norte           200,000        200,000        200,000        200,000       200,000        200,000
+ El Dorado           253,390        348,495        348,495        348,495       329,328        405,871
+ Fresno            3,156,754      3,156,754      3,156,754      3,156,754      2,983,133      3,129,888
+ Glenn               200,000        223,171        223,171        223,171       210,897        244,227
+ Humboldt          1,055,456      1,055,456      1,055,456      1,055,456       997,406       1,039,793
+ Imperial            203,247        203,247        203,247        203,247       200,000        200,000
+ Inyo                222,098        222,098        222,098        222,098       209,883        317,816
+ Kern              1,329,147      1,519,187      1,519,187      1,519,187      1,435,632      2,883,815
+ Kings               666,556      1,105,869      1,105,869      1,105,869      1,045,046       869,627
+ Lake                330,073        465,073        465,073        465,073       439,494        485,373
+ Lassen              242,388        253,037        253,037        253,037       239,120        215,037
+ Los Angeles      37,413,530     37,413,530     37,413,530     37,413,530     35,355,973     38,598,079
+ Madera            1,080,042      1,237,543      1,237,543      1,237,543      1,169,478      1,081,733
+ Marin               988,095        988,095        988,095        988,095       933,750        852,576
+ Mariposa            200,000        200,000        200,000        200,000       200,000        200,000
+ Mendocino           358,389        592,510        592,510        592,510       559,922       1,002,913
+ Merced            1,013,123      1,032,961      1,032,961      1,032,961       976,148       1,225,666
+ Modoc               200,000        202,975        202,975        202,975       200,000        200,000
+ Mono                257,466        257,466        257,466        257,466       243,305        212,783
+ Monterey            200,000        300,463        300,463        300,463       283,938       1,277,884
+ Napa                326,188        329,767        329,767        329,767       311,630        310,030
+ Nevada              440,182        669,278        669,278        669,278       632,468        695,236
+ Orange            4,584,067      4,973,540      4,973,540      4,973,540      4,699,995      4,254,248
+
+                                                  26
+
+              FY 2020–21    FY 2021–22    FY 2022–23    FY 2023–24    FY 2024-25    FY 2025-26
+
+Placer            460,402       545,848       545,848       545,848       515,826       497,943
+Plumas            277,047       442,681       442,681       442,681       418,334       392,247
+Riverside       6,954,331     6,954,331     6,954,331     6,954,331     6,571,843     7,266,218
+Sacramento     11,969,670    12,329,233    12,329,233    12,329,233    11,651,125    13,460,127
+San Benito        200,000       282,215       282,215       282,215       266,693       294,060
+San
+                6,765,922     8,357,087     8,357,087     8,357,087     7,897,447     9,902,777
+Bernardino
+San Diego       1,017,874     2,930,998     2,930,998     2,930,998     2,769,793     3,088,338
+San
+                2,876,383     3,060,552     3,060,552     3,060,552     2,892,222     2,583,106
+Francisco
+San Joaquin     2,139,301     2,227,270     2,227,270     2,227,270     2,104,770     2,103,298
+San Luis
+                1,274,765     1,322,460     1,322,460     1,322,460     1,249,725     1,190,650
+Obispo
+San Mateo       1,175,827     1,175,827     1,175,827     1,175,827     1,111,157       980,888
+Santa
+                1,303,322     1,416,944     1,416,944     1,416,944     1,339,012     1,903,594
+Barbara
+Santa Clara     1,357,483     1,747,784     1,747,784     1,747,784     1,651,656     1,549,624
+Santa Cruz      1,418,192     1,746,643     1,746,643     1,746,643     1,650,578     1,641,779
+Shasta            200,000       512,037       512,037       512,037       483,875       383,931
+Sierra            215,489       215,489       215,489       215,489       203,637       237,744
+Siskiyou          284,355       284,355       284,355       284,355       268,715       227,808
+Solano            807,241       807,241       807,241       807,241       762,843       942,040
+Sonoma          1,067,821     1,067,821     1,067,821     1,067,821     1,009,091       886,010
+Stanislaus      1,286,879     1,286,879     1,286,879     1,286,879     1,216,101     1,197,867
+Sutter            738,100       738,100       738,100       738,100       697,505     1,051,297
+Tehama            458,088       458,088       458,088       458,088       432,893       386,626
+Trinity           200,000       200,000       200,000       200,000       200,000       243,294
+Tulare          1,745,269     1,864,437     1,864,437     1,864,437     1,761,893     1,759,820
+Tuolumne          305,456       382,373       382,373       382,373       361,342       248,686
+Ventura           714,204       783,267       783,267       783,267       740,187     1,573,629
+Yolo            1,415,789     1,504,870     1,504,870     1,504,870     1,422,102     1,400,475
+Yuba              200,000       200,000       200,000       200,000       200,000       727,505
+
+                                             27
+
+TABLE C.2. DEPARTMENTS’ REPORTED SB 678 SPENDING BY CATEGORY, FY 2024–25 (DOLLARS)
+
+                     Hiring,                                                                              Evidence-
+                support, and/or   Evidence-                                                  Use/           based             Other
+                                                  Improvement of     Use of risk and                                                                         Funding
+                  retention of      based                                              implementation     practices         evidence-
+                                                   data collection       needs                                                              Total spending    spent
+                 case-carrying    treatment                                            of intermediate   training for         based
+                                                      and use         assessment                                                                               (%)
+                    officers/     programs                                                sanctions        officers/        practices
+                  supervisors                                                                            supervisors
+
+ Statewide          43,256,078    22,933,111            3,658,359        14,440,510        18,504,121       11,907,371       5,481,537         123,914,881       107
+
+ Alameda               429,721                -            16,852            91,000                  -         800,461         347,147           1,685,180        65
+ Alpine                 71,094        62,730                4,182            16,729               936              936          52,494             209,102       105
+ Amador                186,040        13,450                     -           11,200                  -           2,250          11,200             224,140       101
+ Butte                 494,430                -                  -                 -                 -                  -       19,377             513,808       131
+ Calaveras             237,043                -             9,450                  -                 -                  -      685,406             931,898       193
+ Colusa                155,942        85,876                7,590              3,615                 -                  -               -          253,023       100
+ Contra Costa        5,559,132     3,229,487                     -                 -                 -                  -      154,630           8,943,249       142
+ Del Norte             116,752                -            84,480              8,433                 -             835                  -          210,500       105
+ El Dorado             329,328                -                  -                 -                 -                  -               -          329,328       100
+ Fresno              2,818,447                -                  -           59,967            59,967                   -       29,983           2,998,348       101
+ Glenn                 137,959         1,005                     -             3,480                 -           1,778          10,151             154,373        73
+ Humboldt              869,620         1,594                     -           29,787                  -          21,200          75,205             997,406       100
+ Imperial               43,176       107,778                     -           57,482                  -          11,873                  -          220,309       110
+ Inyo                   65,752        54,428               20,723              3,368           24,025           13,613          15,759             197,669        94
+ Kern                  972,279       151,919               15,192            75,960           151,919           75,959          75,959           1,519,187       106
+ Kings                 508,946       508,946                     -                 -                 -                  -               -        1,017,892        97
+ Lake                  111,373       106,176               19,537           139,764            38,537           12,883          11,224             439,494       100
+ Lassen                107,604        11,956               11,956            11,956            47,824           35,868          11,956             239,120       100
+ Los Angeles                  -    5,750,121            1,051,458        10,494,848        10,494,848       10,494,848       1,158,035          39,444,000       112
+ Madera              1,202,462       127,090                8,018            46,480                  -             997                  -        1,385,047       118
+ Marin                  18,704       906,467              115,816            28,862                  -                  -       45,222           1,115,070       119
+ Mariposa              143,383        10,317                     -             4,392                 -           8,419                  -          166,511        83
+ Mendocino             283,464        34,382               38,672            15,725            15,625                   -               -          498,425        89
+
+                                                                                  28
+
+                     Hiring,                                                                              Evidence-
+                support, and/or   Evidence-                                                  Use/           based             Other
+                                                  Improvement of     Use of risk and                                                                         Funding
+                  retention of      based                                              implementation     practices         evidence-
+                                                   data collection       needs                                                              Total spending    spent
+                 case-carrying    treatment                                            of intermediate   training for         based
+                                                      and use         assessment                                                                               (%)
+                    officers/     programs                                                sanctions        officers/        practices
+                  supervisors                                                                            supervisors
+Merced               1,228,131       170,480                     -                 -                 -           4,034          10,620           1,413,265       145
+Modoc                  194,713                -                  -                 -                 -                  -               -          305,588       153
+Mono                    39,766        15,906               23,859            31,813                  -           7,953           7,953             159,063        65
+Monterey               269,741                -                  -                 -                 -                  -       14,197             283,938       100
+Napa                          -      380,322               35,125                  -                 -                  -       81,959             497,406       160
+Nevada                 223,723        72,026              206,492              7,181                 -          38,750         160,011             708,184       112
+Orange                        -    1,556,880              319,695         1,705,154           969,991          148,275                  -        4,699,995       100
+Placer                        -      469,402                     -             5,158                 -          25,791          15,475             515,826       100
+Plumas                 248,814       135,643                     -             8,817                 -           6,360                  -          399,635        96
+Riverside            5,638,441       342,325              252,378           975,801           386,435           45,306         476,958           8,117,644       124
+Sacramento           6,221,271                -           258,008                  -        4,463,587                   -      708,258          11,651,125       100
+San Benito              25,537                -           141,702            11,801                  -          14,000                  -          266,693       100
+San                     35,471     1,000,000               31,249           301,339         1,792,483           26,867          94,068           7,694,655        97
+Bernardino
+San Diego                     -    1,797,826                     -                 -                 -                  -      145,892           1,943,718        70
+San Francisco          626,633     1,824,345              441,244                  -                 -                  -               -        2,892,222       100
+San Joaquin          1,184,703                -           188,811                  -           58,009                   -               -        1,431,523        68
+San Luis               932,271       305,563              120,531              8,550                 -         116,566         164,936           1,648,417       132
+Obispo
+San Mateo              767,622                -                  -             8,080                 -                  -       32,321             808,023        73
+Santa Barbara          729,195       559,217                     -                 -           22,735                   -       50,419           1,361,566       102
+Santa Clara          1,101,578       994,091                     -                 -                 -                  -               -        2,095,668       127
+Santa Cruz           1,520,731                -                  -                 -                 -                  -       81,550           1,677,054       102
+Shasta                 222,549                -                  -                 -                 -                  -               -          222,549        46
+Sierra                 153,579        79,536                4,037              4,037            3,282            2,368          10,000             256,839       126
+Siskiyou               181,681        15,534                     -           13,388            13,388           11,780                  -          235,770        88
+Solano                 220,251       132,148               37,822              9,225                 -                  -      371,846             771,292       101
+
+                                                                                  29
+
+                        Hiring,                                                                                     Evidence-
+                   support, and/or      Evidence-                                                   Use/              based             Other
+                                                        Improvement of     Use of risk and                                                                               Funding
+                     retention of         based                                               implementation        practices         evidence-
+                                                         data collection       needs                                                                  Total spending      spent
+                    case-carrying       treatment                                             of intermediate      training for         based
+                                                            and use         assessment                                                                                     (%)
+                       officers/        programs                                                 sanctions           officers/        practices
+                     supervisors                                                                                   supervisors
+ Sonoma                     615,546         393,545                    -                  -                   -                   -               -         1,009,091          100
+ Stanislaus               1,955,657                 -            50,025                   -                   -                   -               -         2,005,682          165
+ Sutter                     336,235          93,027              33,727              9,087                    -               875          40,871             513,821           74
+ Tehama                     255,038         190,000              57,354                   -              8,355             11,980                 -           522,727          121
+ Trinity                    180,000                 -                  -            10,000                    -                   -        10,000             200,000          100
+ Tulare                     898,860         232,085                    -           224,715                    -                   -       142,672             148,332            8
+ Tuolumne                   177,429            1,000             16,775             14,700                    -                39         141,681             351,624           97
+ Ventura                    823,596         845,000                    -                  -                   -                   -          2,102          1,670,698          226
+ Yolo                     1,336,046         168,673              30,651                   -                   -                   -          6,800          1,542,169          108
+ Yuba                       156,223            6,769             16,904                573                    -               375          19,156             200,000          100
+
+Note: Amount of funds spent by fiscal year is a new reporting requirement introduced by the Legislature in 2025. As counties adjust to the new reporting requirements, there have been
+several instances of discrepancies between the total reported amounts of funds spent and the allocated amounts, which, depending on the county, could be higher or lower than that
+amount. These figures are likely taken from budgeting records that are not directly limited to SB 678–sourced funds. The Judicial Council will work with departments to improve the
+measuring and reporting of these data in future iterations of this report. Certain departments only reported percentages spent on each category of evidence-based practices for FY
+2024–25. In these cases, the amounts listed here were extrapolated through multiplying those by the reported total amount spent.
+
+                                                                                         30
+
+                                Appendix D:
+               SB 678 Monitoring, Reporting, and Evidence-Based
+                           Practice Implementation
+
+Senate Bill 678 requires county probation departments to report on their implementation of
+evidence-based practices and outcomes to enable the Legislature to monitor whether the program
+is having its intended effect.26 The Judicial Council collects quarterly statewide outcome data
+reported by the counties.27 Since the start of the SB 678 program, the Judicial Council has
+provided technical assistance in data quality assurance to probation departments through site
+visits, multicounty conference calls, and contacts with individual counties.28
+
+The Judicial Council’s data collection methods obtain the most critical data, balancing county
+resource constraints with the Legislature’s interest in program evaluation based on accurate and
+detailed information, as mandated by statute. Data reported by county probation departments
+focus on quantitative outcomes, including the number of felony offenders placed on local
+supervision, revoked to prison or jail, and convicted of a new felony offense during the reporting
+period (see Appendix E). The Judicial Council reports program data to the Department of
+Finance, which uses the data to determine the appropriate annual level of performance-based
+funding for each county probation department.29
+
+In addition to collecting quarterly outcome-focused data, the Judicial Council developed an
+annual survey, Implementation of Evidence-Based Practices: Annual Assessment Survey, to
+gather information on probation departments’ implementation of evidence-based practices and
+assist the departments in fulfilling the legislative mandate for evaluating the effectiveness of the
+SB 678 program.30 The annual assessment focuses on five critical evidence-based practices:
+
+        •   Use of validated risk and needs assessments
+        •   Effective supervision practices, including training on evidence-based practices
+        •   Effective treatment and targeted intervention
+
+26
+   Pen. Code, § 1231(a): “Community corrections programs funded pursuant to this chapter shall identify and track
+specific outcome-based measures consistent with the goals of this act.” Id., § 1231(c): “Each CPO [chief probation
+officer] receiving funding pursuant to Sections 1233 to 1233.6, inclusive, shall provide an annual written report to
+the Judicial Council, evaluating the effectiveness of the community corrections program, including, but not limited
+to, the data described in subdivision (b).”
+27
+     Pen. Code, § 1231(b).
+28
+  The Judicial Council’s Criminal Justice Services office has developed uniform data definitions, created and
+administered surveys, checked data submissions, and investigated record inconsistencies.
+29
+     Pen. Code, §§ 1231(d), 1233.1.
+30
+     Pen. Code, §§ 1231(c), 1232.
+
+                                                         31
+
+        •    Effective management practices
+        •    Collaboration among justice system partners. 31
+
+The survey is designed to measure probation departments’ reported evidence-based practice
+implementation changes over time and to identify program spending priorities.
+
+The SB 678 program was designed to improve the effectiveness of probation departments’
+supervision practices through increased use of evidence-based practices, defined in statute as
+“supervision policies, procedures, programs, and practices demonstrated by scientific research to
+reduce recidivism among individuals under local supervision.”32 The term denotes a wide range
+of systematic supervision practices that research has demonstrated to be effective in promoting
+and supporting positive individual behavioral change in people with criminal convictions. The
+                                                        SB 678 program provides support to
+FIGURE D.1. REPORTED USE OF ALL EVIDENCE-BASED          probation departments in their efforts to
+PRACTICES OVER TIME                                     implement necessary programmatic and
+                                                        systemic changes and improve practices
+                                                        that directly target adult felony offender
+                            75% 77% 75% 76% 76%         behavior.33
+                  72% 73% 72%
+                                                                 The SB 678 program recognizes five areas
+                                                                 of evidence-based practice as most critical
+       44%                                                       for improvement for county probation
+                                                                 departments. Each department is required
+                                                                 to provide an annual assessment34 to the
+                                                                 Judicial Council evaluating the
+                                                                 effectiveness of its programs focusing on
+                                                                 these five areas.35 This survey is designed
+                                                                 to measure probation departments’ self-
+
+31
+  The importance of each of these areas has been supported in a number of reports; see, for example, Crime and
+Justice Institute at Community Resources for Justice, Implementing Evidence-Based Policy and Practice in
+Community Corrections (National Institute of Corrections, 2d ed., Oct. 2009).
+32
+     Pen. Code, § 1229(d).
+33
+     Pen. Code, § 1230(b)(3)(A)–(E).
+34
+  Because the survey was developed before Realignment, it initially focused solely on the felony probation
+supervision population. Beginning in 2014, probation departments were asked about their use of evidence-based
+practices in supervising all felony populations, including individuals on mandatory supervision and postrelease
+community supervision.
+35
+     Pen. Code, § 1231(c).
+
+                                                        32
+
+reported evidence-based practice implementation levels36 and changes in evidence-based practice
+implementation over time.
+
+Findings from the annual assessment indicate that the SB 678 program has been highly
+successful in increasing the levels of evidence-based practice implementation throughout the
+state (Figure D.1). All components measured in the survey are indicative of substantially higher
+implementation of evidence-based practices than at baseline. The overall reported
+implementation rate remained constant with the rate for 2024.
+
+Validated Risk and Needs Assessments
+Validated tools for risk and needs assessment (RNA) are standardized instruments that typically
+measure both static risk factors (those that do not change, such as criminal history) and dynamic
+risk factors (those that potentially may change, such as education level). The use of validated
+RNA tools has been substantiated as one of the most valuable components of evidence-based
+practices for supervision of adult felony offenders.37 The tools can be used to provide caseload
+information to probation departments, helping officers to identify and focus on higher-risk
+                                                        populations while investing fewer
+                                                        resources in low-risk adult felony
+ FIGURE D.2. PERCENTAGE OF REPORTED                     offenders. Using validated risk and needs
+ IMPLEMENTATION OF RNA INFORMATION
+                                                        assessments to focus resources on higher-
+                                                        risk offenders, and structure caseloads so
+                                  86%                   that low-risk offenders are supervised
+                   82% 81% 84%        82% 83% 84%
+               79%                                      separately from higher-risk offenders, has
+                                                        proven to be an effective evidence-based
+     57%
+                                                        practice. The annual assessment category
+                                                        of RNA information implementation is
+                                                        based on six questions covering the use and
+                                                        validation of risk and needs assessment
+                                                        tools and how thoroughly the department
+                                                        trains and oversees users of assessments
+                                                        (Figure D.2).
+
+                                                               Since the implementation of SB 678,
+                                                               probation departments have made
+                                                               significant improvements in incorporating
+
+36
+  The annual assessment includes 41 scaled items designed to measure the level in which specific evidence-based
+practice focus areas have been implemented by the probation departments. Scaled items are scored on a four-point
+scale from 0 to 3, with 3 as a gold standard rating for a given aspect of evidence-based practices. Implementation
+levels for the five evidence-based practice categories are calculated by adding a department’s responses in a
+particular category and dividing that sum by the total possible points for that category. Overall evidence-based
+practice implementation levels for each probation department are calculated by taking the average of a department’s
+scores across the five evidence-based practice categories.
+37
+     Crime and Justice Institute, supra note 36.
+
+                                                        33
+
+the use of validated risk and needs assessments in their supervision practices. Every department
+in the state now uses an assessment tool, and the majority of individuals on supervision undergo
+an assessment. Although departments are not always able to assess all their individuals (for
+example, individuals may abscond and be placed on warrant status before the administration of
+the assessment) and probation departments occasionally base supervision decisions on factors
+other than RNA information (as mentioned previously for individuals on postrelease community
+supervision), the use of RNA tools has been incorporated into general supervision practices
+throughout the state.
+
+Evidence-Based Supervision Practices
+The relationship between a probation officer and an adult felony offender plays an important role
+in increasing the probability of an individual’s success on probation (Figure D.3). Officers can
+support offenders’ positive behavior changes
+by forming appropriate, motivating                FIGURE D.3. EFFECTIVE SUPERVISION
+relationships with those they supervise.38
+Providing swift, certain, and proportionate
+responses to offenders’ negative behavior is                                 80% 81% 78% 80% 80%
+                                                                   77% 76%
+also an important element that can increase                    75%
+the likelihood of success on supervision.39
+The annual assessment category of evidence-
+based supervision practices is based on 15            50%
+questions focused on the relationship between
+the probation officer and the offender.
+Probation departments have substantially
+increased the use of evidence-based practices
+since SB 678 began.
+
+Programs, Treatment, Services, and
+Targeted Intervention
+Research suggests that treatment programs
+should address the individual offender’s
+assessed risk and needs, with a primary focus on dynamic risk factors. Cognitive behavioral
+therapy that addresses offenders’ antisocial thinking patterns has been demonstrated to be an
+effective technique for high-risk offenders. Research has also confirmed that the effectiveness of
+treatment programs increases when the programs are tailored to characteristics such as gender
+
+38
+  M. L. Thigpen, T. J. Beauclair, G. M. Keiser, and M. Guevara, Motivating Offenders to Change: A Guide for
+Probation and Parole (National Institute of Corrections, U.S. Department of Justice, June 2007).
+39
+  Mark A. R. Kleiman and Angela Hawken, “Fixing the Parole System” (Summer 2008) 24(4) Issues in Science and
+Technology 45; Faye S. Taxman, David Soule, and Adam Gelb, “Graduated Sanctions: Stepping Into Accountable
+Systems and Offenders” (June 1999) 79(2) Prison Journal 182–204.
+
+                                                      34
+
+and culture.40 The annual assessment category of treatment and targeted intervention
+implementation is based on five questions about how referrals are made and the existence of
+treatment programs that have been evaluated for effectiveness, weighted by the amount of unmet
+need among medium- and high-risk offenders.
+
+Probation departments have significantly improved in their use of evidence-based treatment
+since the implementation of the SB 678 program. Many departments developed their own
+evidence-based practice treatment programs
+or report having increased access to evidence- FIGURE D.4. PROGRAMS, TREATMENT, AND SERVICES
+based practice treatment resources in their
+community; however, the majority of
+departments must rely on the treatment
+available in their communities. This is an area
+                                                                                 69%
+in which many probation departments report                      65% 63% 66% 67%       66% 68%
+                                                            61%
+that improvements can still be made and the
+need for an increased capacity of evidence-
+based practice treatment programs is
+persistent. Increased education and improved      34%
+communication on evidence-based practice
+treatments available or potentially available
+are also needed. Reported programs,
+treatments, and service implementation rates
+increased in 2025 after being down somewhat
+in 2024 (Figure D.4).
+
+Collaboration Among Justice System
+Partners
+Effective implementation of evidence-based supervision practices requires buy-in from criminal
+justice partners. The collaboration of judges, district attorneys, public defenders, sheriffs, service
+providers, and others facilitates efforts by probation departments to put new procedures and
+protocols into place. Collaboration enables the entire justice system to provide a consistent focus
+on adult felony offender behavior change and recidivism reduction.41 The annual assessment
+measures the level of collaboration implementation based on six questions about the ways in
+which the department works with its justice partners, including but not limited to courts and
+treatment providers. Nearly all probation departments have increased the level of collaboration
+within their counties since the baseline (Figure D.5). Those that have shown the highest degree
+
+40
+  David B. Wilson, Leana Allen Bouffard, and Doris L. Mackenzie, “A Quantitative Review of Structured, Group-
+Oriented, Cognitive-Behavioral Programs for Offenders” (Apr. 2005) 32(2) Criminal Justice and Behavior 172–204.
+41
+     Crime and Justice Institute, supra note 36.
+
+                                                      35
+
+                                                               of collaboration have generally shown
+FIGURE D.5. COLLABORATION                                      improved outcomes and are able to
+                                                               implement evidence-based practices that
+                                                               may involve additional justice partner
+                                   79% 79% 80% 81%             buy-in.42
+              75% 76% 74% 78%
+
+                                                               Management and Administrative
+     46%                                                       Practices
+                                                     Clear direction, support, and oversight from
+                                                     probation department management are
+                                                     necessary to ensure that officers understand
+                                                     the department’s evidence-based practices
+                                                     and protocols and are motivated to work
+                                                     toward full implementation.43 To assess
+                                                     how probation departments’ management
+                                                     and administrative practices align with
+                                                     evidence-based practices (Figure D.6), the
+annual assessment includes nine questions that explore how hiring and performance review
+guidelines and practices are linked to evidence-based practice skills and whether:
+
+      •    Supervisors monitor evidence-based
+           adult felony offender supervision
+                                                          FIGURE D.6. MANAGEMENT AND ADMINISTRATION
+           practices by observing offender
+           contacts;
+
+      •    The department collects service and
+           offender outcome data and data are                            69% 67%
+                                                                                    64% 67%
+                                                                                               70% 68% 68% 69%
+           used internally to improve services
+           and practices;
+
+      •    There has been a formal evaluation of              28%
+           supervision practices; and
+
+      •    Supervisors support and monitor the
+           use of risk and needs assessments,
+           motivational interviewing, and
+           cognitive behavioral therapy.
+
+42
+  See, e.g., Judicial Council of Cal., The California Risk Assessment Pilot Project: The Use of Risk and Needs
+Assessment Information in Adult Felony Probation Sentencing and Violation Proceedings (Dec. 2015).
+43
+  Paula Smith, Paul Gendreau, and Kristin Swartz, “Validating the Principles of Effective Intervention: A
+Systematic Review of the Contributions of Meta-analysis in the Field of Corrections” (Feb. 2009) 4(2) Victims &
+Offenders 148–169.
+
+                                                        36
+
+The SB 678 program has been highly effective in increasing the use of evidence-based practices
+in probation departments throughout the state and has resulted in substantial reductions in the
+number of adult felony offenders going to state prison. More in-depth examination of their use in
+the past year has revealed a number of ways departments are working to establish best practices
+year to year while also constantly evaluating the practices and programs in place to ensure they
+are producing the desired results. Departments have also demonstrated flexibility and
+resourcefulness in making use of both the services and programs available locally and their own
+local capacity to evaluate the same, whether internally or with the assistance of third-party
+consultants and researchers.
+
+                                               37
+
+                        Appendix E:
+      Performance Outcome Measures for the SB 678 Program
+
+TABLE E.1. PERFORMANCE OUTCOME MEASURES FOR THE SB 678 PROGRAM (PEN. CODE, §§ 1231 & 1232)
+
+                     2018      2019      2020          2021      2022      2023      2024      2025
+
+ Percentage of
+ individuals
+ under local
+ supervision
+                      81        81        81            81        84        79        83        86
+ supervised with
+ evidence-based
+ practices1
+ (§ 1231(b)(1))
+ Number of
+ individuals
+ under local
+ supervision
+ supervised with                                                                              94,755
+ evidence-based
+ practices1
+ (§ 1231(b)(1))2
+ Total probation
+ completions        47,076    47,090    43,213         62,833   39,843    45,319    44,737    45,407
+ (§ 1231(b)(4))
+
+ Unsuccessful
+ completions        14,140    14,772     8,397         9,553     9,816    10,945    10,187     9,886
+ (§ 1231(b)(4))
+
+ Felony filings3
+                    190,822   183,439   174,499    186,574      181,559   183,169   181,529   194,346
+ (§ 1231(d)(1))
+
+ Felony
+ convictions        107,121   89,304    75,702         62,858   57,155    61,476    69,424    72,196
+ (§ 1231(d)(2))
+
+ Felony prison
+ admissions5        35,366    34,476    11,603         29,398   28,387    29,746    26,674    26,254
+ (§ 1231(d)(3))
+
+ New felony
+ probation grants   57,805    57,556    40,531         50,445   53,737    51,924    48,093    49,513
+ (§ 1231(d)(4))
+
+ Adult felony
+ probation
+                    265,070   262,483   255,432    231,313      227,683   229,165   225,479   222,497
+ population
+ (§ 1231(d)(5))
+
+ Total supervised
+ felony             313,544   311,275   304,431    276,101      271,344   273,615   270,369   266,969
+ population
+
+                                                  38
+
+                            2018        2019        2020         2021       2022        2023         2024        2025
+
+    Total probation
+    revocations to          8,137       8,237       4,937        5,495      5,881       6,333        5,516       5,245
+    state prison
+
+    Prison
+    revocations for
+    new felony
+                            2,948       2,816       1,858        2,229      2,201       2,457        2,053       1,873
+    offense
+    (§ 1231(d)(6) &
+    (7))
+
+    Total probation
+    revocations to          6,427       6,504       2,942        2,899      3,165       3,549        3,350       3,253
+    county jail
+
+    Jail revocations
+    for new felony
+    offense                 1,416       1,258        614          699        981         835          691         780
+    (§ 1231(d)(8) &
+    (9))
+
+    Total
+                           14,140      14,772       8,397        9,553      9,816      10,945        10,187      9,886
+    revocations
+
+    Felony
+    probationers
+    convicted of a          6.25%       5.81%       3.64%        4.29%     4.38%       4.39%         4.08%       4.63%
+    crime5
+    (§ 1232(c))
+
+    Percentage of
+    felony
+    probationers
+                             3.27        3.06        2.09        2.60        2.58       2.50          2.28       2.48
+    convicted of a
+    felony5
+    (§ 1232(c))
+
+Notes: Except where indicated, all data were reported to the Judicial Council by 58 probation departments.
+CDCR = California Department of Corrections and Rehabilitation; MS = mandatory supervision; PRCS = postrelease
+community supervision.
+1
+ The data reported are statewide averages, including for individuals on warrant status. This figure includes MS and
+PRCS. These data were reported to the Judicial Council using the same annual survey used for category spending
+percentages in Table 1 on page 13. See the note below that table for a list of county departments not represented in
+each year’s data. In 2018 this figure represented 52 departments; in 2019, 49; in 2020 and 2021, 58; in 2022, 49; in
+2023, 54; and in 2024 and 2025, 58.
+2
+ Penal Code section 1231 was amended in 2025 by Sen. Bill 157 (Stats. 2025, ch. 111) to include the reporting of this
+measure as part of the requirements of the SB 678 program.
+3
+    These data were taken from the 2026 Court Statistics Report. Data are reported by fiscal year.
+4
+    Data are provided by the California Department of Corrections and Rehabilitation, Office of Research, by request.
+5
+  These figures represent probation departments able to report complete data for the year. In 2018 this figure
+represented 55 departments; in 2019, 56; in 2020, 2021, 2022, 2023, 2024, and 2025, 57.
+
+                                                            39
+
+Supervision Policies, Procedures, Programs, or Practices That Were Eliminated
+or Added to Increase the Use of Evidence-Based Practices in 2025
+
+Penal Code section 1231 lists the outcome-based measures listed that should be identified and
+tracked as part of the SB 678 program. Since the program’s enactment in 2009, this list has
+included a “Specification of supervision policies, procedures, programs, and practices that were
+eliminated.” Last year, Senate Bill 157 (Stats. 2025, ch. 111) amended this language to qualify
+and expand the requirement to “Specification of supervision policies, procedures, programs, and
+practices that were eliminated or added to increase the use of evidence-based practices.” Below
+are those items reported added or eliminated by county departments in 2025, as well as those
+items reported as eliminated prior to 2025.
+
+Policies, procedures, programs, and practices that were eliminated in 2025:
+
+    •   Flash incarcerations longer than five days
+    •   Certain more punitive practices
+
+Policies, procedures, programs, and practices that were added in 2025:
+
+    •   Case audits
+
+    •   Cognitive behavioral therapy (CBT) and moral recognition therapy (MRT) programs
+        and training
+
+    •   Day reporting center
+
+    •   Firearm relinquishment activities, including a full-time deputy probation officer,
+        participation in a multidisciplinary team, and collaboration with the local superior court
+
+    •   Implementation of and training on new behavior response guidelines
+
+    •   Integration of risk and needs assessment findings into probation case management
+        systems to inform supervision decisions
+
+    •   Internal anger management program
+
+    •   Journaling programs
+
+    •   Mobile Community Assessment and Services Center to deliver probation services to
+        unhoused individuals and underserved communities
+
+    •   Motivational interviewing
+
+    •   New departmental policies related to case notes and contact frequency
+
+    •   Probation recovery residence housing
+
+                                               40
+
+    •   Structured office visits
+
+    •   Wraparound housing services
+
+Policies, procedures, programs, and practices that were eliminated prior to 2025
+
+    •   Using a “one size fits all” supervision approach; now using risk level to determine
+        supervision approach.
+
+    •   Organizing caseloads by offense type or subjective criteria.
+
+    •   Actively supervising low-risk felony offenders; now banking low-risk felony offenders.
+
+    •    “Zero tolerance” violation policies; now using graduated sanctions to respond to
+        violations.
+
+                                               41

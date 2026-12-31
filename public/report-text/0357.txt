@@ -1,0 +1,397 @@
+Title: The Need for New Judgeships in the Superior Courts: 2014 Update of the Judicial Needs Assessment, as required under Government Code section 69614(c)(1)and(3) (December)
+Report ID: 0357
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2014-judicialneedsasessment-gov_69614-c-1-3.pdf
+Extraction method: Native selectable text extracted from the source PDF
+NOTICE: Text is a reading aid and may not preserve the source PDF layout. The linked source PDF is authoritative.
+
+--- TRANSCRIPT TEXT ---
+J UDICIAL C OUNCIL OF C ALIFORNIA
+
+455 Golden Gate Avenue                                               Report Summary
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+                                          Report title: The Need for New Judgeships in the Superior Courts: 2014
+TDD 415-865-4272
+Fax 415-865-4205
+                                          Update of the Judicial Needs Assessment
+www.courts.ca.gov
+                                          Statutory citation: Government Code section 69614(c)(1) and (3)
+
+HON. TANI G. CANTIL-SAKAUYE               Date of report: December 17, 2014
+Chief Justice of California
+Chair of the Judicial Council
+                                          The Judicial Council has submitted a report to the Legislature in
+HON. DOUGLAS P. MILLER                    accordance with Government Code section 69614(c)(1) and (3), which
+Chair, Executive and Planning Committee
+                                          requires the council to provide an update every two years on the need for
+HON. DAVID M. RUBIN                       new judgeships in the California superior courts and to report on the
+Chair, Litigation Management Committee
+                                          conversion of certain subordinate judicial officer (SJO) positions to
+HON. KENNETH K. SO                        judgeships.
+Chair, Policy Coordination and
+Liaison Committee
+                                          The following summary of the report is provided under Government
+HON. HARRY E. HULL, JR.                   Code section 9795.
+Chair, Rules and Projects Committee
+
+HON. JAMES E. HERMAN                      The Judicial Council finds that, consistent with previous reports, a
+Chair, Technology Committee
+                                          significant, critical need for new judgeships remains. Nearly 270 new
+Hon. Marla O. Anderson                    judgeships are needed to meet the workload-based need in the trial courts,
+Hon. Judith Ashmann-Gerst
+Hon. Brian John Back                      with some courts having a shortfall as great as 70 percent between
+Hon. Marvin R. Baxter                     judicial positions needed and the number of filled and authorized
+Hon. Richard Bloom
+Mr. Mark G. Bonino                        positions.
+Hon. James R. Brandlin
+Hon. David De Alba
+Hon. Emilie H. Elias                      The Judicial Council must also report on the conversion of subordinate
+Hon. Noreen Evans
+Mr. James P. Fox                          judicial officer (SJO) positions, in excess of the maximum 16 per year,
+Ms. Donna D. Melby
+Hon. Gary Nadler                          that result in judges being assigned to family or juvenile assignments
+Ms. Debra Elaine Pole                     previously held by SJOs. Conversions of additional positions were
+Hon. David Rosenberg
+Hon. Dean T. Stout                        authorized for fiscal year 2011–2012 (Gov. Code, § 69616), and under
+Hon. Martin J. Tangeman
+                                          this authority, four SJO positions were converted to judgeships—one
+ADVISORY MEMBERS                          each in the Superior Courts of Alameda (June 2012), Los Angeles
+Hon. Daniel J. Buckley
+Mr. Richard D. Feldstein                  (January 2012), Orange (January 2012), and Sacramento (March 2012)
+Hon. David E. Gunn
+Hon. Morris D. Jacobson
+                                          Counties. Those courts have confirmed that those family and juvenile
+Hon. Brian L. McCabe                      calendars are now presided over by judges.
+Mr. Frank A. McGuire
+Hon. Marsha G. Slough
+Ms. Mary Beth Todd
+Hon. Charles D. Wachob
+Hon. Joan P. Weber
+
+MR. MARTIN HOSHINO
+Administrative Director,
+Judicial Council
+
+December 17, 2014
+Page 2
+
+Conversions of 10 additional subordinate judicial officer positions were also authorized for fiscal
+year FY 2013–2014 (Gov. Code, § 69617). No SJO positions were converted under this
+authority.
+
+After December 17, 2014, the full report can be accessed here: www.courts.ca.gov/7466.htm.
+
+A printed copy of the report may be obtained by calling 415-865-7454.
+
+The Need for New
+Judgeships in the
+Superior Courts:
+2014 Update of the
+Judicial Needs
+Assessment
+REPORT TO THE LEGISLATURE UNDER
+GOVERNMENT CODE SECTION
+69614(C)(1)&(3)
+
+NOVEMBER 2014
+
+Please address inquiries to:
+
+Judicial Council of California
+Office of Court Research
+455 Golden Gate Avenue
+San Francisco, California 94102-3688
+
+research@jud.ca.gov
+
+ JUDICIAL COUNCIL OF CALIFORNIA
+
+      Hon. Tani G. Cantil-Sakauye
+      Chief Justice of California and
+       Chair of the Judicial Council
+
+           Martin Hoshino
+         Administrative Director
+
+               Jody Patel
+              Chief of Staff
+
+OPERATIONS AND PROGRAMS DIVISION
+
+            Curtis L. Child
+         Chief Operating Officer
+
+   COURT OPERATIONS SERVICES
+
+         Donna S. Hershkowitz
+               Director
+
+         Leah Rose-Goodwin
+    Manager, Office of Court Research
+       Primary Author of Report
+
+Access to Justice Requires Having Sufficient Judicial Resources
+Government Code section 69614(c)(1) requires the Judicial Council to report to the Legislature
+and the Governor on or before November 1 of every even-numbered year on the need for new
+judgeships in each superior court, using the uniform criteria for the allocation of judgeships
+described in Government Code section 69614(b). Government Code section 69614(c)(3) requires
+the Judicial Council to report on the status of the conversion of additional subordinate judicial
+officer positions to family or juvenile assignments.
+
+The public’s right to timely access to justice is contingent on having adequate judicial resources
+in every jurisdiction. The number of judgeships authorized and funded by the Legislature has not
+kept pace with workload, leaving many courts with serious shortfalls—as high as nearly 70
+percent—between the number of judgeships needed and the number that have been authorized
+and filled.
+
+Securing new judgeships is one of the core elements of the Chief Justice’s Three-Year Blueprint
+for a Fully Functioning Judicial Branch and has been a top priority for the Judicial Council for
+many years.1
+
+Quantifying the Need for New Judgeships in the Superior Courts
+California is a pioneer in the measurement of judicial workload-based need, having been the first
+state to use a weighted caseload methodology to assess the need for judicial officers, beginning
+in 1963.2 Since then, weighted caseload has become a nationally accepted methodology for
+measuring judicial workload. The current methodology used to assess the need for judicial
+officers in the superior courts is based on a time study conducted in 2010, in which over 500
+judicial officers in 15 courts participated. The time study findings resulted in the development of
+a set of caseweights that quantify the amount of case processing time needed for different case
+types, taking into account the full range of possible case processing outcomes and their relative
+probability of occurrence. The caseweights that resulted from the 2010 time study were approved
+by the Judicial Council in December 2011.
+
+The caseweights are used to estimate judicial officer need by multiplying each caseweight by a
+three-year rolling average of filings for that casetype and dividing by the available time in
+minutes that judicial officers have to hear cases. The result is expressed in full-time equivalent
+judicial positions (FTEs).
+
+1
+ See, for example, Judicial Council reports from August 24, 2001; October 26, 2001; August 27, 2004; February 23,
+2007; October 24, 2008; October 29, 2010; and October 25, 2012.
+2
+  Henry O. Lawson and Barbara J. Glente, Workload Measures in the Courts (Williamsburg, VA: National Center
+for State Courts, 1980).
+
+2014 Statewide Judicial Need Shows a Critical Need for New Judgeships
+Consistent with reports submitted in previous years, the 2014 Judicial Needs Assessment shows
+that there is a critical shortage of judges relative to the workload needs in California’s trial
+courts. Table 1 summarizes the statewide judicial need compared to available resources based on
+a three-year average of filings from fiscal years 2010–2011 through 2012–2013, showing that
+2,171.3 FTE judicial officers are needed statewide, compared to 1,963.3 FTE authorized and
+funded positions. While Assembly Bill159 (Stats. 2007, ch. 722) authorized 50 new judgeships
+for the superior courts, those positions have neither been funded nor filled.
+
+Table 1 shows the total assessed statewide need for judicial officers has declined by 5 percent
+since the 2012 Judicial Needs Assessment. Lower overall filings counts in recent years account
+for the slight decline in statewide assessed judicial need.
+
+Table 1: Statewide Need for Judicial Officers, 2012 and 2014 Judicial Needs Assessments
+
+                                                                           Authorized and
+                                        Authorized Judicial                Funded Judicial                Assessed Judicial
+                                                         1
+    Year                                 Positions (AJP)                   Positions (AJP)                   Need (AJN)
+    2012                                                 2,022                         1,972                       2,286.1
+    2014
+           2                                           2,013.3                      1,963.3                        2,171.3
+    Change (2012 to 2014)                                   -8.7                       -8.7                         -114.8
+1
+    Includes the 50 judgeships that were authorized by AB 159 (Stats. 207, ch. 722) but never funded nor filled.
+2
+  AJP changed since the last assessment because the Superior Court of California, County of San Bernardino, was authorized to
+add two SJO positions in FY 2011–2012 based on workload need. Also, several courts have requested that the Judicial Council’s
+Executive and Planning (E&P) Committee approve changes in the number of authorized commissioner FTEs following a refresh of
+that data in September 2014 These changes, which are reflected in the table, are mostly requests for reductions in FTEs and are in
+the process of being confirmed by E&P.
+
+Nearly 270 Judicial Officers Needed Statewide to Meet Workload Demand
+Judicial need is calculated by taking the difference between the assessed judicial need in each
+court and the number of authorized/funded positions in each court. The assessed judicial need in
+each court compared to the number of authorized and filled positions is shown in Appendix A.
+Calculating the statewide need for judgeships is not as simple as subtracting the number of
+authorized and funded positions from the assessed judicial need. That calculation would show a
+need of just over 200 judgeships; however, net statewide calculations of judicial need do not
+accurately identify the branch’s need for new judgeships because judgeships are not allocated at
+the statewide level but are allocated to individual trial courts.
+
+By way of illustration, the branch’s smallest courts are statutorily provided with a minimum of
+two judgeships and are authorized to have at least 0.3 FTE of a federally funded child support
+commissioner, for a total of 2.3 FTE judicial officers, even though the workload need in those
+courts may translate to a much smaller number of judge FTEs. As Appendix A shows, under a
+pure workload analysis, one of California’s two-judge courts would need only 0.2 FTE judicial
+                                                                                                                             Page 2
+
+officers, but it has 2.3 FTE authorized positions. That court thus shows a negative number in the
+need for new judicial officers. This negative number does not and should not offset the 57
+judicial officers that San Bernardino needs to meet its workload-based need. In other words, the
+fact that some courts may have more authorized positions than assessed judicial need under a
+pure application of the weighted caseload methodology does not take away from the needs in
+other courts. As a result, a net calculation of need, adding these positives and negatives, provides
+an artificially low estimate of judicial need in California courts.
+
+The actual statewide need for new judgeships is calculated by adding the judicial need among
+only the courts that have fewer judgeships than their workload demands. Based on the 2014
+Judicial Needs Assessment, 35 courts need new judgeships, for a total need of 269.8 FTEs (Table
+2). This is nearly 14 percent higher than the 1,963.3 authorized and funded judicial positions.
+The need estimate does not include judicial vacancies, resulting from retirements, elevations, or
+other changes, that have not yet been filled.3
+
+Table 2: Need for New Judgeships, by Court
+                                A                   B                  C                  D
+
+                          Authorized
+                          and funded             2014     Funded AJN-                 % need
+                            Judicial          Assessed        AJP                    over AJP
+County                     Positions1       Judicial Need    (B-A)                     (C/B)
+ Amador                             2.3                 2.7                  0.4                19%
+ Butte                             13.0                14.2                  1.2                 9%
+ Calaveras                          2.3                 2.8                  0.5                20%
+ Del Norte                          2.8                 3.7                  0.9                34%
+ El Dorado                          9.0                 9.9                  0.9                10%
+ Fresno                            49.0                60.7                 11.7                24%
+ Humboldt                           8.0                10.6                  2.6                33%
+ Imperial                          11.3                13.8                  2.5                22%
+ Kern                              43.0                58.0                 15.0                35%
+ Kings                              8.6                11.4                  2.8                33%
+ Lake                               4.8                 5.2                  0.4                 9%
+ Lassen                             2.3                 3.2                  0.9                40%
+ Los Angeles                      585.3               629.5                 44.2                 8%
+ Madera                             9.3                10.9                  1.6                17%
+ Merced                            12.0                16.7                  4.7                39%
+ Monterey                          21.2                21.8                  0.6                 3%
+ Napa                               8.0                 8.2                  0.2                 3%
+ Orange                           144.0               155.6                 11.6                 8%
+ Placer                            14.5                19.4                  4.9                34%
+ Riverside                         76.0               127.4                 51.4                68%
+ Sacramento                        72.5                81.8                  9.3                13%
+ San Benito                         2.3                 2.8                  0.5                23%
+San Bernardino                     86.0               143.0                 57.0                66%
+ San Joaquin                       33.5                42.3                  8.8                26%
+ San Luis Obispo                   15.0                17.9                  2.9                19%
+ Santa Cruz                        13.5                14.2                  0.7                 5%
+ Shasta                            12.0                16.4                  4.4                36%
+ Solano                            23.0                25.0                  2.0                 9%
+ Sonoma                            23.0                26.1                  3.1                14%
+ Stanislaus                        24.0                32.6                  8.6                36%
+ Sutter                             5.3                 6.7                  1.4                27%
+ Tehama                             4.3                 5.8                  1.5                34%
+ Tulare                            23.0                25.9                  2.9                13%
+ Ventura                           33.0                40.4                  7.4                22%
+ Yuba                               5.3                 5.6                  0.3                 5%
+    Total need:                                                            269.8
+1
+ Authori zed judi ci a l pos i ti ons , not i ncl udi ng judges hi ps tha t were a uthori zed
+under AB 159.
+
+3
+    Judicial vacancies are reported monthly here: http://www.courts.ca.gov/15893.htm
+                                                                                                      Page 3
+
+Status of Conversion of Additional SJO Positions to Family and Juvenile
+Assignments
+As directed by Government Code section 69614(c)(3), this report also addresses the
+implementation of conversions of additional subordinate judicial officer (SJO) positions (above
+the 16 authorized per year) that result in judges being assigned to family or juvenile assignments
+previously held by SJOs (as authorized by Gov. Code, § 69615(c)(1)(C)).
+
+Conversions of additional positions were authorized for fiscal year 2011–2012 (Gov. Code,
+§ 69616). Under this authority, four SJO positions were converted to judgeships—one each in
+the Superior Courts of Alameda (June 2012), Los Angeles (January 2012), Orange (January
+2012), and Sacramento (March 2012) Counties. At the time of the 2012 Judicial Needs
+Assessment, the Governor had not yet appointed judges to fill those newly created judgeships;
+however, the courts in which the conversions took place committed to assigning judges (whether
+the newly appointed judges or other sitting judges) to either family or juvenile calendars that
+were previously presided over by subordinate judicial officers. The courts who converted those
+positions have confirmed that those family and juvenile calendars are now presided over by
+judges.
+
+Conversions of 10 additional positions were authorized for fiscal year FY 2013–2014 (Gov.
+Code, § 69617). No SJO positions were converted under this authority.
+
+Lack of Adequate Judicial Resources Is a Barrier to Access to Justice
+The public’s right to timely access to justice should not be contingent on the resource levels in
+the county in which they reside or bring their legal disputes. All Californians deserve to have the
+proper number of judicial officers for the workload in their jurisdiction. This report highlights
+the critical and ongoing need for new judgeships in the superior courts.
+
+                                                                                              Page 4
+
+Appendix A: Assessed Judicial Need Compared to Authorized and Funded Positions
+                                     A                     B                     C                    D
+
+                              Authorized
+                              and funded              2014               Funded AJN-           % need over
+                                Judicial            Assessed                 AJP                   AJP
+                                         1
+County                         Positions          Judicial Need             (B-A)                 (C/B)
+ Alameda                                  85.0                  70.1                 -14.9                   n/a
+ Alpine                                    2.3                   0.2                  -2.1                   n/a
+ Amador                                    2.3                   2.7                   0.4                  19%
+ Butte                                    13.0                  14.2                   1.2                   9%
+ Calaveras                                 2.3                   2.8                   0.5                  20%
+ Colusa                                    2.3                   1.6                  -0.7                   n/a
+ Contra Costa                             46.0                  42.5                  -3.5                   n/a
+ Del Norte                                 2.8                   3.7                   0.9                  34%
+ El Dorado                                 9.0                   9.9                   0.9                  10%
+ Fresno                                   49.0                  60.7                  11.7                  24%
+ Glenn                                     2.3                   2.0                  -0.3                   n/a
+ Humboldt                                  8.0                  10.6                   2.6                  33%
+ Imperial                                 11.3                  13.8                   2.5                  22%
+ Inyo                                      2.3                   1.6                  -0.7                   n/a
+ Kern                                     43.0                  58.0                  15.0                  35%
+ Kings                                     8.6                  11.4                   2.8                  33%
+ Lake                                      4.8                   5.2                   0.4                   9%
+ Lassen                                    2.3                   3.2                   0.9                  40%
+ Los Angeles                             585.3                 629.5                  44.2                   8%
+ Madera                                    9.3                  10.9                   1.6                  17%
+ Marin                                    12.7                  11.8                  -0.9                   n/a
+ Mariposa                                  2.3                   1.3                  -1.0                   n/a
+ Mendocino                                 8.4                   7.3                  -1.1                   n/a
+ Merced                                   12.0                  16.7                   4.7                  39%
+ Modoc                                     2.3                   0.8                  -1.5                   n/a
+ Mono                                      2.3                   1.1                  -1.2                   n/a
+ Monterey                                 21.2                  21.8                   0.6                   3%
+ Napa                                      8.0                   8.2                   0.2                   3%
+ Nevada                                    7.6                   5.4                  -2.2                   n/a
+ Orange                                  144.0                 155.6                  11.6                   8%
+ Placer                                   14.5                  19.4                   4.9                  34%
+ Plumas                                    2.3                   1.4                  -0.9                   n/a
+ Riverside                                76.0                 127.4                  51.4                  68%
+ Sacramento                               72.5                  81.8                   9.3                  13%
+ San Benito                                2.3                   2.8                   0.5                  23%
+San Bernardino                            86.0                 143.0                  57.0                  66%
+ San Diego                               154.0                 153.3                  -0.7                   n/a
+ San Francisco                            55.9                  53.8                  -2.1                   n/a
+ San Joaquin                              33.5                  42.3                   8.8                  26%
+ San Luis Obispo                          15.0                  17.9                   2.9                  19%
+ San Mateo                                33.0                  31.1                  -1.9                   n/a
+ Santa Barbara                            24.0                  23.4                  -0.6                   n/a
+ Santa Clara                              89.0                  69.6                 -19.4                   n/a
+ Santa Cruz                               13.5                  14.2                   0.7                   5%
+ Shasta                                   12.0                  16.4                   4.4                  36%
+ Sierra                                    2.3                   0.2                  -2.1                   n/a
+ Siskiyou                                  5.0                   3.4                  -1.6                   n/a
+ Solano                                   23.0                  25.0                   2.0                   9%
+ Sonoma                                   23.0                  26.1                   3.1                  14%
+ Stanislaus                               24.0                  32.6                   8.6                  36%
+ Sutter                                    5.3                   6.7                   1.4                  27%
+ Tehama                                    4.3                   5.8                   1.5                  34%
+ Trinity                                   2.3                   1.6                  -0.7                   n/a
+ Tulare                                   23.0                  25.9                   2.9                  13%
+ Tuolumne                                  4.8                   4.3                  -0.5                   n/a
+ Ventura                                  33.0                  40.4                   7.4                  22%
+ Yolo                                     12.4                  11.2                  -1.2                   n/a
+ Yuba                                      5.3                   5.6                   0.3                   5%
+1
+  Authorized judicial positions include both judgeships and subordinate judicial officer positions. Authorized
+judgeships consist of those codified in Government Code sections 69580 through 69611 plus the 50 judgeships
+that were authorized and funded with SB 56 (stats. 2006, ch. 390) but not the 50 judgeships that were authorized
+with AB 159 but never funded. Since 2006, there have been a few changes to AJP resulting from changes in
+authorized subordinate judicial officers. In FY 11-12, the Superior Court of California, County of San Bernardino
+was authorized to add two SJO positions based on workload need. Also, in September 2014, Judicial Council staff
+refreshed the authorized commissioner FTE, and several courts have requested that the Executive and Planning
+Committee of the Judicial Council approve changes--mostly reductions-- in the number of authorized
+commissioner FTE. The table has been updated to reflect those requested changes, which were approved by E&P
+at their October 9, 2014 meeting.
+
+                                                                                                                    Page 5

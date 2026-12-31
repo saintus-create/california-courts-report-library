@@ -1,0 +1,912 @@
+Title: Court Realignment Data (Calendar Year 2023), as required under Penal Code section 13155 (July)
+Report ID: 0074
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2024-court-realignment-data-2023-pc13155.pdf
+Extraction method: Native selectable text extracted from the source PDF
+NOTICE: Text is a reading aid and may not preserve the source PDF layout. The linked source PDF is authoritative.
+
+--- TRANSCRIPT TEXT ---
+455 Golden Gate Avenue
+San Francisco, CA 94102-3688
+                                          July 15, 2024
+Tel. 415-865-4200
+Fax 415-865-4205
+www.courts.ca.gov
+
+                                          Hon. Scott Wiener
+H O N . P A T R I CI A G U E R R E R O    Chair, Senate Committee on Budget and Fiscal Review
+Chief Justice of California               Chair, Joint Legislative Budget Committee
+Chair of the Judicial Council
+                                          Legislative Office Building
+HON. BRAD R. HILL                         1020 N Street, Suite 502
+Chair, Executive and Planning Committee   Sacramento, California 95814
+HON. ANN C. MOORMAN
+Chair, Judicial Branch Budget Committee   Hon. Jesse Gabriel
+                                          Chair, Assembly Committee on Budget
+VACANT
+Chair, Legislation Committee
+                                          Vice-Chair, Joint Legislative Budget Committee
+Chair, Litigation Management Committee    1021 O Street, Suite 8230
+                                          Sacramento, California 95814
+H O N . C A R I N T . F U J I S A KI
+Chair, Rules Committee
+                                          Mr. Joe Stephenshaw
+HON. KYLE S. BRODIE                       Director, California Department of Finance
+Chair, Technology Committee
+                                          915 L Street
+Hon. Maria Lucy Armendariz                Sacramento, California 95814
+Hon. C. Todd Bottke
+Hon. Jonathan B. Conklin
+Hon. Carol A. Corrigan                    Ms. Linda Penner
+Hon. Michelle Williams Court
+Hon. Charles S. Crompton                  Chair, Board of State and Community Corrections
+Hon. Samuel K. Feng                       2590 Venture Oaks Way, Suite 200
+Mr. David D. Fu
+Hon. Maureen F. Hallahan                  Sacramento, California 95833
+Ms. Rachel W. Hill
+Hon. Brian Maienschein
+Ms. Gretchen Nelson                       Re: Court Realignment Data (Calendar Year 2023), as required under
+Mr. Maxwell V. Pritt                      Penal Code section 13155
+Hon. Thomas J. Umberg
+
+ADVISORY MEMBERS                          Dear Senator Wiener, Assembly Member Gabriel, Mr. Stephenshaw, and
+Ms. Kate Bieker                           Ms. Penner:
+Hon. Judith K. Dulcich
+Hon. Maria D. Hernandez
+Mr. Charles Johnson                       Under Penal Code section 13155, the Judicial Council is submitting Court
+Mr. Darrel E. Parker
+Mr. David H. Yamasaki                     Realignment Data (Calendar Year 2023) on implementation of the 2011
+Hon. Erica R. Yew                         Criminal Justice Realignment. This 12th annual report includes statistics
+M S . S H E L L E Y CU R R A N
+                                          from January 1 through December 31, 2023, for each county regarding
+Administrative Director
+Judicial Council
+
+July 15, 2024
+Page 2
+
+the dispositions of felonies at sentencing and petitions to revoke probation, mandatory
+supervision, postrelease community supervision, and parole.
+
+If you have any questions related to this report, please contact Ms. Francine Byrne, director,
+Criminal Justice Services, at 415-865-4013 or francine.byrne@jud.ca.gov.
+
+Sincerely,
+
+Shelley Curran
+Administrative Director
+Judicial Council
+
+SC/FB/aw
+Attachments
+
+July 15, 2024
+Page 3
+
+cc:   Cara L. Jenkins, Legislative Counsel
+      Erika Contreras, Secretary of the Senate
+      Eric Dang, Counsel, Office of Senate President pro Tempore Toni G. Atkins
+      Emelyn Rodriguez, General Counsel, Office of Assembly Speaker Robert Rivas
+      Anita Lee, Principal Fiscal and Policy Analyst, Legislative Analyst’s Office
+      Gabriel Petek, Legislative Analyst, Legislative Analyst’s Office
+      Mark Jimenez, Principal Program Budget Analyst, Department of Finance
+      Henry Ng, Budget Analyst, Department of Finance
+      Margie Estrada, Chief Counsel, Senate Judiciary Committee
+      Mary Kennedy, Chief Counsel, Senate Public Safety Committee
+      Mark McKenzie, Staff Director, Senate Appropriations Committee
+      Nora Brackbill, Consultant, Senate Budget and Fiscal Review Committee
+      Hans Hemann, Principal Consultant, Joint Legislative Budget Committee
+      Morgan Branch, Consultant, Senate Republican Policy Office
+      Eric Csizmar, Consultant, Senate Republican Policy Office
+      Matt Osterli, Consultant, Senate Republican Fiscal Office
+      Alison Merrilees, Chief Counsel, Assembly Judiciary Committee
+      Gregory Pagan, Acting Chief Consultant, Assembly Public Safety Committee
+      Jennifer Kim, Consultant, Assembly Budget Committee
+      Jay Dickenson, Chief Consultant, Assembly Appropriations Committee
+      Annika Carlson, Consultant, Assembly Appropriations Committee
+      Lyndsay Mitchell, Consultant, Assembly Republican Office of Policy & Budget
+      Gary Olson, Consultant, Assembly Republican Office of Policy & Budget
+      Daryl Thomas, Consultant, Assembly Republican Office of Policy & Budget
+      Cory T. Jasperson, Director, Governmental Affairs, Judicial Council
+      Zlatko Theodorovic, Director, Budget Services, Judicial Council
+      Fran Mueller, Deputy Director, Budget Services, Judicial Council
+      Alona Daniliuk, Administrative Coordinator, Governmental Affairs, Judicial Council
+
+455 Golden Gate Avenue
+San Francisco, CA 94102-3688
+                                          Report title: Court Realignment Data (Calendar Year 2023)
+Tel. 415-865-4200
+Fax 415-865-4205                          Statutory citation: Penal Code section 13155
+www.courts.ca.gov
+
+                                          Date of report: July 12, 2024
+H O N . P A T R I CI A G U E R R E R O
+Chief Justice of California               The Judicial Council has submitted a report to the Legislature in
+Chair of the Judicial Council
+                                          accordance with Penal Code 13155.
+HON. BRAD R. HILL
+Chair, Executive and Planning Committee   The following summary of the report is provided under the requirements
+HON. ANN C. MOORMAN
+                                          of Government Code section 9795.
+Chair, Judicial Branch Budget Committee
+
+                                          This is the 12th annual Judicial Council report on the implementation of
+VACANT
+Chair, Legislation Committee
+                                          the 2011 Criminal Justice Realignment. This report includes statistics
+Chair, Litigation Management Committee    from January 1 through December 31, 2023, for each county regarding
+                                          the dispositions of felonies at sentencing and petitions to revoke
+H O N . C A R I N T . F U J I S A KI
+Chair, Rules Committee
+                                          probation, mandatory supervision, postrelease community supervision,
+                                          and parole.
+HON. KYLE S. BRODIE
+Chair, Technology Committee
+                                          The full report can be accessed here: www.courts.ca.gov/7466.htm.
+Hon. Maria Lucy Armendariz
+Hon. C. Todd Bottke
+Hon. Jonathan B. Conklin
+                                          A printed copy of the report may be obtained by calling 415-865-8994.
+Hon. Carol A. Corrigan
+Hon. Michelle Williams Court
+Hon. Charles S. Crompton
+Hon. Samuel K. Feng
+Mr. David D. Fu
+Hon. Maureen F. Hallahan
+Ms. Rachel W. Hill
+Hon. Brian Maienschein
+Ms. Gretchen Nelson
+Mr. Maxwell V. Pritt
+Hon. Thomas J. Umberg
+
+ADVISORY MEMBERS
+Ms. Kate Bieker
+Hon. Judith K. Dulcich
+Hon. Maria D. Hernandez
+Mr. Charles Johnson
+Mr. Darrel E. Parker
+Mr. David H. Yamasaki
+Hon. Erica R. Yew
+
+M S . S H E L L E Y CU R R A N
+Administrative Director
+Judicial Council
+
+                                                                                                                                            Attachment A
+
+                                           Court Realignment Data (Calendar Year 2023)
+
+This report fulfills the requirement under Penal Code section 13155 that the Judicial Council submit data regarding the implementation of the 2011
+Criminal Justice Realignment legislation to the California Department of Finance, the Board of State and Community Corrections, and the Joint
+Legislative Budget Committee.
+
+Please note the following:
+    •   The data presented in Tables 1–5 reflect the annual total of each item for all quarters reported by each court to the Judicial Council. The
+        reporting period is calendar year 2023 (January 1–December 31, 2023). This information may be revised and amended to correct initial
+        data reporting errors or to complete partially entered reports, but is current as of March 15, 2024. The reporting schedule for 2023 was as
+        follows:
+
+        •        Quarter 1: January 1–March 31, 2023 (data due April 30, 2023)
+        •        Quarter 2: April 1–June 30, 2023 (data due July 31, 2023)
+        •        Quarter 3: July 1–September 30, 2023 (data due October 31, 2023)
+        •        Quarter 4: October 1–December 31, 2023 (data due January 31, 2024)
+
+    •   Approximately 85 percent of the courts were able to report most (70 percent or more) of the requested data. Due to local case processing
+        practices and data availability, some of the trial court data is difficult to aggregate at the state level. Judicial Council staff work with local
+        courts to identify issues related to specific data elements to improve overall data reporting over time. The following notations are used for
+        courts reporting partial data:
+             *
+                Reported three quarters of data.
+            **
+                Reported two quarters of data.
+            ***
+                Reported one quarter of data.
+
+    •   Note that the sample size (n) for each data element is the total number of courts reporting any data for that item, including courts reporting
+        fewer than four quarters. Please see Attachment B for a full description of each data element.
+
+                                                                            1
+
+                                   Table 1: Presentencing and Initial Sentencing, 2023
+
+                                      2. Warrants
+                                   issued for failure                                      5. Jail—straight      6. Jail—split
+               1. Felony filings                        3. Prison     4. Probation
+Court                                 to appear—                                               sentence            sentence
+                                     presentencing
+                   (n = 56)             (n = 53)        (n = 55)          (n = 55)              (n = 55)             (n = 54)
+STATEWIDE          162,137              46,706           27,817           58,903                 4,970                3,161
+Alameda              3,923               1,458            389              2,359                    0                    0
+Alpine                 11                   5               0                 3                     1                    0
+Amador                555                 205              55               143                    11                    2
+Butte                1,299                505             338               784                    36                   43
+Calaveras             217                  13              38                62                     3                    2
+Colusa                166                  75              55                45                    23                    6
+Contra Costa         2,871                791              84              3,737                  160                   34
+Del Norte             312                 842             114                26                    42                    4
+El Dorado             801                 105             123               354                     2                   16
+Fresno               8,019               3,721           1,758             2,643                  189                  191
+Glenn                 265                 258              40               130                    12            Data not available
+Humboldt             1,116                510             202               561                     2                   58
+Imperial              886                 197             254               453                    19                   27
+Inyo                  212                  55              27                58                     6                    1
+Kern                 7,681               1,447           1,724             2,087                   43                  267
+Kings                1,276                491             527               547                    31                   47
+Lake                 1,055                573             106               212                     2                   24
+Lassen                386                  58             160                72                     9                   10
+Los Angeles         30,780               5,684           5,411             9,857                 2,284                  20
+Madera               1,347                475             268               512                    32                   22
+Marin                 622                129**             71               122                    10                   23
+Mariposa              184                  67              26                45                     5                    1
+Mendocino             798                 474             148               228                    33                   23
+Merced               1,545               1,183            323               685                    37                   30
+Modoc                 120                  20              13                34                     0                    1
+Mono                   91                  17               4                41                     0                    1
+Monterey             2,379                820             665               628                   109                   51
+Napa                  720                 0***            1**         Data not available    Data not available   Data not available
+Nevada                452                  0*              27               105                    1                    3
+Orange              12,004               2,502           1,471             3,672                  306                  215
+
+                                                             2
+
+                                           2. Warrants
+                                        issued for failure                                              5. Jail—straight      6. Jail—split
+                  1. Felony filings                              3. Prison         4. Probation
+Court                                      to appear—                                                       sentence            sentence
+                                          presentencing
+                       (n = 56)              (n = 53)             (n = 55)             (n = 55)              (n = 55)             (n = 54)
+Placer                   2,421                1,405                 397                  905                    86                   88
+Plumas                     72                   13                   14                    7                    0**                  13
+Riverside               11,971                7,321                3,836                4,340                  375                  659
+Sacramento               9,488           Data not available   Data not available   Data not available           85                   82
+San Benito                315                  164                   41                   60                   1***                  4*
+San Bernardino          12,960           Data not available   Data not available        4,018            Data not available   Data not available
+San Diego          Data not available    Data not available        2,437                5,058                  231                  174
+San Francisco           3,510            Data not available   Data not available   Data not available    Data not available   Data not available
+San Joaquin             5,315                  978                  912                 1,728                   29                  140
+San Luis Obispo         1,580                  311                  440                  569                    39                   76
+San Mateo               2,956                 1,538                 432                 1,064                   87                   30
+Santa Barbara           2,170                  489                  367                  890                    55                   60
+Santa Clara             5,238                 3,438                466**                2,933                 112**                 88**
+Santa Cruz              1,452                  561                  143                  708                    51                   95
+Shasta                  2,094                 2,122                 438                  518                    17                    6
+Sierra                    26                    8                     1                    3                     0                    0
+Siskiyou                 521                   756                   79                   93                     0                    4
+Solano                  1,872                  760                  309                  274                    10                   10
+Sonoma                  2,212                  665                  244                  684                    20                   86
+Stanislaus              4,532                  705                  731                 1,622                  126                   68
+Sutter                  1,010                  177                  190                  436                    33                   53
+Tehama                   634                   547                  202                  234                     3                   18
+Trinity                  173                   147                   23                   20                     0                    3
+Tulare                  2,896                  567                  617                  909                    13                   65
+Tuolumne                 457                   228                  140                  162                     0                   46
+Ventura                 3,070                  900                  662                  928                    95                  106
+Yolo               Data not available    Data not available           0                  253                    52                   52
+Yuba                    1,099                  226                  274                  282                    42                   13
+
+                                                                        3
+
+                                     Table 2: Felony Probation, 2023
+
+                                                                                 10. Felony probation
+               7. Petitions to   8. Felony probation    9. Felony probation                              11. Felony probation
+                                                                                  cases sentenced to
+Court          revoke/modify     cases revoked and      cases sentenced to                               cases sentenced to
+                                                                                     jail—straight
+                  probation           reinstated            state prison                                  jail—split sentence
+                                                                                       sentence
+                  (n = 54)             (n = 51)                 (n = 50)                (n = 50)                (n = 50)
+STATEWIDE          52,581              24,087                    4,705                   3,057                    476
+Alameda            4,735           Data not available       Data not available      Data not available      Data not available
+Alpine                4                    2                        0                       0                       0
+Amador               49                   12                        1                       2                       0
+Butte               909                  550                      128                      59                      40
+Calaveras           105                   73                       19                       5                       0
+Colusa               73                   26                        8                       7                       7
+Contra Costa       1,052                 821                        1                       1                       1
+Del Norte            68                   12                       20                      21                       0
+El Dorado           303                  151                        0                       0                       0
+Fresno             1,645                1,690                     515                     141                      34
+Glenn               282                   73                       14                       9               Data not available
+Humboldt            370                  226                        0                       0                       0
+Imperial            300                  126                        0                       0                       0
+Inyo                 91                   67                       16                       5                       1
+Kern               3,463                 252                      702                      54                      37
+Kings               236                  112                      153                       4                      24
+Lake                104                   47                        0                       0                       0
+Lassen               71                    8                        0                       0                       0
+Los Angeles        8,474                6,723                    1,051                   1,579                     58
+Madera              253                  104                        0                      14                       0
+Marin               331                  188                       15                       3                      16
+Mariposa             31                   12                        6                       4                       1
+Mendocino            96                  250                       54                      63                      13
+Merced              830                  160                       91                       5                       0
+Modoc                16                   10                        1                       0                       0
+Mono                 21                   12                        0                       0                       0
+Monterey            897                  261                       64                      36                       5
+Napa                531            Data not available             25*               Data not available      Data not available
+Nevada               84                   16                        0                      0                        0
+Orange             6,736                3,373                     594                     386                       1
+
+                                                        4
+
+                                                                                       10. Felony probation
+                  7. Petitions to      8. Felony probation    9. Felony probation                              11. Felony probation
+                                                                                        cases sentenced to
+Court             revoke/modify        cases revoked and      cases sentenced to                               cases sentenced to
+                                                                                           jail—straight
+                     probation              reinstated            state prison                                  jail—split sentence
+                                                                                             sentence
+                      (n = 54)               (n = 51)                 (n = 50)                (n = 50)                (n = 50)
+Placer                  439                    218                        8                       0                       8
+Plumas                   17                      0                        0                       0                       0
+Riverside              1,216                  1,190                      98                     211                      69
+Sacramento        Data not available     Data not available       Data not available              4                       0
+San Benito               29                     13                Data not available      Data not available      Data not available
+San Bernardino         3,562             Data not available       Data not available      Data not available              0
+San Diego         Data not available     Data not available       Data not available      Data not available      Data not available
+San Francisco     Data not available     Data not available       Data not available      Data not available      Data not available
+San Joaquin            1,921                    95                      108                      60                      54
+San Luis Obispo           0                    654                       92                      38                       0
+San Mateo              1,212             Data not available       Data not available      Data not available      Data not available
+Santa Barbara           962                    544                      105                      14                      20
+Santa Clara            583**                   387                      45**                    37**                    11**
+Santa Cruz              736                    603                       22                       4                       4
+Shasta                 1,050                   266                        4                       0                       2
+Sierra                    7                      1                        0                       0                       0
+Siskiyou                 50                     29                       6*                       0                       0
+Solano                  420                    286                        9                       0                       0
+Sonoma                 2,071                  1,629                      93                      65                       0
+Stanislaus              914                    783                      186                      27                      13
+Sutter            Data not available           216                       74                       8                       4
+Tehama                  136                     58                        5                       0                       0
+Trinity                  17                      0                        0                       0                       0
+Tulare                  596                    611                      126                       5                      10
+Tuolumne                183                    122                       13                       6                      30
+Ventura                3,710                   655                      167                     158                      11
+Yolo                    376                    272                Data not available      Data not available      Data not available
+Yuba                    214                     98                       66                      22                       2
+
+                                                              5
+
+                                        Table 3: Mandatory Supervision, 2023
+
+                                                        14. Calendar         15. Evidentiary
+               12. Petitions to                         events set on       hearings held on      16. Mandatory        17. Mandatory
+               revoke/modify      13. Warrants           petitions to          petitions to        supervision          supervision
+Court
+                 mandatory           issued            revoke/modify         revoke/modify        cases revoked        cases revoked
+                supervision                              mandatory             mandatory          and reinstated       and terminated
+                                                         supervision          supervision
+                   (n = 56)           (n = 52)             (n = 54)              (n = 50)             (n = 49)             (n = 51)
+STATEWIDE           4,364              4,845               13,224                  433                 2,957                1,458
+Alameda                6          Data not available   Data not available    Data not available   Data not available   Data not available
+Alpine                 0                  0                    0                     0                    0                    0
+Amador                 3                  4                   52                     7                    0                    2
+Butte                203                135                  647                     0                  106                   78
+Calaveras              0                  0                    0                     0                    0                    1
+Colusa                 2                  2                    0                     0                    2                    4
+Contra Costa          10                 45                   41                     1                   60                    1
+Del Norte              3                 79                    1                     2                    3                    5
+El Dorado             50                167                  482                     4                   25                    0
+Fresno               224                239                  747                     4                  144                  111
+Glenn                  0                  0                    0                     0                    0                    0
+Humboldt             139                375                  645                     0                   77                    0
+Imperial              19                133                   59                     0                    6                    7
+Inyo                   2                  1                    8                     0                    0                    2
+Kern                 277                459                  538                     1                  211                  101
+Kings                 27                 44                  221                     2                   15                   34
+Lake                   9                 41                   63                     0                    0                    6
+Lassen                 6                  1                   31                     0                    1                    2
+Los Angeles            9                 11                    3                     0                    7                    9
+Madera                54                 37                  307                     6                   11                   25
+Marin                 20                 41                   53                   0**                    9                    5
+Mariposa               0                  1                    9                     3                    0                    3
+Mendocino             11                  1                  166                     2                   15                   23
+Merced                32                 22                   92                     0                    5                    0
+Modoc                  1                  3                    2                     0                    1                    0
+Mono                   3                  9                    4                     0                    1                    0
+Monterey              54                 25                   51                    30                   16                   33
+Napa                  53                  9                  587                   252            Data not available         1***
+
+                                                               6
+
+                                                             14. Calendar         15. Evidentiary
+                  12. Petitions to                           events set on       hearings held on      16. Mandatory        17. Mandatory
+                  revoke/modify        13. Warrants           petitions to          petitions to        supervision          supervision
+Court
+                    mandatory             issued            revoke/modify         revoke/modify        cases revoked        cases revoked
+                   supervision                                mandatory             mandatory          and reinstated       and terminated
+                                                              supervision          supervision
+                      (n = 56)             (n = 52)             (n = 54)              (n = 50)             (n = 49)             (n = 51)
+Nevada                    6                    1                   19                     0                    0                    2
+Orange                  430                  262                 1,593            Data not available         383                  123
+Placer                  154                  112                  426                    29                    1                    1
+Plumas                    0                    3                    0                     0                    0                    1
+Riverside               482                  556                  641                     0                  753                  389
+Sacramento        Data not available   Data not available   Data not available    Data not available   Data not available   Data not available
+San Benito              3**                  18*                  4**             Data not available   Data not available   Data not available
+San Bernardino          211            Data not available         667             Data not available   Data not available   Data not available
+San Diego               217            Data not available   Data not available    Data not available   Data not available   Data not available
+San Francisco     Data not available   Data not available   Data not available    Data not available   Data not available   Data not available
+San Joaquin              95                  231                  745                    21                   14                    0
+San Luis Obispo           3                  966                   82                     0                    0                    0
+San Mateo                38                   26                   10             Data not available   Data not available   Data not available
+Santa Barbara           165                  100                  166                    12            Data not available          19
+Santa Clara             114                   67                  599                    0**                 30*                  104
+Santa Cruz               94                  4**                  417                     1                   65                   16
+Shasta                   45                   19                   76                     0                   10                    3
+Sierra                    0                    0                    0                     0                    0                    0
+Siskiyou                  0                   56                    0                     0                    0                    0
+Solano                    3                   48                  112                    11                    9                    5
+Sonoma                  266                  133                  569                     9                  247                   94
+Stanislaus              100                   57                  137                     0                  368                   19
+Sutter                   50                    6                   67                    11                   24                   25
+Tehama                   19                    6                   31                     1                    0                    0
+Trinity                   0                   10                    0                     0                    0                    0
+Tulare                   59                    9                  416                     1                   48                   59
+Tuolumne                 47                  162                  214                     3                   46                   13
+Ventura                 500                  102                 1,003                    0                  210                  117
+Yolo                     35            Data not available         346                    20                   28                    6
+Yuba                     11                    7                   75                     0                    6                    9
+
+                                                                    7
+
+                              Table 4: Postrelease Community Supervision (PRCS), 2023
+
+                                                                  21.             22. PRCS     23. PRCS
+                                            20. Calendar                                                     24. PRCS
+                                                             Evidentiary            cases        cases                     25. PRCS
+              18. Petitions      19.        events set on                                                      cases
+                                                            hearings held         revoked &    revoked &                     cases
+               to revoke/     Warrants       petitions to                                                   referred to
+Court                                                        on petitions         reinstated   reinstated                 revoked &
+              modify PRCS      issued      revoke/modify                                                      reentry
+                                                              to revoke/         w/o custody   w/ custody                 terminated
+                                                PRCS                                                           court
+                                                            modify PRCS              time         time
+                (n = 58)       (n = 55)       (n = 56)          (n = 53)           (n = 52)     (n = 50)     (n = 48)      (n = 51)
+STATEWIDE        24,318        16,048         60,585              853               2,410        8,834          66          1,493
+                               Data not                                            Data not     Data not      Data not     Data not
+Alameda           194          available        453         Data not available
+                                                                                   available    available     available    available
+Alpine              0              0              0                  0                0             0            0            0
+Amador             24             18            144                  6                0             6            0            0
+Butte             595            279            895                  0                6           302            0           34
+Calaveras          40             12             73                  0               14            11            1            4
+Colusa             34             20             78                  0                1            12            0            1
+Contra
+                   36             1             267                  1               10           13             1            1
+Costa
+Del Norte          51            145             81                  0                8           32             0            1
+El Dorado         119             62            500                  0                3            2             0            0
+                                                                                                              Data not
+Fresno            995            808           4,187                 32             1,425         160         available      357
+Glenn              22             15             27                   0                0            1            0             0
+Humboldt           90            103           509*                  0*               1*           0*           0*           14*
+Imperial          115             66            753                   0                4           15            0             3
+Inyo               33             22            132                   0                3           22            0             5
+Kern             1,003          1,384          1,616                  5              272          739           0*           207
+Kings             154            150           1,175                 12               12           81            0            38
+Lake               42             26            288                   4                0            0            0             4
+Lassen             38              7            138                   0                0            6            0             3
+Los Angeles      6,163          4,180         20,280                  4                0          891            0             2
+Madera            178             98           1,147                 10                1          134            0             5
+Marin              38             10            125                  0**               5           16           0**            0
+Mariposa           15             10             77                   2                1            7            0             1
+Mendocino         240             62            405                   3                3          115            0            17
+Merced            198            148           1,087                  3               0*           0*           0*            0*
+Modoc              20             12             38                   0                0            0            0             1
+Mono                1              1              4                   0                0            0            0             0
+
+                                                                 8
+
+                                                                      21.             22. PRCS     23. PRCS
+                                            20. Calendar                                                         24. PRCS
+                                                                 Evidentiary            cases        cases                     25. PRCS
+              18. Petitions      19.        events set on                                                          cases
+                                                                hearings held         revoked &    revoked &                     cases
+               to revoke/     Warrants       petitions to                                                       referred to
+Court                                                            on petitions         reinstated   reinstated                 revoked &
+              modify PRCS      issued      revoke/modify                                                          reentry
+                                                                  to revoke/         w/o custody   w/ custody                 terminated
+                                                PRCS                                                               court
+                                                                modify PRCS              time         time
+                (n = 58)      (n = 55)         (n = 56)             (n = 53)           (n = 52)     (n = 50)     (n = 48)      (n = 51)
+Monterey          131           203              602                   88                  3           50            0            65
+                                                                                       Data not     Data not      Data not     Data not
+Napa              111            0***            286                     46            available    available     available    available
+Nevada             52            24              220                     0                0            0             0            1
+                                                                                                                  Data not
+Orange           1,818           964            4,614           Data not available        3          1,691        available      11
+Placer            127           104              710                     19               0            43            0            0
+Plumas             7             7                39                      0               0             0            0            0
+Riverside        1,920         1,329            1,946                     1               0          1,842           0           117
+Sacramento        328          1,137             584                      0              13           230            0            2
+                                                                                                    Data not      Data not
+San Benito         59            36              156                     5*              2***       available     available      1***
+San                                                                                    Data not     Data not                   Data not
+                 2,464         1,543            3,894                    48                                          0
+Bernardino                                                                             available    available                  available
+                               Data not                                                Data not     Data not      Data not     Data not
+San Diego        1,641         available
+                                           Data not available   Data not available
+                                                                                       available    available     available    available
+San                            Data not                                                Data not     Data not      Data not     Data not
+                  225                      Data not available   Data not available
+Francisco                      available                                               available    available     available    available
+San Joaquin       175            532            1,747                    0                9           259           47            0
+San Luis
+                  249            120             616                     19               0           230            0            6
+Obispo
+                                                                                       Data not     Data not      Data not     Data not
+San Mateo         183            182             189            Data not available
+                                                                                       available    available     available    available
+Santa
+                   84            148             255                     13               4           52             0            8
+Barbara
+Santa Clara       439            202            1,620                 410               15**          169           0**          52
+                                                                                                                  Data not     Data not
+Santa Cruz        126            63              593                     1               10*          27*         available    available
+Shasta            139             77             232                      0               9            49            0           38
+Sierra              1              0              7                       1               0             0            0            0
+Siskiyou           12             42             120                     21               4             0            0            6
+Solano            431            273            1,921                    11               7            57            0           25
+Sonoma            284            112             559                     33              70           195            0           41
+Stanislaus        578            340             506                      0               0           384            0           57
+Sutter             68              2              0                       0               1            33            1            7
+
+                                                                     9
+
+                                                             21.        22. PRCS     23. PRCS
+                                       20. Calendar                                                24. PRCS
+                                                        Evidentiary       cases        cases                     25. PRCS
+           18. Petitions      19.      events set on                                                 cases
+                                                       hearings held    revoked &    revoked &                     cases
+            to revoke/     Warrants     petitions to                                              referred to
+Court                                                   on petitions    reinstated   reinstated                 revoked &
+           modify PRCS      issued    revoke/modify                                                 reentry
+                                                         to revoke/    w/o custody   w/ custody                 terminated
+                                           PRCS                                                      court
+                                                       modify PRCS         time         time
+             (n = 58)      (n = 55)      (n = 56)         (n = 53)       (n = 52)     (n = 50)     (n = 48)      (n = 51)
+Tehama          29            76           122                0              0           24            4             2
+Trinity         24            10            66                0              0            2            0             0
+Tulare         287           200          1,068               1              3          186            1            59
+Tuolumne        52            32           225                0              0           39            0             1
+Ventura       1,571          468          2,335              16            431          614           11           257
+                                                                                      Data not      Data not
+Yolo           144           79            426              38             55         available     available       8
+Yuba           121           104           448                 0            2           93             0           31
+
+                                                          10
+
+                                                      Table 5: Parole, 2023
+
+                                                                                                                           33. Parole
+                                                                  29.             30. Parole   31. Parole
+                                            28. Calendar                                                    32. Parole        cases
+                                                             Evidentiary            cases        cases
+              26. Petitions      27.        events set on                                                      cases       remanded
+                                                            hearings held        revoked &     revoked &
+               to revoke/     Warrants       petitions to                                                   referred to       to Cal.
+Court                                                        on petitions         reinstated   reinstated
+              modify parole    issued      revoke/modify                                                      reentry       Dept. of
+                                                              to revoke/         w/o custody   w/ custody
+                                               parole                                                          court      Corrections
+                                                            modify parole            time         time
+                                                                                                                            & Rehab.
+                 (n = 58)     (n = 54)        (n = 55)          (n = 50)           (n = 51)     (n = 49)     (n = 48)        (n = 52)
+STATEWIDE        16,997        12,994         32,794              590                681         3,593          76            21
+                               Data not                                            Data not     Data not      Data not      Data not
+Alameda            447         available        729         Data not available
+                                                                                   available    available     available     available
+Alpine              0             0               0                  0                0            0             0             0
+Amador              5             5              15                  3                0            2             0             0
+Butte              143           162            498                  0                0           146            0             0
+Calaveras           0             0               0                  0                1            0             0             0
+Colusa              2             0               8                  0                0            1             0             0
+Contra
+                   150            1             247                88                 8           119            1             1*
+Costa
+Del Norte          35            46              45                  0                7           17             7             0
+El Dorado          85            38             383                  2                1            3             0             0
+                                                                                                              Data not
+Fresno             99            624            463                  5               91           12          available        1
+Glenn                5           11              8                  0                 0             1           0*             0
+Humboldt           48*          81*            212*                0*                0*            0*           0*             5*
+Imperial             9           44             42                  0                 0             3            0             0
+Inyo                 1            3              2                  0                 0             1            0             0
+Kern               230          881            316                  6                50           195            0             0
+Kings               63           80            159                  1                 3             9            0             0
+Lake                25           29            157                  1                 1             0            0             0
+Lassen               2            0              6                  0                 0             1            0             0
+Los Angeles       7,703        4,805          17,743               52                 0           446            0             1
+Madera              10           32             49                  2                 0             9            0             0
+Marin               42           21            179                10**                6            20           0**            2
+Mariposa             0            1              8                  0                 0             0            0             0
+Mendocino          139           34            447                  5                 8           102            0             0
+Merced              54            6            174                  0                0*            0*           0*             0*
+Modoc                6            2             11                  0                 0             0            0             0
+
+                                                                11
+
+                                                                                                                               33. Parole
+                                                                      29.             30. Parole   31. Parole
+                                            28. Calendar                                                        32. Parole        cases
+                                                                 Evidentiary            cases        cases
+              26. Petitions      27.        events set on                                                          cases       remanded
+                                                                hearings held        revoked &     revoked &
+               to revoke/     Warrants       petitions to                                                       referred to       to Cal.
+Court                                                            on petitions         reinstated   reinstated
+              modify parole    issued      revoke/modify                                                          reentry       Dept. of
+                                                                  to revoke/         w/o custody   w/ custody
+                                               parole                                                              court      Corrections
+                                                                modify parole            time         time
+                                                                                                                                & Rehab.
+                 (n = 58)     (n = 54)         (n = 55)             (n = 50)           (n = 51)     (n = 49)     (n = 48)        (n = 52)
+Mono                 1           1*                0                   0*                  0            0            0               0
+Monterey            81          139              209                  134                  1           34            0               0
+                                                                                       Data not     Data not      Data not      Data not
+Napa               51            0***      Data not available   Data not available
+                                                                                       available    available     available     available
+Nevada              2             6               45                     0                0            0             0             0
+                                                                                                                  Data not
+Orange             382         1,174            1,172           Data not available        3           377         available        0
+Placer              37           50              171                     9                0            8             0             0
+Plumas               6           15               8                      0                0            0             0             0
+Riverside         1,792        1,279             768                     0                6           695            0             3
+Sacramento         460          427              723                     0               21           335            0             0
+                                                                                       Data not     Data not      Data not      Data not
+San Benito         4*             4*              2**           Data not available
+                                                                                       available    available     available     available
+San                                                                                    Data not     Data not
+                  1,812        1,256            1,024                  51                                            0             0
+Bernardino                                                                             available    available
+                               Data not                                                Data not     Data not      Data not      Data not
+San Diego          515         available
+                                           Data not available   Data not available
+                                                                                       available    available     available     available
+San                            Data not                                                Data not     Data not      Data not      Data not
+                   218                     Data not available   Data not available
+Francisco                      available                                               available    available     available     available
+San Joaquin        167           122            2,009                    1                0           94            13             0
+San Luis
+                   122           58              167                     0                0           109            0             0
+Obispo
+                                                                                       Data not     Data not      Data not      Data not
+San Mateo          95            167              94            Data not available
+                                                                                       available    available     available     available
+Santa
+                   100           202             147                     5                1           82             0             0
+Barbara
+Santa Clara        258           39              627                   74               34**          110           37            0**
+                                                                                                                  Data not
+Santa Cruz         27            84               68                     7                8            8          available       0***
+Shasta             279           155             240                    0                179           60            0             2
+Sierra              0              0               0                    0                  0            0            0             0
+Siskiyou            7             47              74                    0                  0            0            0             0
+Solano             291            63            1,062                   5                 14           43           18             0
+Sonoma             139             2             491                   25                 36           96            0             0
+Stanislaus         155           224             257                    0                 14          116            0             0
+
+                                                                    12
+
+                                                                                                                        33. Parole
+                                                               29.             30. Parole   31. Parole
+                                         28. Calendar                                                    32. Parole        cases
+                                                          Evidentiary            cases        cases
+           26. Petitions      27.        events set on                                                      cases       remanded
+                                                         hearings held        revoked &     revoked &
+            to revoke/     Warrants       petitions to                                                   referred to       to Cal.
+Court                                                     on petitions         reinstated   reinstated
+           modify parole    issued      revoke/modify                                                      reentry       Dept. of
+                                                           to revoke/         w/o custody   w/ custody
+                                            parole                                                          court      Corrections
+                                                         modify parole            time         time
+                                                                                                                         & Rehab.
+              (n = 58)     (n = 54)        (n = 55)          (n = 50)           (n = 51)     (n = 49)     (n = 48)        (n = 52)
+                                                                                             Data not
+Sutter          28            77             122         Data not available        1         available        0            0
+Tehama           36            40             28                 0                 0            23            0            0
+Trinity           6             3             19                 0                 0             0            0            0
+Tulare           91           151            206                 4                 3            77            0            4
+Tuolumne         28            21            107                 6                 0            27            0            0
+Ventura         363           194            743                17                149          153            0            1
+                            Data not                                                         Data not      Data not
+Yolo            67          available        79                 69                31         available     available       0
+Yuba            74            88             231                  8                4           59             0            1
+
+                                                             13
+
+                                                                                           Attachment B
+
+FINAL (10/30/15) REALIGNMENT DATA ELEMENTS—FELONIES ONLY
+
+PRESENTENCING
+  1. Number of new felony case filings
+
+      A felony filing is defined as the beginning of a case by the court’s acceptance of the formal
+      submission of a complaint or other document charging a defendant with a felony offense, or a
+      transfer-in from another jurisdiction. Other documents, such as motions, are not counted as
+      filings for caseload inventory purposes.
+
+      •   Each defendant named in the complaint is reported as one case filing.
+      •   Do not count a filing for defendants who are discharged before the filing of a complaint.
+      •   Do not count filings for habeas corpus.
+      •   Do not include violations of postrelease community supervision (PRCS) or parole in
+          this count.
+
+  2. Number of presentence felony warrants issued for failures to appear (FTA).
+
+INITIAL SENTENCING
+  3. Number of cases in which a defendant is sentenced to state prison at initial sentencing.
+     Do not include cases in which a defendant is sentenced to state prison on a violation of felony
+     probation. These cases are counted in data element #9.
+
+  4. Number of cases in which a defendant is granted felony probation at initial sentencing.
+     Report all cases in which the defendant is placed on traditional felony probation at initial
+     sentencing.
+
+  5. Number of cases in which a defendant is given a straight county jail sentence under Penal Code
+     section 1170(h)(5)(A) at initial sentencing.
+     Report all cases in which the defendant is sentenced under Penal Code section 1170(h)(5)(A) at
+     initial sentencing.
+
+  6. Number of cases in which a defendant is given a “split” sentence under Penal Code section
+     1170(h)(5)(B) at initial sentencing.
+     Report all cases in which the defendant is sentenced under Penal Code section 1170(h)(5)(B) at
+     initial sentencing.
+     • Include cases in which a defendant is sentenced directly to a term of mandatory supervision
+          without first serving a portion of the sentence in county jail.
+
+VIOLATION/MODIFICATION OF FELONY PROBATION
+  7. Number of petitions filed or court motions made to revoke/modify felony probation.
+     A petition is defined as any filed instrument/document that is presented to the court and seeks
+     revocation or modification of a defendant’s supervision status. This data element should also
+     include cases in which the court on its own motion seeks to modify or revoke supervision.
+
+                                                  1
+
+  8. Number of cases in which a felony probationer is found in violation of conditions of felony
+     probation and is reinstated on probation.
+
+  9. Number of cases in which a felony probationer is sentenced to state prison for a violation of
+     probation.
+     This is a count of all cases in which the defendant is placed on probation and after violating
+     probation is sentenced to prison for the probation violation.
+
+  10. Number of cases in which a felony probationer receives a straight sentence to county jail under
+      Penal Code section 1170(h)(5)(A) for a violation of probation.
+      This is a count of all cases in which the defendant is placed on probation for a Penal Code
+      section 1170(h) felony and after violating probation is sentenced to county jail under Penal Code
+      section 1170(h)(5)(A) for the probation violation.
+
+  11. Number of cases in which a felony probationer receives a “split” sentence under Penal Code
+      section 1170(h)(5)(B) for a violation of probation.
+      This is a count of all cases in which the defendant is placed on probation for a Penal Code
+      section 1170(h) felony and after violating probation is sentenced under Penal Code section
+      1170(h)(5)(B) for the probation violation.
+      • Include cases in which a defendant is sentenced directly to a term of mandatory supervision
+          without first serving a portion of the sentence in county jail.
+
+VIOLATION/MODIFICATION OF MANDATORY SUPERVISION
+  12. Number of petitions filed or court motions made to revoke/modify mandatory supervision.
+      A petition is defined as any filed instrument/document that is presented to the court and seeks
+      revocation or modification of a defendant’s supervision status. This data element should also
+      include cases in which the court on its own motion seeks to modify or revoke supervision.
+
+  13. Number of warrants issued for persons on mandatory supervision.
+      Include both arrest and bench warrants.
+
+  14. Number of calendar events set on petitions or court motions to revoke/modify mandatory
+      supervision.
+      A calendar event is defined as a court proceeding set in the course of a criminal matter.
+
+  15. Number of contested evidentiary hearings held on petitions or court motions to revoke/modify
+      mandatory supervision.
+      A contested evidentiary hearing is defined as a hearing in which the factual basis of the petition is
+      contested and the parties present oral or documentary evidence in support of or in opposition to
+      the factual allegations of the petition.
+       • Contested evidentiary hearings that extend over more than one day are counted as separate
+           hearings for each hearing day.
+       • Do not report contested evidentiary hearings that are not heard at all and are reset at the
+           request of the parties or on the court’s motion. Count these instances under “Number of
+           calendar events” (data element #14).
+
+  16. Number of cases in which an offender on mandatory supervision is found in violation of
+      conditions of mandatory supervision and is reinstated on mandatory supervision.
+
+                                                   2
+
+  17. Number of cases in which an offender on mandatory supervision is found in violation of
+      conditions of mandatory supervision and has the supervision term revoked and terminated.
+      Report all cases in which mandatory supervision is permanently revoked as a result of a
+      violation.
+
+VIOLATION/MODIFICATION OF POSTRELEASE COMMUNITY SUPERVISION
+  18. Number of petitions filed or court motions made to revoke/modify postrelease community
+      supervision (PRCS).
+      A petition is defined as any filed instrument/document that is presented to the court and seeks
+      revocation or modification of a defendant’s supervision status. This data element should also
+      include cases in which the court on its own motion seeks to modify or revoke supervision.
+
+  19. Number of warrants issued for persons on PRCS.
+      Include both arrest and bench warrants.
+
+  20. Number of calendar events set on petitions or court motions to revoke/modify PRCS.
+      A calendar event is defined as a court proceeding set in the course of a criminal matter.
+
+  21. Number of contested evidentiary hearings held on petitions or court motions to revoke/modify
+      PRCS.
+      A contested evidentiary hearing is defined as a hearing in which the factual basis of the petition is
+      contested and the parties present oral or documentary evidence in support of or in opposition to
+      the factual allegations of the petition.
+      • Contested evidentiary hearings that extend over more than one day are counted as separate
+           hearings for each hearing day.
+      • Do not report contested evidentiary hearings that are not heard at all and are reset at the
+           request of the parties or on the court’s motion. Count these instances under “Number of
+           calendar events” (data element #20).
+
+  22. Number of cases in which an offender on PRCS is found by the court in violation of conditions of
+      PRCS and is reinstated on PRCS with no custody time ordered.
+
+  23. Number of cases in which an offender on PRCS is found by the court in violation of conditions of
+      PRCS, is reinstated on PRCS, and is ordered to serve custody time.
+      Include cases in which an offender on PRCS is given credit for time served.
+
+  24. Number of cases in which an offender on PRCS is found by the court in violation of conditions of
+      PRCS, is reinstated on PRCS, and is referred to a reentry court under Penal Code section 3015.
+      Report all cases in which an offender is referred to a reentry court, as defined in Penal Code
+      section 3015, on a PRCS violation (see Pen. Code, § 3455(a)(3)).
+
+  25. Number of cases in which an offender on PRCS is found by the court in violation of conditions of
+      PRCS and has the PRCS term permanently terminated.
+
+                                                   3
+
+VIOLATION/MODIFICATION OF PAROLE (After July 1, 2013)
+   26. Number of petitions filed or court motions made to revoke/modify parole.
+       A petition is defined as any filed instrument/document that is presented to the court and seeks
+       revocation or modification of a defendant’s supervision status. This data element should also
+       include cases in which the court on its own motion seeks to modify or revoke supervision.
+
+   27. Number of warrants issued for persons on parole.
+       Include both arrest and bench warrants.
+
+   28. Number of calendar events set on petitions or court motions to revoke/modify parole.
+       A calendar event is defined as a court proceeding set in the course of a criminal matter.
+
+   29. Number of contested evidentiary hearings held on petitions or court motions to revoke/modify
+       parole.
+       A contested evidentiary hearing is defined as a hearing in which the factual basis of the petition is
+       contested and the parties present oral or documentary evidence in support of or in opposition to
+       the factual allegations of the petition.
+       • Contested evidentiary hearings that extend over more than one day are counted as separate
+            hearings for each hearing day.
+       • Do not report contested evidentiary hearings that are not heard at all and are reset at the
+            request of the parties or on the court’s motion. Count these instances under “Number of
+            calendar events” (data element #28).
+
+   30. Number of cases in which a parolee is found by the court in violation of conditions of parole and
+       is reinstated on parole with no custody time ordered.
+
+   31. Number of cases in which a parolee is found by the court in violation of conditions of parole, is
+       reinstated on parole, and is ordered to serve custody time.
+       Include cases in which a parolee is given credit for time served.
+
+   32. Number of cases in which a parolee is found by the court in violation of conditions of parole, is
+       reinstated on parole, and is referred to a reentry court, under Penal Code section 3015.
+       Report all cases in which an offender is referred to a reentry court, as defined in Penal Code
+       section 3015, on a parole violation (see Pen. Code, § 3000.08(f)(3)).
+
+   33. Number of cases in which a parolee is found by the court in violation of law or conditions of
+       parole and is remanded to the custody of the Department of Corrections and Rehabilitation and
+       the jurisdiction of the Board of Parole Hearings for the purpose of future parole consideration.
+       Penal Code section 3000.08(h) states: “Notwithstanding any other law, if Section 3000.1 or
+       paragraph (4) of subdivision (b) of Section 3000 applies to a person who is on parole and the
+       court determines that the person has committed a violation of law or violated his or her
+       conditions of parole, the person on parole shall be remanded to the custody of the Department of
+       Corrections and Rehabilitation and the jurisdiction of the Board of Parole Hearings for the
+       purpose of future parole consideration.”
+
+                                                    4

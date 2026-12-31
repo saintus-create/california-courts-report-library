@@ -1,0 +1,2246 @@
+Title: Dual-Status Youth Data Standards Report 2017, as required under Welfare and Institutions Code 241.1 (November)
+Report ID: 0279
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2017-ab1911-report.pdf
+Extraction method: Native selectable text extracted from the source PDF
+NOTICE: Text is a reading aid and may not preserve the source PDF layout. The linked source PDF is authoritative.
+
+--- TRANSCRIPT TEXT ---
+J UDICIAL C OUNCIL OF C ALIFORNIA
+
+455 Golden Gate Avenue                    November 17, 2017
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+TDD 415-865-4272
+Fax 415-865-4205
+www.courts.ca.gov
+
+HON. TANI G. CANTIL-SAKAUYE               Ms. Diane F. Boyer-Vine
+Chief Justice of California               Legislative Counsel
+Chair of the Judicial Council
+                                          State Capitol, Room 3021
+HON. DOUGLAS P. MILLER                    Sacramento, CA 95814
+Chair, Executive and Planning Committee
+
+HON. DAVID M. RUBIN                       Mr. Daniel Alvarez
+Chair, Judicial Branch Budget Committee
+Chair, Litigation Management Committee    Secretary of the Senate
+                                          State Capitol, Room 400
+HON. KENNETH K. SO
+Chair, Policy Coordination and
+                                          Sacramento, California 95814
+Liaison Committee
+                                          Mr. E. Dotson Wilson
+HON. HARRY E. HULL, JR.
+Chair, Rules and Projects Committee       Chief Clerk of the Assembly
+                                          State Capitol, Room 3196
+HON. MARSHA G. SLOUGH
+Chair, Technology Committee               Sacramento, California 95814
+Hon. Marla O. Anderson
+Hon. Richard Bloom                        Re: Dual-Status Youth Data Standards (AB 1911): 2017 Report to the
+Hon. C. Todd Bottke
+Hon. Stacy Boulware Eurie
+                                          Legislature, as required under Welfare and Institutions Code section
+Hon. Kevin C. Brazile                     241.1
+Hon. Kyle S. Brodie
+Hon. Ming W. Chin
+Hon. Samuel K. Feng
+Ms. Rachel W. Hill
+                                          Dear Ms. Boyer-Vine, Mr. Alvarez, and Mr. Wilson:
+Hon. Harold W. Hopp
+Hon. James M. Humes
+Ms. Audra Ibarra                          The Judicial Council respectfully submits this report, as required by
+Hon. Hannah-Beth Jackson
+Mr. Patrick M. Kelly
+                                          Welfare and Institutions Code section 241.1 to provide information and
+Hon. Dalila C. Lyons                      recommendations to the Legislature regarding:
+Hon. Gary Nadler
+Ms. Gretchen Nelson
+                                          •      A common identifier for counties to use to reconcile data across
+ADVISORY MEMBERS
+Mr. Jake Chatters                         child welfare and juvenile justice systems statewide;
+Ms. Kimberly Flener
+Hon. Scott M. Gordon                      •      Standardized definitions for terms related to the populations of
+Hon. Patricia M. Lucas                    youth involved in both the child welfare system and the juvenile justice
+Hon. Shama Hakim Mesiwala
+Hon. Stuart M. Rice                       system;
+Mr. Michael M. Roddy
+Ms. Andrea K. Wallin-Rohmann
+
+MR. MARTIN HOSHINO
+Administrative Director,
+Judicial Council
+
+Ms. Diane F. Boyer-Vine
+Mr. Daniel Alvarez
+Mr. E. Dotson Wilson
+November 17, 2017
+Page 2
+
+    •   Identified and defined outcomes for counties to track youth involved in both the child
+        welfare system and the juvenile justice system;
+    •   Established baselines and goals for these identified and defined outcomes;
+    •   An assessment as to the costs and benefits associated with requiring all counties to
+        implement the working group's recommendations; and
+    •   An assessment of whether a single technology system is needed to track youth in the
+        child welfare system and the juvenile justice system.
+
+The recommendations in this one-time report were crafted by a working group of stakeholders
+from the courts, probation, social services at the state and county level, attorneys, policy
+advocates, and education officials, as required by Welfare and Institutions Code section 241.1
+(Assem. Bill 1911 [Eggman]; Stats. 2016, ch. 637).
+
+If you have any questions related to this report, please contact Audrey Fancy, Supervising
+Attorney, Center for Families, Children & the Courts, at 415-865-7706, or
+audrey.fancy@jud.ca.gov.
+
+Sincerely,
+
+Administrative Director
+Judicial Council
+
+MH/NG/ml
+Attachment
+
+November 17, 2017
+Page 3
+
+cc:   Jessica Devencenzi, Policy Consultant, Office of Senate President pro Tempore Kevin de
+        León
+      Alf Brandt, Senior Counsel, Office of Speaker Anthony Rendon
+      Anita Lee, Senior Fiscal and Policy Analyst, Legislative Analyst’s Office
+      Tina McGee, Executive Secretary, Legislative Analyst’s Office
+      Emma Jungwirth, Program Budget Analyst, Department of Finance
+      Margie Estrada, Chief Counsel, Senate Judiciary Committee
+      Julie Salley-Gray, Consultant, Senate Budget and Fiscal Review Committee
+      Shaun Naidu, Consultant, Senate Appropriations Committee
+      Matt Osterli, Consultant, Senate Republican Fiscal Office
+      Mike Petersen, Consultant, Senate Republican Policy Office
+      Alison Merrilees, Chief Counsel, Assembly Judiciary Committee
+      Jazmin Hicks, Consultant, Assembly Budget Committee
+      Pedro Reyes, Principal Consultant, Assembly Appropriations Committee
+      Allan Cooper, Consultant, Assembly Republican Office of Policy & Budget
+      Paul Dress, Consultant, Assembly Republican Office of Policy & Budget
+      Peggy Collins, Principal Consultant, Joint Legislative Budget Committee
+      Amy Leach, Minute Clerk, Office of Assembly Chief Clerk
+      Cory T. Jasperson, Director, Governmental Affairs, Judicial Council
+      Zlatko Theodorovic, Director and Chief Financial Officer, Budget Services, Judicial
+        Council
+      Peter Allen, Director, Public Affairs, Judicial Council
+      Lucy Fogarty, Deputy Director, Budget Services, Judicial Council
+      Laura Speed, Supervising Attorney, Governmental Affairs, Judicial Council
+      Angela Guzman, Manager, Budget Services, Judicial Council
+      Yvette Casillas-Sarcos, Administrative Coordinator, Governmental Affairs, Judicial
+        Council
+
+                                          J UDICIAL C OUNCIL OF C ALIFORNIA
+
+455 Golden Gate Avenue                    November 17, 2017
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+TDD 415-865-4272                          Report title: Dual-Status Youth Data Standards (AB 1911): 2017 Report to the
+Fax 415-865-4205                          Legislature
+www.courts.ca.gov
+                                          Statutory citation: Welfare and Institutions Code section 241.1
+
+HON. TANI G. CANTIL -SAKAUYE              Date of report: November 17, 2017
+Chief Justice of California
+Chair of the Judicial Council
+                                          The Judicial Council has submitted a report to the Legislature on Dual-Status
+HON. DOUGLAS P. MILLER
+                                          Youth Data Standards. This one-time report provides both information and
+Chair, Executive and Planning Committee   recommendations to the Legislature on the definition of data elements, and
+                                          outcomes to track as required by Welfare and Institutions Code section 241.1
+HON. DAVID M. RUBIN
+Chair, Judicial Branch Budget Committee
+                                          (Assem. Bill 1911 [Eggman]; Stats. 2016, ch. 637).
+Chair, Litigation Management Committee
+                                          In 2015, the Joint Legislative Audit Committee directed the California State
+HON. KENNETH K. SO                        Auditor to conduct audit 2015-115, which resulted in Assembly Bill 1911. AB
+Chair, Policy Coordination and
+Liaison Committee                         1911 required the Judicial Council to convene a working group of stakeholders
+                                          involved in juvenile justice and child welfare to develop and report
+HON. HARRY E. HULL, JR.                   recommendations related to data and outcomes tracking for the state’s youth
+Chair, Rules and Projects Committee
+                                          involved in both the child welfare system and the juvenile justice system.
+HON. MARSHA G. SLOUGH
+Chair, Technology Committee               The findings and recommendations in the proposed legislative report reflect the
+                                          consensus of the working group and have been adopted by the council’s Family
+Hon. Marla O. Anderson
+Hon. Richard Bloom                        and Juvenile Law Advisory Committee. These include recommendations in the
+Hon. C. Todd Bottke                       mandated categories of (1) a common identifier, (2) standardized definitions, (3)
+Hon. Stacy Boulware Eurie
+Hon. Kevin C. Brazile                     identified and defined outcomes for counties to track, and (4) baselines and goals
+Hon. Kyle S. Brodie
+Hon. Ming W. Chin
+                                          for the identified outcomes. In addition, the report includes an initial assessment
+Hon. Samuel K. Feng                       of the projected costs and benefits associated with implementing the
+Ms. Rachel W. Hill
+Hon. Harold W. Hopp
+                                          recommendations. Finally, the need for a single system to track dual-status youth
+Hon. James M. Humes                       is explored in conjunction with the topic of a common identifier. The costs and
+Ms. Audra Ibarra
+Hon. Hannah-Beth Jackson
+                                          benefits related to each recommendation are detailed in the sections following
+Mr. Patrick M. Kelly                      this summary.
+Hon. Dalila C. Lyons
+Hon. Gary Nadler
+Ms. Gretchen Nelson                       The full Assembly Bill 1911 report is available at
+                                          http://www.courts.ca.gov/7466.htm
+ADVISORY MEMBERS
+Mr. Jake Chatters
+Ms. Kimberly Flener                       For more information or to obtain a printed copy of the Dual-Status Youth Data
+Hon. Scott M. Gordon
+Hon. Patricia M. Lucas
+                                          Standards report, please contact Audrey Fancy, Supervising Attorney, at 415-
+Hon. Shama Hakim Mesiwala                 865-7706.
+Hon. Stuart M. Rice
+Mr. Michael M. Roddy
+Ms. Andrea K. Wallin-Rohmann
+
+MR. MARTIN HOSHINO
+Administrative Director,
+Judicial Council
+
+Dual-Status
+Youth Data
+Standards
+(AB 1911)
+2017 REPORT TO THE LEGISLATURE
+
+This report is available on the California Courts website: http://www.courts.ca.gov
+
+For more information about this report, please call the Center for
+Families, Children & the Courts at 415-865-7739, or write to:
+
+Judicial Council of California
+Center for Families, Children & the Courts
+455 Golden Gate Avenue
+San Francisco, California 94102–3688
+cfcc@jud.ca.gov
+www.courts.ca.gov
+
+                                                     i
+
+                            JUDICIAL COUNCIL OF CALIFORNIA
+
+                                  Hon. Tani G. Cantil-Sakauye
+                                  Chief Justice of California and
+                                  Chair of the Judicial Council
+
+                                        Martin Hoshino
+                                      Administrative Director
+                                        Judicial Council
+
+                                        Millicent Tidwell
+                                      Chief Operating Officer
+
+                        OPERATIONS AND PROGRAMS DIVISION
+
+                CENTER FOR FAMILIES, CHILDREN & THE COURTS
+
+                                         Charlene Depner
+                                            Director
+
+                                            Don Will
+                                        Principal Manager
+
+                                         Karen Cannata
+                                        Supervising Analyst
+
+                                         Audrey Fancy
+                                       Supervising Attorney
+
+                                          Nicole Giacinti
+                                             Attorney
+
+                                          Cindy Chen
+                                    Administrative Coordinator
+
+Technical assistance and support provided by Robert F. Kennedy, Children’s Action Corp, RFK
+National Resource Center for Juvenile Justice funded by the National Center for State Courts through
+the “Juvenile Justice Reform Summits” technical assistance program.
+
+                                                       ii
+
+                                  Judicial Council of California (2017–2018)
+
+The Judicial Council is the policymaking body of the California courts, the largest court system
+in the nation. Under the leadership of the Chief Justice and in accordance with the California
+Constitution, the council is responsible for ensuring the consistent, independent, impartial, and
+accessible administration of justice.
+
+Hon. Tani G. Cantil-Sakauye                                            Hon. James M. Humes
+Chief Justice of California and                                        Presiding Justice of the Court of Appeal
+Chair of the Judicial Council                                          First Appellate District, Division One
+
+Hon. Marla O. Anderson                                                 Ms. Audra Ibarra
+Judge of the Superior Court of California,                             Appellate Attorney, Palo Alto
+ County of Monterey
+                                                                       Hon. Hannah-Beth Jackson
+Hon. Richard Bloom                                                     Member of the California State Senate
+Member of the California State Assembly
+                                                                       Mr. Patrick M. Kelly
+Hon. C. Todd Bottke                                                    Attorney at Law, Los Angeles
+Presiding Judge of the Superior Court of California,
+                                                                       Hon. Dalila C. Lyons
+ County of Tehama
+                                                                       Judge of the Superior Court of California,
+Hon. Kevin C. Brazile                                                   County of Los Angeles
+Assistant Presiding Judge of the Superior Court of California,
+ County of Los Angeles                                                 Hon. Douglas P. Miller
+                                                                       Associate Justice of the Court of Appeal
+Hon. Kyle S. Brodie                                                    Fourth Appellate District, Division Two
+Judge of the Superior Court of California,
+ County of San Bernardino                                              Hon. Gary Nadler
+                                                                       Assistant Presiding Judge of the Superior Court of
+Hon. Ming W. Chin                                                      California,
+Associate Justice of the Supreme Court                                  County of Sonoma
+
+Hon. Stacy Boulware Eurie                                              Ms. Gretchen Maria Nelson
+Judge of the Superior Court of California,                             Attorney at Law
+ County of Sacramento
+                                                                       Hon. David M. Rubin
+Hon. Samuel K. Feng                                                    Judge of the Superior Court of California,
+Judge of the Superior Court of California,                              County of San Diego
+ County of San Francisco
+
+Hon. Scott M. Gordon                                                   ADVISORY MEMBERS
+Judge of the Superior Court of California,                             Mr. Jake Chatters
+ County of Los Angeles
+                                                                       Court Executive Officer
+Ms. Rachel W. Hill                                                     Superior Court of California,
+Attorney at Law                                                         County of Placer
+
+Hon. Harold W. Hopp
+Judge of the Superior Court of California,
+ County of Riverside
+
+Hon. Harry E. Hull, Jr.
+Associate Justice of the Court of Appeal
+Third Appellate District
+
+                                                                 iii
+
+Ms. Kimberly Flener
+Court Executive Officer
+Superior Court of California,
+ County of Butte
+
+Hon. Scott M. Gordon
+Judge of the Superior Court of California, County of Los
+Angeles
+
+Hon. Patricia M. Lucas
+Presiding Judge of the Superior Court of California,
+ County of Santa Clara
+
+Hon. Shama Hakim Mesiwala
+Commissioner of the Superior Court of California, County of
+Sacramento
+
+Hon. Stuart M. Rice
+Presiding Judge of the Superior Court of California,
+ County of Los Angeles
+
+Mr. Michael M. Roddy
+Court Executive Officer
+Superior Court of California,
+ County of San Diego
+
+Hon. Marsha G. Slough
+Associate Justice of the Court of Appeal
+Fourth Appellate District
+Division Two
+
+Hon. Kenneth K. So
+Judge of the Superior Court of California,
+ County of San Diego
+
+Ms. Andrea K.Wallin-Rohmann
+Clerk/Administrator
+Court of Appeal, Third Appellate District
+
+Mr. Martin Hoshino
+Administrative Director
+ and Secretary of the Judicial Council
+
+                                                              iv
+
+                                 Family and Juvenile Law Advisory Committee
+
+Hon. Jerilyn L. Borack, Cochair                          Ms. LaRon Dennis
+Judge of the Superior Court of California,               Supervising Deputy District Attorney
+ County of Sacramento                                    Santa Clara County District Attorney’s Office
+
+Hon. Mark A. Juhas, Cochair                              Ms. Sylvia Deporto
+Judge of the Superior Court of California,               Deputy Director of the Family and Children’s Services
+ County of Los Angeles                                   City and County of San Francisco
+                                                          Human Services Agency
+Hon. Sue Alexander
+Commissioner of the Superior Court of California,        Mr. G. Christopher Gardner
+ County of Alameda                                       Assistant Public Defender
+                                                          County of San Bernardino
+Hon. Craig E. Arthur
+Judge of the Superior Court of California,               Hon. Michael Gassner
+ County of Orange                                        Commissioner of the Superior Court of California,
+                                                          County of San Bernardino
+Mr. Robert J. Bayer
+Court Program Manager                                    Hon. Suzanne Gazzaniga
+Superior Court of California,                            Judge of the Superior Court of California,
+ County of Ventura                                        County of Placer
+
+Hon. Carolyn M. Caietti                                  Hon. Susan M. Gill
+Judge of the Superior Court of California,               Judge of the Superior Court of California,
+ County of San Diego                                      County of Kern
+
+Hon. Roger Chan                                          Hon. Rebecca C. Hardie
+Judge of the Superior Court of California,               Judge of the Superior Court of California,
+ County of San Francisco                                  County of Contra Costa
+
+Hon. Carol D. Codrington                                 Ms. Leslie Heimov
+Associate Justice of the Court of Appeal                 Executive Director
+Fourth Appellate District, Division Two                  Children’s Law Center of California
+
+Hon. Tari L. Cody                                        Mr. John Daniel Hodson
+Judge of the Superior Court of California,               Attorney at Law
+ County of Ventura                                       Hodson & Mullin Attorneys at Law
+Juvenile Courthouse
+                                                         Ms. Catherine Hohenwarter
+Hon. Michael J. Convey
+                                                         Family Law Facilitator/
+Judge of the Superior Court of California,                Family Court Services Manager
+ County of Los Angeles                                   Superior Court of California,
+                                                          County of Yolo
+Mr. Kevin Darrow Cunningham
+Attorney                                                 Ms. Sharon L. Lawrence
+Law Office of Kevin Cunningham                           President/CEO
+                                                         Voices for Children
+Ms. Mary Majich Davis
+Chief Deputy Executive Officer                           Ms. Patricia Lee
+Superior Court of California,                            Managing Attorney
+ County of San Bernardino                                San Francisco Public Defender’s Office
+
+                                                     v
+
+Ms. Miranda Neal                                            JUDICIAL COUNCIL STAFF TO THE COMMITTEE
+Deputy County Counsel
+                                                            Ms. Audrey Fancy, Lead Staff (J)
+Madera Office of County Counsel
+                                                            Supervising Attorney
+                                                            Center for Families, Children & the Courts
+Hon. Kimberly J. Nystrom-Geist
+                                                            Judicial Council of California
+Judge of the Superior Court of California,
+ County of Fresno
+                                                            Ms. Tracy Kenny, Lead Staff (F)
+                                                            Attorney
+Hon. Annemarie G. Pace
+                                                            Center for Families, Children & the Courts
+Judge of the Superior Court of California,
+                                                            Judicial Council of California
+ County of San Bernardino
+
+Mr. Brian J. Richart                                        Ms. Carolynn Bernabe
+Chief Probation Officer                                     Administrative Coordinator
+County of El Dorado                                         Center for Families, Children & the Courts
+                                                            Judicial Council of California
+Ms. Sudha Shetty
+Assistant Dean
+Goldman School of Public Policy at
+ UC Berkeley
+
+Hon. B. Scott Thomsen
+Presiding Judge of the Superior Court of California,
+ County of Nevada
+
+Hon. Patrick E. Tondreau
+Judge of the Superior Court of California,
+ County of Santa Clara
+
+Hon. Adam Wertheimer
+Commissioner of the Superior Court of California,
+ County of San Diego
+
+Hon. Heidi K. Whilden
+Judge of the Superior Court of California,
+ County of Monterey
+
+Hon. Daniel Zeke Zeidler
+Judge of the Superior Court of California,
+ County of Los Angeles
+
+CJER GOVERNING COMMITTEE LIAISON
+Dr. Cindy Van Schooten
+Human Resources Manager
+Superior Court of California,
+ County of Shasta
+
+TCPJAC LIAISON
+Hon. B. Scott Thomsen
+Assistant Presiding Judge of the Superior Court of
+ California, County of Nevada
+
+                                                       vi
+
+              Dual-Status Youth Data Standards (AB 1911):
+                          2017 Report to the Legislature
+
+I.       Executive Summary
+
+In response to a report by the California State Auditor, the Legislature directed the Judicial
+Council of California, through Assembly Bill 1911 (Eggman; Stats. 2016, ch. 637), to
+
+         convene a committee comprised of stakeholders involved in servicing the needs
+         of dependents or wards of the juvenile court … to develop and report … its
+         recommendations to facilitate and enhance comprehensive data and outcomes
+         tracking for the state’s youth involved in both the child welfare system and the
+         juvenile justice system.
+
+Pursuant to this mandate, the Judicial Council convened a working group that included
+stakeholders from probation, social services at the state and county level, attorneys, policy
+advocates, and education officials.
+
+As set forth in AB 1911, the working group was charged with crafting recommendations for:
+     •   A common identifier for counties to use to reconcile data across child welfare and
+         juvenile justice systems statewide;
+     •   Standardized definitions for terms related to the populations of youth involved in both the
+         child welfare system and the juvenile justice system;
+     •   Identified and defined outcomes for counties to track youth involved in both the child
+         welfare system and the juvenile justice system;
+     •   Established baselines and goals for these identified and defined outcomes;
+     •   An assessment as to the costs and benefits associated with requiring all counties to
+         implement the working group’s recommendations; and
+     •   An assessment of whether a single technology system is needed to track youth in the
+         child welfare system and the juvenile justice system.
+
+Over the course of a year, the working group met several times, both in person and by
+conference call, conducted extensive research, and considered input from staff of the Office of
+System Integration, the Department of Social Services, Child Welfare Digital Services, the
+Department of Justice, the Board of State and Community Corrections, the Silicon Valley
+Regional Data Trust, technology experts, and other stakeholders to arrive at the
+recommendations documented in this report.
+
+                                                  1
+
+II.      Background
+
+A.       Youth at the Intersection of Child Welfare and Juvenile Justice
+
+         A solid body of research … confirms the connection between child maltreatment
+         and juvenile delinquency and establishes the necessity of more coordinated and
+         integrated service delivery by the child welfare and juvenile justice systems. 1
+
+The intersection of child welfare and juvenile justice is not a new phenomenon, nor is it a rare
+one. It is estimated that as many as 50 percent of youth referred to the juvenile court on a
+juvenile justice matter have had involvement with the child welfare system, depending on how
+broadly dual status is defined. 2 States that have investigated the prevalence of a related
+population of youth include Massachusetts, which found that almost three-quarters of youth
+committed to its corrections department had been involved with the child welfare system, 3 and
+Washington State, which found that 43.9 percent of youth referred to the juvenile justice system
+had a history of involvement with child welfare. 4 These findings are consistent with the
+prevalence found in several counties engaged in dual-status youth reform work with the
+Robert F. Kennedy National Resource Center for Juvenile Justice. These counties report that
+one-half to two-thirds of their justice system–involved youth have had some historical or current
+involvement with the child welfare system.
+
+Although this connection is prevalent, it is not determinative. As a result of research conducted
+over the past 25 years, there is some understanding of risk factors associated with juvenile justice
+involvement among child welfare–involved youth—what makes a youth more or less likely to
+become involved in the juvenile justice system. These include having parents with a history of
+justice system involvement, having first contact with the child welfare system later in childhood
+or adolescence, experiencing multiple foster care placements, and placement in congregate care. 5
+
+1
+  Wiig, J., Widom, C. S., with Tuell, J. A. (2003). Understanding Child Maltreatment and Juvenile Delinquency:
+From Research to Effective Program, Practice, and Systemic Solutions. Washington, D.C.: Child Welfare League of
+America.
+http://rfknrcjj.org/images/PDFs/Understanding_Child_Maltreatment_and_Juvenile_Delinquency_From_Research_
+to_Effective_Program_Practice_and_Systemic_Solutions.pdf.
+2
+  Thomas, D. (Ed.). (2015). When Systems Collaborate: How Three Jurisdictions Improved Their Handling of Dual-
+Status Cases. Pittsburgh, PA: National Center for Juvenile Justice. www.ncjfcj.org/resource-
+library/publications/when-systems-collaborate-how-three-jurisdictions-improved-their.
+3
+ Citizens for Juvenile Justice (2015). Missed Opportunities: Preventing Youth in the Child Welfare System from
+Entering the Juvenile Justice System. www.cfjj.org/missed-opp.
+4
+  Pickard, C. (2014). Prevalence and Characteristics of Multi-System Youth in Washington State. Olympia, WA:
+Washington State Center for Court Research.
+www.courts.wa.gov/subsite/wsccr/docs/MultiSystemYouthInWA_Final.pdf.
+5
+ Cutuli, J. J. et al. (2016). “From foster care to juvenile justice: Exploring characteristics of youth in three cities.”
+Children and Youth Services Review, 67, 84–94. http://dx.doi.org/10.1016/j.childyouth.2016.06.001; Herz, D. C., &
+Ryan, J. P. (2008). Exploring the characteristics and outcomes of 241.1 youth crossing over from dependency to
+
+                                                            2
+
+In addition, certain demographic factors of youth receiving child welfare services are associated
+with greater risk of juvenile justice involvement. For example, males who are involved with
+child welfare are more likely than their female counterparts to become involved with the juvenile
+justice system. African-American youth, overrepresented in each system individually, are
+significantly overrepresented in the population of dual-status youth, raising long-standing
+concerns about bias in decision-making and related societal and structural factors contributing to
+disproportionate minority contact. 6 For child welfare-involved youth who do become involved in
+the juvenile justice system, research shows that they experience costly outcomes in both human
+and fiscal terms. These youth are more likely to be detained, to have longer stays in detention,
+and to be formally processed than youth not involved in the child welfare system. 7 Studies have
+also shown that they are more likely to recidivate and to have criminal justice involvement in
+early adulthood. 8
+
+To address these troubling outcomes, jurisdictions around the nation have undertaken
+collaborative efforts across child- and family-serving systems on behalf of these youth. Policies,
+protocols, and legislation have been developed to ensure that youth involved in these systems are
+identified, assessed, and served in an efficient and informed manner—coordinating between
+systems rather than working in silos. Initiatives in Hampden County, Massachusetts, and
+Douglas County, Nebraska, are two examples of local jurisdictions that have implemented multi-
+system practices and are committed to tracking outcomes for the youth they serve. These efforts
+have shown early promise in improving outcomes for youth in their counties: Hampden County
+has seen a significant reduction in recidivism as measured by reductions in both new offenses
+and commitments to corrections. 9 Douglas County increased the number of youth who were
+diverted from the juvenile court. The gains in Douglas County have been economically
+
+delinquency in Los Angeles County. Center for Families, Children & the Courts Research Update, 1-13.
+http://www.courts.ca.gov/documents/AB129-ExploringReseachUpdate.pdf .
+6
+    Ibid.
+7
+  Conger, D. & Ross, T. (2001). Reducing the Foster Care Bias in Juvenile Detention Decisions: The Impact of
+Project Confirm. Vera Institute of Justice. https://staging.vera.org/publications/reducing-the-foster-care-bias-in-
+juvenile-detention-decisions-the-impact-of-project-confirm.
+See Halemba, G., & Siegel, G. (2011). Doorways to Delinquency: Multi-System Involvement of Delinquent Youth in
+King County (Seattle, WA). Models for Change and National Center for Juvenile Justice.
+www.modelsforchange.net/publications/304.
+8
+ Lee, S. & Villagrana, M. (2015). “Differences in risk and protective factors between crossover and non-crossover
+youth in juvenile justice.” Children and Youth Services Review, 58, 18–27.
+http://dx.doi.org/10.1016/j.childyouth.2015.09.001.
+9
+ Heldman, J. (2016). Dual Status Youth Initiative Report, First Edition: Early Gains and Lessons Learned. Boston:
+Robert F. Kennedy Children’s Action Corps. http://rfknrcjj.org/wp-content/uploads/2014/04/Dual-Status-Youth-
+Initiative-Report-First-Edition-Early-Gains-and-Lessons-Learned.pdf.
+
+                                                          3
+
+quantified, with a cost savings analysis indicating reduced costs related to court processing and a
+net benefit of $173,161 per year. 10
+
+B.      Dual-Status Youth in California
+In 2005, California passed Assembly Bill 129 (Stats. 2005, ch. 468), which amended the Welfare
+and Institutions Code to allow counties to develop dual-status protocols. Prior to the
+implementation of AB 129, a child in California could not simultaneously be a dependent child
+of the court and a ward of the court. That meant not only that courts had to choose which
+system—probation or child welfare—would serve the child but also that services provided by the
+system that was not selected would end. To date, 18 out of California’s 58 counties have elected
+to establish dual-status protocols, representing 67 percent of California’s population. Several of
+these counties are among the nationwide network of jurisdictions that have seen success with
+their dual-status youth efforts. Santa Clara County, in particular, has committed significant time
+and effort to tracking the impact of its reforms and has found very preliminary positive results,
+such as lower numbers of arrests and a decrease in the severity of offenses.
+
+Placer, Riverside, and Los Angeles Counties were early adopters of dual-jurisdiction protocols,
+beginning programs to pilot multidisciplinary team (MDT) meetings between 2005 and 2007.
+After expanding their pilot in 2012 to establish dedicated Welfare and Institutions Code section
+241.1 courts and corresponding MDT processes countywide, Los Angeles County partnered with
+Denise Herz, Ph.D.—a professor and director of the School of Criminal Justice and
+Criminalistics at California State University, Los Angeles—to include data collection in their
+efforts. An application was built to collect data on dual-status youth in the county. This effort
+allows data collection and reporting on referral information, characteristic data, and tracking
+data. Similar to the results in Santa Clara County, preliminary outcomes show positive trends
+related to the county’s reform efforts. 11
+
+For the two years following the implementation of AB 129, the Judicial Council was required to
+collect data in order to evaluate the efficacy of dual-status protocols that had been created;
+however, no additional data collection and evaluation requirements were imposed after the
+expiration of the initial two-year period. Consequently, the evaluation of the success of dual-
+status protocols was limited.
+
+In 2015, pursuant to a request by the Joint Legislative Audit Committee, the California State
+Auditor undertook a review of case files in three counties that had developed dual-status youth
+protocols (Los Angeles, Riverside, and Santa Clara) and three counties that had not (Alameda,
+Kern, and Sacramento). The State Auditor reviewed the case files of 166 youth in these six
+
+10
+   Nebraska Center for Justice Research, Evaluation of the Crossover Youth Practice Model (Youth Impact!): Results
+Summary. University of Nebraska at Omaha.
+11
+  Herz, Denise C., Ph.D. (2016). A Summary of Findings for the Los Angeles County 241.1 Multidisciplinary Team:
+Report to the Los Angeles County Board of Supervisors. http://juvenilejusticeresearch.com/taxonomy/term/2.
+
+                                                        4
+
+counties. In counties that had adopted dual-status protocols, the State Auditor reviewed case files
+of children who had been adjudicated simultaneously as a dependent child and a ward of the
+court (dual-status youth), while in the non–dual-status counties, the files reviewed were of
+children who had their dependency cases dismissed after being made wards of the court
+(crossover youth). Ultimately, the State Auditor found that it could not compare outcomes across
+the six counties selected because the state had not defined key terms or key outcomes to track. In
+other words, it was impossible to make an apples-to-apples comparison because each county was
+collecting different data on different populations of children. Data comparisons were further
+complicated because “the State cannot compare some outcomes across counties because counties
+do not use the statewide case management system consistently.” 12
+
+C.       Legislative Mandate
+In response to the challenges highlighted by the State Auditor’s report, the California Legislature
+passed Assembly Bill 1911, which requires the Judicial Council to “convene a committee
+comprised of stakeholders involved in servicing the needs of dependents or wards of the juvenile
+court … to develop and report … its recommendations to facilitate and enhance comprehensive
+data and outcomes tracking for the state’s youth involved in both the child welfare system and
+the juvenile justice system.” 13 The Legislature required the working group to present its
+recommendations no later than January 1, 2018. The Judicial Council formed the Data Standards
+Working Group in accordance with the requirements of AB 1911, and the working group met in
+person three times over the course of six months. The Data Standards Working Group was
+charged with developing recommendations for:
+
+     (1) A common identifier for counties to use to reconcile data across child welfare and
+         juvenile justice systems statewide;
+     (2) Standardized definitions for terms related to the populations of youth involved in both
+         the child welfare system and the juvenile justice system;
+     (3) Identified and defined outcomes for counties to track youth involved in both the child
+         welfare system and the juvenile justice system, including but not limited to outcomes
+         related to recidivism, health, pregnancy, homelessness, employment, and education;
+     (4) Established baselines and goals for the identified and defined outcomes specified in
+         paragraph (3);
+     (5) An assessment as to the costs and benefits associated with requiring all counties to
+         implement the committee’s recommendations; and
+
+12
+  California State Auditor (Feb. 2016). Dually Involved Youth: The State Cannot Determine the Effectiveness of
+Efforts to Serve Youth Who Are Involved in Both the Child Welfare and Juvenile Justice Systems, Report No. 2015-
+115, p. 25. http://auditor.ca.gov/pdfs/reports/2015-115.pdf.
+13
+  Stats. 2016, ch. 637. A roster of members, consultants, and contributors is included as Attachment A to this report.
+The group was comprised of judges; a court administrator; child welfare and juvenile justice attorneys; child welfare
+and juvenile justice advocates; education officials; and representatives from the state Department of Social Services,
+county child welfare agencies, and county probation departments. In addition, the group conduced a focus group
+with young adults with experience in both the child welfare and juvenile justice systems.
+
+                                                          5
+
+       (6) An assessment of whether a single technology system, including but not limited to the
+           state Department of Social Services’ Child Welfare Services/Case Management System
+           (CWS/CMS) or the Child Welfare Services–New System (CWS-NS), is needed to track
+           youth in the child welfare system and the juvenile justice system.
+
+D.         Working Group Activities
+The Data Standards Working Group was divided into three subgroups, each charged with
+conducting an in-depth exploration of a category of recommendations required by the
+Legislature. These subgroups met via conference call between in-person working group meetings
+and produced reports of findings and recommendations. These recommendations were discussed
+and adopted by the working group and are presented in this report.
+
+As part of its work, the Data Standards Working Group and corresponding subgroups reviewed a
+variety of resources, including publications of the Robert F. Kennedy National Resource Center
+for Juvenile Justice, which also provided technical assistance to the working group. Other
+materials included Judicial Council publications regarding dependency and delinquency court
+performance measures, and examples of data collection and reports related to local dual-status
+youth reform efforts, specifically from Los Angeles County and Santa Clara County. 14
+
+Throughout the six months of working group meetings, the subgroups also sought out examples
+of data collection and reporting from counties that have explored and built mechanisms to share
+data across agencies. Representatives from agencies in the counties of Alameda, Los Angeles,
+and San Diego, as well as the Silicon Valley Regional Data Trust (representing agencies in the
+counties of San Mateo, Santa Clara, and Santa Cruz) provided examples of such mechanisms.
+The Data Standards Working Group’s recommendations were informed by these examples.
+
+To obtain the perspective of young people who experienced involvement with both the child
+welfare and juvenile justice systems, as mandated by AB 1911, staff to the working group
+conducted a focus group. The focus group consisted of young people—both male and female—
+who had been involved with child welfare and juvenile justice systems during their youth. Some
+of the participants of this focus group had first been adjudged child welfare system youth while
+others started out in the juvenile justice system. In speaking with these young people, three
+recurring points emerged. The first was the importance of a supportive adult who was committed
+to standing by the young person through good times and bad. Many in the focus group were
+repeatedly abandoned—first by their biological family, and then by the foster family who did not
+maintain a connection to the young person when he or she became involved with the juvenile
+justice system. The young people who participated in the focus group spoke about how important
+it was to find that one person who formed a bond with them and supported them through difficult
+
+14
+     A list of reference materials provided to the working group is included as Attachment B.
+
+                                                            6
+
+times. This supportive adult was often not a caregiver, but rather a mentor, teacher, or volunteer
+who made and maintained a connection with the young person.
+
+The second point was the importance of attending mainstream schools. Most focus group
+participants attended many schools because they were frequently moved during their stay in
+child welfare and juvenile justice care. As a result, most of the focus group participants
+completed their high school education in court, community, or continuation schools, missing out
+on regular teenage activities like prom, sporting events, and the social-emotional development
+that school encourages. The focus group participants also noted that they received a subpar
+education in court schools, the school in juvenile hall, and/or the community school.
+
+Finally, the focus group participants talked about the importance of having the opportunity to
+participate in prosocial activities, such as internships. Often, even if the young person
+participated in a prosocial activity, it ended after only a few months, again leaving the young
+person with nothing to fill his or her time. The focus group participants discussed finding or
+creating opportunities for youth that will engage them, challenge them, and either last, or at least
+lead to another challenging and engaging activity.
+
+The experiences and suggestions from the focus group participants highlight the importance of
+coordination between agencies, continuity of services, and engagement that is rehabilitative
+rather than punitive, and this perspective informed many of the conversations that led to the
+recommendations developed below.
+
+E.       Dual-Status Youth Data and Other Data Integration Efforts Across the Nation
+The challenges of collecting and reporting data regarding dual-status youth are not unique to
+California. Where some local jurisdictions around the country have developed methods to track
+their dual-status youth and their outcomes, states still struggle with establishing statewide data
+standards for this population. The following challenges in collecting data on this population were
+highlighted in a recent article by the National Center for Juvenile Justice:
+
+     •   Administrative databases often do not include information, or only include limited
+         information, regarding a youth’s or family’s informal involvement with the child welfare
+         or juvenile justice system.
+     •   In many states, child welfare and juvenile justice data systems are separate and not easily
+         linked. This is particularly complicated when administration of child welfare and/or
+         juvenile justice is done at the local level.
+     •   When multiple data systems are involved, there may not be compatible identifiers
+         between the systems, and matching can be a resource-intensive process.
+
+                                                  7
+
+       •   Data systems may not have the ability to access historic records of a youth or family, thus
+           failing to identify all crossover youth. 15
+
+Due to these challenges, there are a limited number of jurisdictions that have produced reports on
+prevalence, characteristics, or outcomes of their dual-status or crossover youth. Most reports are
+the result of a single study in a single county, such as Doorways to Delinquency, 16 which looked
+at the dual-status population in King County (Seattle), Washington, and the aforementioned
+report from Los Angeles County. Florida, Delaware, and Tennessee, however, have the capacity
+to provide annual reports on the prevalence of their dual-status youth through the following
+mechanisms:
+
+       •   The Florida Department of Children and Families and the Florida Department of Juvenile
+           Justice share data at the state level, populating an interactive profile of dual-status youth,
+           specifically those who are in foster care who come into contact with juvenile justice. 17
+           This “dashboard,” as it is known, is housed at the Department of Juvenile Justice .
+       •   Delaware’s Department of Services for Children, which oversees both child welfare and
+           juvenile justice, houses a database that allows for identification and tracking of dual-
+           status youth, reporting monthly statistics.
+       •   Tennessee’s Department of Children’s Services oversees child welfare and most
+           community supervision through the Division of Juvenile Justice. The state uses the
+           Tennessee Family and Child Tracking System to identify youth who are concurrently
+           involved with both child welfare and juvenile justice. This data system includes state-
+           level data, but where counties administer probation services, there is not access to the
+           database. 18
+
+Aside from efforts to identify and track dual-status youth specifically, several states and local
+jurisdictions have developed integrated data systems to track outcomes of the broader population
+of youth and families they serve in order to manage programs and create policy. This type of
+system “periodically links individual-level administrative data from multiple public service
+
+15
+  Hyland, N. (2016). Dual Status Youth: Data Integration to Support System Integration. Juvenile Justice GPS
+(Geography, Policy, Practice & Statistics) StateScan. Pittsburgh, PA: National Center for Juvenile Justice.
+www.ncjj.org/pdf/JJGPS%20StateScan/JJGPS_U.S._Dual_Status_Youth_Data_Integration_2016_10.pdf.
+16
+  Halemba, G., & Siegel, G. (2011). Doorways to Delinquency: Multi-System Involvement of Delinquent Youth in
+King County (Seattle, WA). Models for Change and National Center for Juvenile Justice.
+www.modelsforchange.net/publications/304.
+17
+  Florida Department of Juvenile Justice (DJJ) and Florida Department of Children and Families (DJJ). FY 2014–15
+DJJ-DCF Profile of Dually-Served Crossover Youth. www.djj.state.fl.us/research/reports/reports-and-
+data/interactive-data-reports/djj-dcf-profile-of-dually-served-crossover-youth/djj-dcf-dashboard.
+18
+     Hyland, supra note 15.
+
+                                                        8
+
+agencies and contracted service providers, creating a rich picture of individual service needs,
+participation and outcomes over many years.” 19 Examples include:
+
+       •    Wisconsin’s Multi-Sample Person File (MSPF) data system at the University of
+            Wisconsin, Madison. The system includes administrative data sets from a variety of
+            public agencies that can be merged into a single file containing one record per individual
+            and using a unique identifier. The MSPF is updated annually. 20
+
+       •    The Allegheny County (Pennsylvania) Department of Human Services (DHS) Data
+            Warehouse, www.alleghenycountyanalytics.us/index.php/dhs-data-warehouse/, links data
+            from 29 data sources. These include systems within DHS, such as child welfare and
+            behavioral health, as well as external sources such as school districts and justice systems.
+            The Data Warehouse contains information about the current and past services that clients
+            and/or their families receive and their service providers, and provides a unique identifier
+            to each client. This allows the information to be used in decision-making and case
+            management across systems as well as for research. 21
+
+California faces particular challenges in that juvenile probation services are decentralized and
+there is no statewide juvenile justice data system such as there is in Florida, for example. The
+numerous juvenile probation departments and various data systems make the data
+standardization goal articulated in AB 1911 very complex, yet critically important. In fact, the
+steps taken by the California Legislature have the potential to set an example for developing such
+standards within the fields of child welfare and juvenile justice nationwide. It is with this
+potential in mind that the Data Standards Working Group submits the recommendations
+contained in this report.
+
+III.        Summary of Recommendations
+
+This report includes recommendations in the mandated categories of (1) a common identifier,
+(2) standardized definitions, (3) identified and defined outcomes for counties to track, and
+(4) baselines and goals for the identified outcomes. In addition, the Data Standards Working
+Group provides an initial assessment of the projected costs and benefits associated with
+implementing the recommendations. Finally, the need for a single system to track dual-status
+youth is explored in conjunction with the topic of a common identifier. The costs and benefits
+related to each recommendation are detailed in the sections following this summary.
+
+19
+ The Annie E. Casey Foundation (2017). Using Integrated Data Systems to Improve Child Welfare Outcomes.
+www.aecf.org/m/resourcedoc/aecf-usingIDStoimprovechildwelfare-2017.pdf.
+20
+     Id. at p. 3.
+21
+  The Annie E. Casey Foundation (2017). Using Integrated Data Systems to Improve Case Management and
+Develop Predictive Modeling Tools, p. 2. www.aecf.org/m/resourcedoc/aecf-usingIDStoimprovecasemanagement-
+2017.pdf.
+
+                                                     9
+
+The subgroup and working group discussions considered both the ideal recommendations as well
+as the realistic concerns and/or limitations associated with the recommendations. This resulted in
+several recommendations that are sequenced to promote the short-term adoption of more feasible
+activities, while maintaining a commitment to longer-term efforts to secure funding and/or build
+systems and processes that will allow for the ideal scope of data collection and analysis.
+
+Recommendations regarding terms and definitions
+Recommendation 1. Modify the current statutory terminology of “dependency” and
+“delinquency” in all relevant codes that address child welfare and juvenile justice youth,
+specifically:
+
+   •   Replace “dependency” with “child welfare” and “delinquency” with “juvenile justice”;
+       and
+   •   Replace “dependent” with “child welfare youth” and “delinquent” with “juvenile justice
+       youth.”
+
+Recommendation 2. The Legislature should adopt and codify terms necessary for identifying
+specific categories of youth involved in both the child welfare and juvenile justice systems. The
+necessary terms are below, with the definitions provided in Part IV of this report:
+   •   Dual-status youth
+   •   Child welfare crossover youth
+   •   Juvenile justice crossover youth
+   •   Dually involved youth
+   •   Dually identified youth
+
+Recommendation 3. The Legislature should adopt and codify additional terms necessary for
+tracking outcomes of identified youth. The necessary terms and definitions are included in
+Part IV of this report.
+
+Recommendation 4. Additional terms and definitions should be made available to state and
+county agencies for use in policy and procedure to help (1) differentiate the meaning of terms
+that arise in both the child welfare and juvenile justice system, and (2) develop a lexicon for
+specialized efforts on behalf of this population of youth. These terms and definitions are included
+in Part IV of this report.
+
+Recommendations regarding common identifier
+Recommendation 1. In order for counties to reconcile data across systems, a unique identifier
+will have to be generated through a matching process. This matching process should initially be
+done through an annual records reconciliation audit.
+
+                                                10
+
+Recommendation 2. The Legislature should further explore the costs and logistics related to the
+creation of a master repository that would allow for transactional or real-time tracking for case
+management of youth involved in both systems.
+
+Recommendations of outcomes to track
+Recommendation 1. In addition to the domains required for tracking by AB 1911 (recidivism,
+health, pregnancy, homelessness, employment, and education), it is recommended that outcomes
+related to substance abuse, placement stability, extended foster care participation, and
+commercial sexual exploitation be tracked as well. 22
+
+Recommendation 2. Due to the complexity and costs associated with collecting, maintaining, and
+analyzing data that is not currently being collected or entered into existing data systems, it is
+recommended that tracking begin with those outcomes that can be measured using currently
+captured data points. These include:
+       •   Education attainment, as measured by:
+           o Graduation rates
+           o School attendance
+           o School stability (the number of schools attended while system involved)
+           o Expulsion/suspension
+           o School enrollment type (i.e., community school vs. comprehensive school)
+           o Educational achievement
+       •   Recidivism and other juvenile justice events, as measured by:
+           o Any juvenile justice disposition made within three years of a previous juvenile justice
+              disposition
+           o Subsequent arrests
+                   Felony
+                   Misdemeanor
+           o Subsequent diversions
+                   Probation
+                   Court
+           o Subsequent petitions
+                   Felony
+                   Misdemeanor
+           o Subsequent sustained Welf. & Inst. Code, § 602 petitions
+                   Felony
+                   Misdemeanor
+           o Subsequent placements
+           o Subsequent incarcerations
+
+22
+     CMS/CWS currently tracks several domains related to commercial sexual exploitation.
+
+                                                         11
+
+                   Juvenile hall
+                   Camp/ranch
+                   Division of Juvenile Justice
+      •   Child welfare reentry and re-detention, as measured by:
+          o A child’s return to foster care after child welfare case dismissal, within 12 months,
+              24 months, or greater than 24 months after dismissal.
+          o A child’s removal from a parent following reunification and family maintenance,
+              prior to case dismissal, within 12 months, 24 months, or greater than 24 months after
+              reunification.
+      •   Placement stability, as measured by:
+          o Number of AWOL episodes
+          o Number of placements during period in out-of-home care
+          o Types of placements during period in out-of-home care
+      •   Participation in extended foster care
+          o Number of youth eligible for extended foster care who are participating
+
+Recommendation 3. Following a period during which tracking for the prioritized outcomes can
+be routinized and institutionalized statewide, an additional and more robust set of outcomes,
+requiring new methods of data collection, can be considered. The additional outcomes are listed
+in Part VI of this report.
+
+Recommendations of baselines and goals
+Recommendation. Because there is no baseline data that currently exists nationwide or statewide
+in any state for this population, it is recommended that baselines be set at the county level as a
+result of two to three years of statewide data collection and outcome analysis regarding this
+population of youth. It is further recommended that in addition to the demographic data currently
+collected (name, date of birth) the following demographic data be collected: race/ethnicity,
+sexual orientation, and gender identity.
+
+IV.       Recommendations Regarding Terms and Definitions
+
+Discussion
+The Data Standards Working Group was tasked with developing recommendations for
+“standardized definitions for terms related to the populations of youth involved in both the child
+welfare system and the juvenile justice system.” As the working group began its discussions of
+this topic, it was suggested that consideration be given to modifying the current terminology of
+“delinquency” and “dependency” in all relevant codes that address child welfare and juvenile
+justice youth. These labels have negative connotations that impact how systems and communities
+view youth and families, as well as how youth and families view themselves. For example, the
+term “delinquent” traditionally carries a negative view that focuses on the status of the child as a
+young criminal rather than a holistic view of the needs of the youth and his or her family.
+                                                  12
+
+Research indicates that this labeling of youth can have deleterious effects. The working group
+acknowledged that the current labels applied to youth carry negative consequences and therefore
+adopted the terminology of “juvenile justice youth” and “child welfare youth” in its work.
+Furthermore, the Data Standards Working Group recommends that the Legislature change the
+statutory terminology in all relevant codes that address child welfare and juvenile justice youth
+as follows:
+
+     •   Replace “dependency” with “child welfare” and “delinquency” with “juvenile justice”;
+         and
+     •   Replace “dependent” with “child welfare youth” and “delinquent” with “juvenile justice
+         youth.”
+
+In conjunction with the above discussions, a subgroup was formed to explore the topic of terms
+and definitions in depth, utilizing resources produced by the Robert F. Kennedy National
+Resource Center for Juvenile Justice (RFK), terms used by various counties, and statutory
+definitions. The subgroup identified several areas in which there was a clear need for standard
+terms and definitions: (1) terms necessary for identifying categories of youth involved in both the
+child welfare and the juvenile justice system, (2) terms that require an agreed upon definition in
+order to standardize the tracking of outcomes for dual-status and crossover youth, and (3) terms
+and definitions that would be valuable for use in policy and procedure related to dual-status
+youth practice. Each specific area is discussed in detail below.
+
+Identifying Terms
+As research and practice regarding youth involved in child welfare and juvenile justice has
+developed over the course of the past couple of decades, the need for standard terminology has
+become clear. Terms such as “dual-status youth” and “crossover youth” have been used over the
+years to generally describe this population of children. However, the desire to identify these
+youth with greater specificity within disparate systems, at a variety of points in time, and to track
+their characteristics and outcomes, necessitated the development of formal terms and definitions.
+Such terms have been proposed by RFK, and many jurisdictions have adopted this set of terms. 23
+The Data Standards Working Group considered these terms and recognized that the unique
+statutory structure in California under Welfare and Institutions Code section 241.1 necessitated
+several modifications. Therefore, the working group adopted the following identifying terms:
+     •   Dual-status youth: 24 Youth simultaneously declared a dependent and ward of the juvenile
+         court. This definition is consistent with the language of Welfare and Institutions Code
+
+23
+  See Wiig, J. K., & Tuell, J. A., with Heldman, J. K. (2013). Guidebook for Juvenile Justice & Child Welfare
+System Coordination and Integration: A Framework for Improved Outcomes. Robert F. Kennedy Children’s Action
+Corps and Models for Change. www.modelsforchange.net/publications/514.
+24
+   The Data Standards Working Group recommends that the Legislature define the term “youth” itself, to clarify
+whether nonminor dependents are included.
+
+                                                        13
+
+         section 241.1(e) and would only be applicable to youth within a county that has adopted a
+         dual-status youth protocol.
+     •   Child welfare crossover youth: 25 A youth whose child welfare case has been terminated
+         in favor of a juvenile justice finding and wardship disposition.
+     •   Juvenile justice crossover youth: A youth whose juvenile justice case has been terminated
+         in favor of a child welfare finding.
+     •   Dually involved youth: A youth who is currently a child welfare or juvenile justice youth
+         and has formal or informal action (pending or active) through child welfare, probation,
+         and/or the respective court. All youth who begin as dually involved will eventually
+         become either a dual-status youth, a child welfare/juvenile justice crossover youth, or will
+         simply remain dually involved with jurisdiction in one system and only informal
+         involvement in the other (e.g., a dependent on informal probation or a ward with
+         voluntary services provided by child welfare).
+     •   Dually identified youth: A youth with historical contact in one system and current contact
+         with the other. “Contact” is used broadly in this context, meaning any level of
+         involvement with the system, including child welfare investigations or juvenile justice
+         referrals.
+
+Each of these terms has several permutations, summarized in Table 1 below.
+
+Table 1.
+ Term                            Child Welfare                             Juvenile Justice
+ Dual-status youth               Petition sustained and case is            Petition sustained and case is
+                                 open                                      open
+ Child welfare crossover         Petition sustained and case is            Petition sustained and case is
+ youth                           closed                                    open
+ Juvenile justice                Petition sustained and case is            Petition sustained and case is
+ crossover youth                 open                                      closed
+ Dually identified               Current contact                           Historical contact
+                                 Historical contact                        Current contact
+ Dually involved                 Petition sustained and case is            Formal or informal action
+                                 open                                      pending or active
+                                 Formal or informal action                 Petition sustained and case is
+                                 pending or active                         open
+
+25
+  Note that the Data Standards Working Group did not come to consensus on the terminology for the two types of
+crossover youth. The report reflects the opinion of the majority of the working group, but concerns remain regarding
+the clarity of these terms. The suggested alternative terminology is “crossover youth” for youth who move from
+child welfare to juvenile justice and “reverse crossover youth” for youth who move out of juvenile justice and into
+child welfare.
+
+                                                        14
+
+These terms will need to be coordinated with the codes being developed by the California
+Department of Social Services (CDSS) for use in the Child Welfare Services/Case Management
+System (CWS/CMS)—the child welfare data system. As a foundational element in the
+standardization of data collection and reporting, the working group recommends that the terms
+listed above be codified.
+
+Terms Necessary for Tracking Outcomes
+Data planning for dually involved youth tends to illuminate the fact that many terms are defined
+differently within different systems, or lack any clear definition at all. In order to ensure that
+outcomes are tracked consistently between systems and across counties, the working group
+suggests that a specific set of terms be defined that relate to the experiences of these youth.
+These terms include:
+   •   Recidivism: Any criminal or juvenile justice disposition made within three years of a
+       previous juvenile justice disposition. The working group explored many definitions for
+       the term recidivism, used by counties, state agencies, and research entities. For example,
+       the working group discussed using the definition put forth by the Board of State and
+       Community Corrections, but concluded that the definition pertained specifically to adults
+       and was therefore not a good fit for the dual-status youth population. The proposed
+       definition reflects the working group’s intention to avoid capturing the frequent contacts
+       that may happen with law enforcement for youth involved in these systems, but rather
+       focus on the contacts that result in adjudication and disposition of the youth.
+   •   Child welfare reentry: A child’s return to foster care after child welfare case dismissal.
+   •   Child welfare re-detention: A child’s removal from a parent following reunification and
+       family maintenance, prior to case dismissal.
+   •   Permanency: In both the child welfare and juvenile justice systems, when a
+       child/children achieves reunification with a parent, legal guardianship, adoption, or
+       customary adoption for tribal youth.
+   •   Diversion: Suspension of any formal juvenile justice proceedings and either a dismissal
+       of the petition or an informal agreement of participation of the youth and family in
+       services designed to avoid system penetration.
+   •   Homeless: Couch-surfing, sleeping on the street or in a vehicle, a shelter, or other
+       temporary accommodations without a permanent residence to which one can return.
+   •   Runaway: Leaving home without permission from parents, probation, and/or child
+       welfare.
+   •   AWOL: When a child absconds from a court-ordered placement without permission,
+       resulting in the issuance of a protective custody warrant.
+   •   Voluntary services: Services provided to families in lieu of filing a petition or subsequent
+       to dismissal of a petition already filed, with the consent of the family.
+
+                                                15
+
+   •   Informal services—CWS: Referrals to community-based services provided to families
+       who come to the attention of child welfare services but do not meet the Welfare and
+       Institutions Code criteria for formal intervention.
+   •   Informal probation: A status of probation when a youth has been diverted from formal
+       wardship status.
+   •   Child welfare history: Any prior referral that was actively investigated and found to be
+       substantiated, unfounded, or inconclusive, and any previously open child welfare case.
+
+The working group recommends that these definitions be codified and utilized in the tracking of
+youth outcomes. The working group further recommends that the definition for recidivism
+suggested in this report be adopted as the standard definition of recidivism for juveniles
+statewide.
+
+Terms and Definitions for Policy and Procedure
+Finally, the Data Standards Working Group acknowledged that there are many terms used
+without clear definition that relate to the experiences of dual-status youth or to the experience of
+a jurisdiction in undertaking a dual-status youth reform initiative. Many local jurisdictions find
+that they must spend time defining particular concepts or terms for use by cross-system teams
+charged with developing policy or managing the caseloads of dual-status youth. Therefore, the
+working group recommends that the following terms be defined and then suggested for use in
+policy and procedure to help (1) identify particular points in time with regard to case processing,
+(2) differentiate the meaning of terms that arise in both the child welfare and juvenile justice
+systems, and (3) develop a lexicon for specialized efforts on behalf of this population of youth.
+These terms are listed and defined in Table 2 below.
+
+Table 2.
+ Term                        Definition
+ Dual jurisdiction           A child who is currently a dependent or juvenile justice–involved
+                             youth and has a pending dependency or juvenile justice petition or
+                             disposition before the court.
+ Dual-status youth           Multidisciplinary practices designed to improve outcomes for
+ practices                   dual-status youth.
+ Dually involved youth       Multidisciplinary practices designed to promote coordination
+ practices                   between systems in order to improve outcomes for youth and
+                             families involved in both the child welfare and juvenile justice
+                             systems whether the youth is or is not designated dual status.
+ Dual-status youth           As per Welf. & Inst. Code, § 241.1(e), a county protocol jointly
+ protocol                    written by the probation department and the child welfare
+                             services department that allows the departments to jointly assess
+                             and produce a recommendation that a child be designated a
+                             dual-status youth.
+
+                                                 16
+
+Dually involved youthA multidisciplinary protocol that guides coordinated decision-
+protocol             making and practice among agencies and entities serving youth
+                     and families involved in both the child welfare and juvenile justice
+                     systems, whether the youth is or is not designated dual status.
+Probation referral   An order for a youth to appear at the probation department
+                     written by an officer who takes a minor into temporary custody
+                     under the provisions of Welf. & Inst. Code, § 625.
+CWS referral         A reported incident of abuse/neglect on a child/children by a
+                     parent/s that is being investigated by a child welfare agency.
+Detention—CWS        A formal hearing in which the judge determines whether there is
+                     sufficient evidence to detain children from parents pending
+                     further investigation due to abuse/neglect.
+Detention—probation  A temporary condition of incarceration in a locked juvenile facility
+                     operated by a county probation department.
+Risk—CWS             The likelihood that abuse/neglect may occur in the future based
+                     on factors present that are highly correlated with abuse/neglect.
+Risk—probation       The identification of a propensity to recidivate through a validated
+                     actuarial assessment.
+Screening            A triage process that occurs at the point of intake into a system in
+                     order to signal the need for a more thorough assessment of an
+                     identified problem and to identify youth who might require an
+                     immediate response.
+Screening—CWS        A process used in child welfare at various points to determine if a
+                     child or family meets certain criteria for investigation and/or
+                     services.
+Screening—probation  The use of a preliminary tool designed to identify risk categories,
+                     such as recidivism and flight from justice, as well as areas for
+                     further assessment, such as mental health or violent behavior.
+Assessment—CWS       A process used to assist in determining what the presenting issues
+                     are (e.g., safety, risk, reunification, permanency, and
+                     corresponding needs).
+Assessment—probation The process of identifying recidivism risk and criminogenic need
+                     through the use of validated actuarial risk assessment tools.
+Assessment           A process of gathering a comprehensive and individualized profile
+                     of a youth.
+Adjudication         In the child welfare or juvenile justice system, when a petition has
+                     been sustained, allegations proven true, jurisdiction has been
+                     asserted, and disposition is pending.
+Protective custody   Youth has been detained and temporarily removed from the
+                     custody and control of a parent/guardian.
+
+                                           17
+
+Summary of Recommendations and Cost/Benefit Analysis
+Recommendation 1. Modify the current statutory terminology of “dependency” and
+“delinquency” in all relevant codes that address child welfare and juvenile justice youth,
+specifically:
+   •   Replace “dependency” with “child welfare” and “delinquency” with “juvenile justice”;
+       and
+   •   Replace “dependent” with “child welfare youth” and “delinquent” with “juvenile justice
+       youth.”
+
+Recommendation 2. The Legislature should adopt and codify terms necessary for identifying
+specific categories of youth involved in both the child welfare and juvenile justice systems.
+
+Recommendation 3. The Legislature should adopt and codify additional terms necessary for
+tracking outcomes of identified youth.
+
+Recommendation 4. Additional terms and definitions should be made available to state and
+county agencies for use in policy and procedure to help (1) differentiate the meaning of terms
+that arise in both the child welfare and juvenile justice systems, and (2) develop a lexicon for
+specialized efforts on behalf of this population of youth.
+
+While it is not anticipated that costs associated with adopting and codifying these definitions will
+be significant, the working group acknowledges that the legislative process will require time and
+effort. More significant are costs to agencies and counties, which will be required to modify
+court and agency data and case management systems and templates to reflect the new terms. This
+requires technological resources as well as human resources to accomplish. In addition, the data
+entry expected as a result of adding the new fields that correspond to codified definitions will be
+significant and have implications on the workload and duties of county and state employees.
+
+The benefit of adopting the working group recommendations is significant both from a practical
+and a symbolic point of view. From a practical standpoint, it is vital to have common, well-
+defined terms when identifying and tracking youth and their outcomes. Without this foundation,
+data collection and reporting is unlikely to be meaningful or useful. Any effort to develop
+systems or applications for collecting data on this population of youth will be without purpose in
+the absence of standardized terms. Symbolically, the adoption of these terms serves to begin
+breaking down silos between child- and family-serving systems by providing a shared lexicon
+for work related to the clients they have in common. This creates a foundation for local
+collaborative and coordinated efforts that ultimately reflect the best practice for dual-status and
+crossover youth. Therefore the working group concludes that the benefit of adopting the
+standardized terms and definitions suggested outweighs any potential associated costs.
+
+                                                18
+
+CDSS Response
+Current practices for collecting probation youth information in the statewide child welfare
+information system: When discussing definitions for different levels of involvement with CWS
+and Probation and which system or systems house information on those youth, any probation
+youth for whom a Title IV-E–funded foster care placement has been ordered, Title IV-E
+requirements must be met. In California, CWS/CMS is the system that houses information on
+children and families involved with child welfare, including children and youth placed in foster
+care. Therefore, information on probation youth in Title IV-E foster care is to be entered into
+CWS/CMS, regardless of the level of involvement that child or youth has with child welfare.
+County probation departments have their own systems in addition to the CWS/CMS system.
+
+Lack of authority and funding: Currently, no agency has the authority to direct counties to
+modify court and other systems, and where the additional necessary funding would come from to
+support the counties in modifying their systems. The recommendations also state that there will
+be significant costs to counties, which “will be required to modify court and agency data and
+case management systems and templates to reflect the new terms.” CDSS does not have the
+authority to direct county probation departments to standardize data and build those interfaces,
+and it is unclear where the funding for the “significant costs” of modifying the systems would
+come from.
+
+Lack of legal authority to store information: Many agency systems only collect information
+pertinent to their programs. The CWS/CMS contains information on children and youth involved
+with child welfare, and of that population, will only have information necessary to serve the
+youth and families. Probation systems may store additional information. Current legislation does
+not identify an oversight agency with the authority to enforce data collection requirements.
+
+Data concerns: Any information housed in the CWS-NS becomes subject to CCWIS data quality
+standards for completeness, timeliness, and accuracy whether the data is entered into the New
+System directly or via data exchanges. It is unclear if “redefining” this dual-status youth will
+have reporting implications elsewhere, such as other federal reporting, NYTD outcomes, etc.
+
+Current efforts to identify dually involved youth: CDSS has created three Special Project Codes
+(SPCs) in CWS/CMS to identify dual-status youth. These SPCs incorporate different definitions
+of youth within the same code. For example:
+
+   •   “S-Dual Status” is to be used for youth who are simultaneously a dependent (pursuant
+       to Welf. & Inst. Code, § 300) and a ward (pursuant to Welf. & Inst. Code, §§ 601/602) of
+       the juvenile court.
+       (This code aligns with the working group’s definition of dual-status youth.)
+
+   •   “S-Dep 300 receiving Prob SRVCS” is used for youth who are dependents (pursuant to
+       Welf. & Inst. Code, § 300) and simultaneously receiving services from Probation (a
+
+                                               19
+
+         probation officer has been assigned to provide some level of youth oversight).
+         (This code would incorporate the working group’s definition of dually involved.)
+
+     •   “S-Ward 601/602 receiving CWS” is to be used for youth adjudicated a ward (pursuant to
+         Welf. & Inst. Code, §§ 601/602) and who are simultaneously receiving services from
+         CWS (a social worker has been assigned to provide some level of youth oversight).
+         (This code would incorporate the working group’s definition of dually involved.)
+
+CDSS has drafted an All County Letter (ACL) with instructions for using the Special Project
+Codes; the ACL has gone through internal and external reviews. These SPCs should meet the
+requirement in Welfare and Institutions Code section 241.2(b) that CDSS has implemented a
+function in the CWS/CMS to enable county child welfare agencies and county probation
+departments to identify youth “involved in both the child welfare system and the juvenile justice
+system.”
+
+V.       Recommendations Related to Common Identifier
+
+Discussion
+AB 1911 required the working group to develop recommendations regarding “a common
+identifier for counties to use to reconcile data across child welfare and juvenile justice systems
+statewide.” A subgroup was established—the Common Identifier Subgroup—to explore this
+subject and present preliminary findings and recommendations to the larger working group.
+
+An initial task of the subgroup was to identify relevant agencies, their supporting data systems,
+and the identifiers used within each system. Figure 1 below documents the findings of the
+inventory.
+
+Figure 1.
+
+                                                 20
+
+According to the inventory, there is currently no statewide unique identifier utilized across
+systems. However, all systems already store several common identifiers. In light of this finding,
+the subgroup discussed various strategies that could be utilized to address the need to reconcile
+data across systems.
+
+Use the Client Identification Number (CIN) as the Common Identifier
+The Statewide Client Index (SCI) is an existing central repository for uniquely identifying clients
+for a variety of Health and Human Services applications. It assigns a unique Client Identification
+Number (CIN)—a statewide number assigned to clients by the Department of Health Services—
+to new applicants and applies automated procedures to prevent identity errors and abuses. The
+CIN could be utilized by other agencies and included in their data systems, creating a shared
+unique identifier across systems.
+
+Implementing this strategy would require:
+   •   Modifications to systems that do not already store CINs;
+   •   Submission of client information to SCI to provide CINs by either identifying a matching
+       record or creating a new one;
+   •   Development of data extracts; and
+   •   Use of CINs to match clients.
+
+Advantages: The CIN is already used by several systems as a unique identifier. Once included in
+all relevant data systems, it would serve as a shared unique identifier, which makes identification
+more accurate and information sharing between systems more efficient. This has greater
+potential for use in case planning and case management across systems.
+
+Disadvantages: The Department of Health Services would have to create CINs for children who
+are not involved in their system and would have to modify their system to store CINs. Existing
+system interfaces will need to be updated to include CINs. Both of these efforts raise significant
+issues of cost and workload. Finally, relying on one unique identifier results in a single point of
+failure.
+
+Use SSID as a Unique Identifier
+SSIDs (Statewide Student Identifiers) are unique IDs generated by the California Longitudinal
+Pupil Achievement Data System (CALPADS) maintained by the California Department of
+Education. Similar to the use of the CIN discussed above, the SSID could be utilized as a shared
+unique identifier across relevant systems.
+
+Implementing this strategy would require:
+   •   Each system to create a column to store SSID; and
+   •   A matching algorithm to be used for identifying youth who do not have an SSID.
+
+                                                21
+
+Advantages: The education system has all—or nearly all—children and youth who are old
+enough to be dual status as part of its system. This makes it a strong potential foundation for a
+common identifier. As is the case with the use of the CIN, using the SSID as a unique identifier
+would result in efficient and reliable identification of youth and relative ease in sharing
+information among the agencies involved with the youth and family.
+
+Disadvantages: Systems will have to be modified to store the SSID, existing system interfaces
+will need to be updated to include SSIDs, and there is a single point of failure. In addition, SSIDs
+do not currently include infants and very young children or children attending private school.
+
+Develop a New Central Repository
+The subgroup also considered creating a statewide repository for consolidating, updating, and
+reconciling person demographics data and assigning a unique identifier to each person. Current
+examples of such efforts are the Children’s Data Network and the Silicon Valley Regional Data
+Trust (SVRDT). The SVRDT uses a data warehouse built originally for the purpose of
+integrating numerous school district data systems as well as sharing information among
+caseworkers, probation officers, and school district personnel.
+
+Implementing this strategy would require:
+   •   Creation of a master database;
+   •   Assignment of a unique identifier to each record based on a matching algorithm; and
+   •   Creating a service that encapsulates the logic of matching and creating or updating the
+       child’s record.
+
+Advantages: Any system can use the service to get unique identifier information. In addition, the
+logic of matching persons can be maintained at one place.
+
+Disadvantages: Each system will have to be modified to store the unique identifier that is
+generated and existing interfaces will need to be updated to include the new unique identifier.
+There is also the disadvantage of having a single point of failure.
+
+Utilize a Matching Algorithm That Uses the Identifiers That Are Common Across Systems
+A person-matching algorithm can be built using a combination of techniques based on data
+stored in each of the systems, including:
+   •   Deterministic matching;
+   •   Probabilistic matching; and
+   •   Machine-learned.
+
+To implement this strategy, the following steps are required:
+   1. Develop matching algorithms;
+   2. Identify data elements;
+
+                                                22
+
+       3. Develop data extracts;
+       4. Execute matching algorithms; and
+       5. Resolve any duplicate records.
+
+Advantages: This strategy does not require that new fields or columns be added to any system in
+order to store a statewide unique identifier. This is particularly important in light of the numerous
+distinct probation data systems used throughout the state. Adding fields to each of these systems
+is a significant undertaking, with vendor costs to consider. Instead, this strategy relies on
+common identifiers that already exist in each system.
+
+Disadvantages: A user interface would have to be created to display potential duplicates. Child
+Welfare Digital Services presented on the Intake Module at their April 11, 2017 stakeholder
+forum. They mention “duplicate detection” on their product roadmap (under the “And Then
+What?” row in the table in the screenshot below). 26 Whether this assumes some users are
+probation officers is unknown.
+
+A key question that remains is who would ultimately be responsible for executing the matching.
+This topic was not within the scope of work for the subgroup, but the larger working group itself
+began some exploration of this question, resulting in the identification of two potential options:
+
+       1. Counties themselves could be given the responsibility to execute the matching algorithm
+          to identify youth involved in both their child welfare and juvenile justice systems.
+          This would provide the foundation for counties to be able to execute real time
+
+26
+     Slide decks from the forum may be viewed at https://cwds.ca.gov/quarterly_stakeholder_forums.
+
+                                                         23
+
+       identification and tracking of youth, allowing for the exchange of data and information to
+       support cross-system communication, joint case planning, and joint case management.
+       Counties would also be able to track outcomes for their youth in an ongoing manner,
+       allowing for local programs and procedures to be developed in a timely manner in
+       response to what the data shows. However, this process requires significant resources—
+       both financial and human. It can be especially difficult in locations without data analysis
+       capacity. Another disadvantage is that each county itself would have to undertake the
+       challenging task of developing individual data-sharing agreements among a variety of
+       county-level agencies, rather than benefitting from a more efficient process of
+       establishing data-sharing permissions at the state level. In addition, there is a great deal of
+       county migration of youth and families across California and this process would not
+       provide a method of tracking youth who move in and out of counties.
+
+       Furthermore, in order for the state to have the ability to collect data from counties, there
+       would be a need for clear guidelines to standardize the matching, data collection, and
+       reporting processes. There would also need to be an agency or entity designated to
+       receive the matched data from the counties for statewide analysis.
+
+   2. Matching could be done through an annual statewide record reconciliation audit.
+      The objective of this record audit would be to reconcile child client records across
+      various state agencies that serve children, such as the state Department of Justice, the
+      California Department of Social Services, the Department of Public Health, and the
+      Department of Education, as well as the 58 county probation departments. This record
+      audit would result in the development of a unique child identifier (i.e., a master client
+      ID). To develop this unique child identifier and carry out this record reconciliation/record
+      audit, all child-serving agencies would be mandated to create a file of all children served
+      during the most recent fiscal year. This file would consist of a simple set of defined data
+      elements useful to uniquely defining individuals (e.g., name, date of birth, address, SSN).
+      This file would then be encrypted and securely transmitted to the entity designated to
+      conduct the record reconciliation/record audit. This entity could be a state agency, private
+      third party, or a university partner.
+
+Recommendations and Cost/Benefit Analysis
+Long-term recommendation: Create a master database, or central repository, where data from
+various systems could be linked.
+
+Although it is rare that child welfare and juvenile justice agencies have developed shared data
+systems, a few states have undertaken efforts to share data in a manner that allows for valuable
+reporting on dual-status or crossover youth. For example, the Florida Department of Children
+and Families and the Florida Department of Juvenile Justice share data to support both research
+and service coordination. Data are combined and the Department of Juvenile Justice houses a
+
+                                                 24
+
+“dashboard” that provides the ability to view and sort numerous variables related to dual-status
+youth. These youths’ characteristics can also be compared to those of youth who are not dual
+status.
+
+The value of more robust data sharing, such as that which can occur through the development of
+a master database, is clear, yet the costs and time required to build such a repository are
+significant. Therefore, the working group recommends that this be considered a long-term goal.
+
+Short-term recommendation: Use common identifiers with a probabilistic matching algorithm to
+identify youth with records in both child welfare and juvenile justice systems.
+
+As noted above, recommendations regarding how the matching would be undertaken and who
+would have responsibility for executing the matching was not specifically within the purview of
+the subgroup or working group to develop. However, based on preliminary conversations, the
+working group concluded that in the near-term the most feasible approach would be to have a
+records reconciliation audit be undertaken by a state entity.
+
+Advantages: This recommendation does not necessitate the creation of a new centralized data
+system, which would be very costly and take years to procure, develop, and then implement. Nor
+would it require significant investments to add the unique child ID to existing case management
+systems. Rather, the recommendation would simply facilitate the necessary exchange of
+information for the state to begin tracking data and outcomes for youth. By providing each
+individual state agency with a unique child ID attached to the source client ID assigned by the
+agency’s own system, service and outcome information related to specific clients could then be
+exchanged between state agencies as permitted through data-use agreements on an ad hoc or
+ongoing basis. The file (or table) with the unique child ID would function as an extension of the
+state agency’s case management system, helping each state agency define the universe of
+individuals who meet the state’s definition of a “dual-status youth” or a “crossover youth.”
+
+Disadvantages: The recommendation does not contemplate a transactional data system, where
+caseworkers could access information in real time; rather, the recommended file or dataset would
+be an extension of the state agency’s case management system. The file or dataset would be
+static since it would be updated once a year through the record audit. In addition, this process
+may not be as costly as the development of a central repository, but is not without costs. The
+primary cost driver is related to selecting the agency or organization to create the algorithm and
+perform the record reconciliation and then establishing the agreements and protocols required for
+the submission of data. The initial record reconciliation would require a significant amount of
+time and person-hours, but subsequent reconciliations would be far less time-intensive. The
+entity conducting the audit will have to work with counties to create guidelines around data
+extraction and a process for duplicate resolution. Even with probabilistic matching, there are still
+a number of records that will produce duplicates. This would be time-consuming and resource
+intensive for both the central agency and the agency that owns the data. There is a cost associated
+
+                                                25
+
+with the time it will take probation officers and social workers to select the appropriate match
+from the list of potential duplicate matches. However, some of this cost will be absorbed into the
+creation of CWS-NS, as this same information is used to create the “History of Involvement”
+section.
+
+Additional consideration
+California lacks a state-level juvenile justice information system, which increases the difficulty
+of both recommendations discussed above. With juvenile justice data originating in varied and
+numerous probation data systems, there is a need for significant governance and detailed
+guidance to ensure consistency in the collection and submission of records. Establishment of a
+statewide Juvenile Justice Information System would open the door to creating an integrated data
+system similar to those in a number of other states. For example, Washington State’s Integrated
+Client Database includes individual-level records from numerous administrative data systems
+and is able to provide extensive information about client services histories, risks, costs, and
+outcomes. The working group is aware that the Board of State and Community Corrections
+Juvenile Justice Data Working Group identified the challenge of tracking outcomes for youth,
+given the lack of a statewide system, and developed recommendations to address this concern. 27
+
+Single technology system assessment
+AB 1911 directs the working group to provide an assessment of whether a single technology
+system is needed to track youth in the child welfare and juvenile justice systems. In light of the
+recommendations developed through the exploration of the common identifier topic, it is clear
+that the development of a central repository or database would yield the most robust data
+analysis and would support the eventual ability for more transactional, or case-level, use. It is
+also clear, however, that the development of such a system, or the adaptation of a current system
+for this purpose, would have significant cost and workload implications.
+
+A single technology system remains the long-term recommendation, but in the meantime, the
+Data Standards Working Group recommends that CWS-NS be developed to include the terms
+defined by the working group as well as the data elements listed below. CWS-NS may not
+ultimately serve as the central repository, but it should be developed to include these primary and
+essential elements until such time that a central system exists. The working group does not
+recommend modifications to the existing CMS/CWS system beyond the inclusion of three new
+codes to identify youth as mandated in AB 1911 and discussed in All County Letter No. 17-59
+(June 28, 2017). 28
+
+CDSS Response
+
+27
+  See California Juvenile Justice Data Working Group (Jan. 2016). Rebuilding California’s Juvenile Justice Data
+System: Recommendations to Improve Data Collection, Performance Measures and Outcomes for California Youth.
+www.bscc.ca.gov/downloads/JJDWG%20Report%20FINAL%201-11-16.pdf.
+28
+     Available at www.cdss.ca.gov/Portals/9/ACL/2017/17-59.pdf?ver=2017-07-05-152035-250.
+
+                                                      26
+
+The responses take into consideration the following constraints:
+
+       (1) Lack of a single, uniform dual-status model. There is considerable variation among
+           counties that choose to use dual-status protocols, with variation between counties using
+           on-hold models, lead-agency models, or some combination thereof, and even among
+           counties using the same models.
+       (2) Current processes are a function of federal child welfare reporting requirements. The
+           only probation youth about whom data is entered into the statewide child welfare
+           information system, CWS/CMS, are those ordered into a Title IV-E–funded placement,
+           as all IV-E requirements must be met for these youth, including data collection and
+           reporting.
+       (3) California’s Child Welfare Services–New System is intended to be compliant with
+           federal Comprehensive Child Welfare Information System (CCWIS) regulations. These
+           regulations prescribe how the system must be built and what information is required in
+           the application. While CCWIS regulations encourage data exchanges with other
+           agencies serving children and youth, the focus, including that of federal authority, is on
+           dependents. A CCWIS-compliant New System does not have the authority to collect
+           and hold information on children and youth after dependency jurisdiction ends.
+           Therefore, while the New System may be a viable system to collect information about
+           dual-status youth and other youth defined herein who are currently involved with child
+           welfare services, there is no authority or federal funding for the Child Welfare
+           Services–New System to store information on children and youth involved only with
+           juvenile justice.
+Confidentiality: To create a unique identifier across systems would require agreements to address
+confidentiality of the youth’s data with each agency. All domains have individual privacy,
+confidentiality, and data protection protocols each mandated by federal laws and regulations.
+CDSS has created a process to share data among agencies, but does not have authority to
+mandate any agency to provide their data or sign the agreement with us to interface and allow
+collection of data. All County Letter No. 16-100 (Jan. 12, 2017) 29 provides the federal
+requirements and agreements surrounding the PII data. Each agency would need to identify these
+mandates and protocols to determine the feasibility of using a unique identifier. For medical
+information (such as pregnancy), HIPAA laws would apply to some of the data collected.
+
+Lack of authority: Currently no single agency has the authority, nor is there legislation, to
+mandate that each agency with data on the identified youth provide information on the common
+identifiers to the entity or entities responsible for executing the algorithm and reconciliation
+reports.
+
+29
+     Available at www.cdss.ca.gov/lettersnotices/EntRes/getinfo/acl/2016/16-100.pdf.
+
+                                                          27
+
+Fiscal requirements: There are costs associated for each agency to build a data exchange or
+update their current systems to identify the needed common identified data and send to the entity
+executing the matching. There are also costs associated to train the appropriate staff in each
+agency.
+
+VI.       Recommendations Related to Outcomes
+
+Discussion
+The Legislature directed the working group to identify and define “outcomes for counties to
+track youth involved in both the child welfare system and the juvenile justice system, including,
+but not limited to, outcomes related to recidivism, health, pregnancy, homelessness,
+employment, and education.” A subgroup was established to research commonly tracked child
+welfare and juvenile justice outcomes, outcome tracking done by several local jurisdictions
+engaged in dual-status youth reform, and resources provided by the Robert F. Kennedy National
+Resource Center for Juvenile Justice. After exploring these sources, the subgroup identified
+several important domains and related outcomes that form the basis for the recommendations
+below.
+
+The subgroup first explored the question of which domains are most relevant to understanding
+the experiences of dual-status and crossover youth. AB 1911 provided a preliminary list of these
+domains, which corresponded to several of the priority domains found in the research.
+Specifically, recidivism, health, employment, and education are commonly tracked areas of
+interest with regard to juvenile justice–involved youth. What the subgroup found lacking were
+domains more commonly associated with child welfare–involved youth. Outcomes related to
+placement stability, extended foster care participation, and commercial sexual exploitation of
+children (CSEC) are indicators considered valuable to track for child welfare–involved youth,
+and therefore relevant to the population of dual-status youth. In addition, the domain of
+substance abuse was identified as an important area in which to track outcomes because research
+has shown that substance abuse is a significant issue among dual-status youth.
+Following discussion and recommendations crafted by the subgroup, as well as the domains
+required by AB 1911, the working group determined that the following list of domains comprises
+the scope of areas within which outcomes should be tracked:
+      •   Education
+      •   Physical and mental health
+      •   Pregnancy
+      •   Employment
+      •   Homelessness
+      •   Recidivism
+      •   Substance abuse
+
+                                               28
+
+     •   Placement stability
+     •   Extended foster care
+     •   CSEC involvement
+
+Within each domain, the subgroup identified several specific outcomes recommended to track.
+Although each of these domains represents a valuable area for evaluating the outcomes of dual-
+status youth, the subgroup was cognizant of the challenges related to tracking outcomes both
+within and across current systems. Significant resources would be necessary to establish
+mechanisms for extracting and analyzing existing data, with even more significant resources
+necessary to facilitate the collection of additional data elements that may not currently be
+collected. In fact, some data elements were deemed likely only feasible for collection and
+examination through a research study conducted by an outside entity.
+
+The working group sought to balance the need for valuable data regarding dual-status youth
+outcomes with a realistic assessment of what may or may not be feasible. The result is a
+recommendation that sequences the tracking of outcomes, beginning with an effort to collect that
+deemed most feasible and valuable to collect, followed by a more extensive effort to track more
+complex and resource-intensive measures.
+
+Priority domains and outcomes that the working group believes could be measured using existing
+data points were identified:
+     •   Education attainment, as measured by:
+         o Graduation rates
+         o School attendance
+         o School stability (the number of schools attended while system involved)
+         o Expulsion/suspension
+         o School enrollment type (i.e., community school vs. comprehensive school)
+         o Educational achievement
+     •   Recidivism and other juvenile justice events, as measured by:
+         o Any juvenile justice disposition made within three years of a previous juvenile justice
+            disposition 30
+         o Subsequent 31 arrests
+                 Felony
+                 Misdemeanor
+         o Subsequent diversions
+
+30
+  This is the definition of recidivism that the Data Standards Working Group suggests using and adopting for use
+with all juvenile justice youth.
+31
+   “Subsequent” refers, in each instance, to an event following an original disposition. Note that this data is collected
+in the aggregate and available within the Juvenile Court and Probation Statistical System administered by the
+Department of Justice, with the exception of arrests, which are captured within the Monthly Arrest and Citation
+Register.
+
+                                                           29
+
+                  Probation
+                  Court
+         o Subsequent petitions filed
+                  Felony
+                  Misdemeanor
+         o Subsequent sustained Welf. & Inst. Code, § 602 petitions
+                  Felony
+                  Misdemeanor
+         o Subsequent placements
+         o Subsequent incarcerations
+                  Juvenile hall
+                  Camp/ranch
+                  Division of Juvenile Justice
+     •   Child welfare reentry and re-detention, as measured by:
+         o A child’s return to foster care after child welfare case dismissal, within 12 months,
+             24 months, or greater than 24 months after dismissal.
+         o A child’s removal from a parent following reunification and family maintenance,
+             prior to case dismissal, within 12 months, 24 months, or greater than 24 months after
+             reunification. 32
+     •   Placement stability, as measured by:
+         o Number of AWOL episodes
+         o Number of placements during period in out-of-home care
+         o Types of placements during period in out-of-home care
+         o Number of guardianship orders made in juvenile justice cases
+     •   Participation in extended foster care, as measured by:
+         o Number of youth eligible for extended foster care who are participating
+         o Number of youth who stay in extended foster care until age 21
+
+As previously noted, it is only by tracking the totality of the outcomes identified above that we
+will have a complete picture of not only how successful this population of young people are in
+comparison to their peers, but also why they are more successful or less successful. Therefore,
+following a period during which tracking for the prioritized outcomes can be routinized and
+institutionalized statewide, an additional and more robust set of outcomes, requiring new
+methods of data collection, can be considered. Again, many of these outcomes would be best
+measured as part of a dedicated research study rather than requiring agency staff to collect and
+record the necessary information in a case management system. These include the following:
+
+     •   Additional education outcomes
+
+32
+   This is the Data Standards Working Group’s recommended definition for child welfare reentry. Note that federal
+standards require states to track the percentage of children reentering foster care within 12 months of reunification
+with their biological families.
+
+                                                          30
+
+    o Whether educational needs are being identified and addressed, using a drop-down
+       menu to indicate areas of need such as transportation, IEPs with basis for eligibility,
+       and tutoring
+    o Length of suspensions, both in and out of school
+    o College or trade school enrollment
+    o Graduation from college or trade school
+•   Additional placement stability outcomes
+    o Reason for exit from placement, with a drop-down menu of types of exit
+    o Distance of placements from home
+    o Number of school changes precipitated by placement change
+•   Connection to adult supports
+    o Whether a Court Appointed Special Advocate (CASA) was appointed
+•   Physical and mental health
+    o Rate of hospitalizations
+    o Rate of insured
+    o Engagement in specialty mental health services/assessments
+    o Medical care received, with a drop-down menu of types of care received
+    o Psychotropic medication orders, with a drop-down menu of types of medications
+       prescribed
+    o Mental health diagnoses, with a drop-down menu of types of diagnoses
+    o Rate of reported chronic health conditions
+•   Pregnancy
+    o Pregnancy rate for girls prior to and following Welf. & Inst. Code, § 241.1
+       determination
+    o Rate of dependency for children born to dual-status youth
+    o Number of dual-status or crossover boys identified on birth certificate or Paternity
+       Opportunity Program (POP) declaration
+    o Number of dual-status boys subject to child support order
+•   Employment
+    o Dual-status youth requiring public assistance after age 18
+    o Dual-status youth employed after age 18
+            Full Time
+            Part Time
+    o Dual-status youth receiving benefits through employer after age 18
+    o Rate of dual-status youth living above the poverty line after age 18
+•   Homelessness
+    o Access to Section 8 vouchers after age 18
+    o Experiencing stable home environment, with a drop-down menu of types of housing
+       options considered stable
+    o Number of stays in shelters
+
+                                             31
+
+   •   Substance abuse
+       o Court-ordered substance abuse treatment
+       o Completion of court-ordered substance abuse treatment
+       o Reported substance use as measured by a screening or assessment tool or by
+          self-report
+   •   Commercial sexual exploitation
+       o Dual-status youth identified as exploited
+
+Recommendations and Cost/Benefit Analysis
+Recommendation 1: In addition to the domains required for tracking by AB 1911 (recidivism,
+health, pregnancy, homelessness, employment, and education), it is recommended that outcomes
+related to substance abuse, placement stability, extended foster care participation, and
+commercial sexual exploitation be tracked as well.
+
+Recommendation 2: Due to the complexity and costs associated with collecting, maintaining, and
+analyzing data that is not currently being collected or entered into existing data systems, it is
+recommended that tracking begin with those outcomes that can be measured using currently
+captured data points.
+
+Recommendation 3: Following a period during which tracking for the prioritized outcomes can
+be routinized and institutionalized statewide, an additional and more robust set of outcomes,
+requiring new methods of data collection, can be considered.
+
+The working group anticipates that the collection and analysis of data elements identified as
+measureable using currently captured data points will necessitate expenditures related to
+developing the ability within CWS-NS to extract the data into meaningful reports, as well as
+worker time and effort in following through with the mandate to ensure that complete and
+accurate data is entered into the identified fields.
+
+The collection and maintenance of data related to the more robust set of outcomes is expected to
+require significant funding in the form of a research grant. The data elements necessary for
+tracking these outcomes are assessed to be beyond the scope of what the case management
+system can likely build to support, as well as beyond the scope of what caseworkers can
+realistically be expected to collect and enter into case management systems.
+
+The benefit of collecting data, both in the short and long term to track outcomes, is the value that
+comes with being a data-driven system overall. The potential for saving money as a result of
+targeting the most pressing needs of youth and families, as well as identifying the most effective
+means of addressing those needs, is enormous. For example, tracking recidivism outcomes can
+reveal whether dual-status youth in California recidivate more often than non-dual-status youth,
+and in what circumstances. Counties can then track whether their specific efforts to reduce
+recidivism among this population of youth is effective, leading to the adoption of policies that
+
+                                                 32
+
+can impact the number of youth who are detained in juvenile hall or placed in corrections.
+Reductions in such placements leads to significant financial savings.
+
+As it stands, money is being spent within child welfare and juvenile justice, as well as within
+education and behavioral health, without knowing how the investments being made in programs
+and policies are impacting the youth and families they serve. The sequenced approach
+recommended by the working group balances the value of moving forward quickly with short-
+term outcome tracking with the realistic costs of undertaking more complex and expansive
+tracking.
+
+Baselines and Goals
+Closely related to the mandate of AB 1911 to identify outcomes to track is the requirement that
+the working group provide recommendations regarding “established baselines and goals for the
+identified and defined outcomes.” As noted in the State Auditor’s report, data collection has been
+so sporadic and inconsistent that California does not currently have any baselines related to dual-
+status youth that can be used as a basis for outcome analysis. There is also no national data
+regarding outcomes for dual-status youth, and only a handful of local and scholarly research
+efforts to track outcomes have been undertaken. The working group explored options regarding
+baseline development, considering the limitations of currently available data. The working group
+considered the following methods:
+   •   Establishing baselines using data from a county that has undertaken data collection and
+       outcome tracking on its dual-status youth (e.g., Los Angeles County); and
+   •   Undertaking a two- to three-year period of initial data collection pursuant to the
+       recommendations above, thereby establishing an initial set of baselines from which
+       subsequent data can be compared.
+
+At this time, the working group recommends that the state track the outcomes discussed above
+for two to three years and then analyze the data that has been collected. After reviewing the
+analyzed outcomes data, appropriate baselines and goals can be established on the county level
+and the state level.
+
+CDSS Response
+Lack of authority and funding: There is currently no single entity with the authority to require
+other agencies to share information with CDSS in order to measure the suggested outcomes.
+CDSS does not have the authority to direct other agencies to collect information on specific data
+elements or methodologies. The data elements identified would take collaboration to develop and
+would also require systemic changes to the county probation systems, and it is unknown if that is
+feasible based on the current systems they use. Other agencies’ systems may also need to be
+updated to allow for data exchanges with CWS-NS or the identified single system, if that is the
+proposed solution, so that data for outcome measures could be pulled. Without a full
+
+                                                33
+
+understanding of the problem that is to be studied through research it is difficult to ascertain the
+costs associated with developing the data elements.
+
+Uncertainty about which system would house the data: Some of the outcome measures involve
+tracking youth in medical, educational, and housing/economical domains past the point that they
+may be involved in child welfare and/or probation, or even past the point at which the New
+System would have data on nonminor dependents (e.g., whether the youth has graduated by age
+17, 18, 19, 20, or 21; graduation from college or trade school by age 19, 20, 21, 22, or 23;
+percentage of youth receiving aid between the ages of 18 and 21).
+
+Current efforts to track CWS and probation youth: Currently, outcomes for the dual-status youth
+are tracked through the CWS/CMS system and are reported on the California Child Welfare
+Indicators Project website. 33 CDSS tracks probation youth data entered into CWS/CMS
+according to federal reporting requirements and is required to report on probation youth who are
+receiving Title IV-E funding for placement. The data currently available includes placement
+markers, psychotropic medication, timely health exams, graduation from high school,
+individualized education plans (IEPs), placement stability, and outcome for youth exiting foster
+care at 18. It is important to note that this is not real-time data but aggregate data regarding
+outcomes for youth across the state, including probation youth. CDSS is mandated only to track
+for particular measures, and recidivism is not included in those measures. It is unclear if
+Probation tracks this information in a separate system. According to the recommendations
+provided, new data elements, methodologies, and reporting would need to be developed to
+capture the new definitions of dual-status youth and recidivism. These two terms have different
+meanings across agencies, so new data elements would need to be defined, created, and
+implemented before any data could be collected. In addition, each probation agency in the state
+has its own case management system, and it is not clear what data they currently track or how
+feasible it is to implement a new data collection methodology in their systems. If new definitions
+and data elements were added to the current CWS/CMS system or built into the New System, it
+would require training of all the users and would have associated costs to create the
+methodology, data elements, training, implementation, and reporting.
+
+Proposition 30 concerns: There would be Proposition 30 issues with requiring county or state
+employees to collect any new data without increased funding to do so. In addition, there would
+be effort required to develop the data elements/identify the data elements that are needed for
+each measure, issue instructions for capturing new data, training on collecting the new data, and
+oversight over collection of the data. There would also be effort required to develop
+methodology after baseline data is collected; this would involve collaboration between
+researchers and the state to develop baselines and goals for continued data collection.
+
+33
+  University of California, Berkeley and California Department of Social Services. “Measure 8A Outcomes for
+Youth Exiting Foster Care at Age 18 or Older,” California Child Welfare Indicators Project.
+http://cssr.berkeley.edu/ucb_childwelfare/CDSS_8A.aspx.
+
+                                                      34
+
+VII.   Conclusion
+
+The goal of this report is to provide the Legislature a starting point in its ongoing conversation
+about how to improve outcomes for young people who experience involvement in both child
+welfare and juvenile justice systems. Establishing data standards to support this effort is both a
+laudable and complex undertaking. The working group, having limited time, explored the issues
+posed in AB 1911 to the greatest extent possible. This report therefore represents a robust effort
+to identify both short- and long-term solutions to the challenges posed by our current, siloed
+systems and is submitted with a sincere optimism that previously intractable issues may now
+have the potential to be resolved.
+
+                                                35
+
+Attachment A
+
+     36
+
+          Family and Juvenile Law Advisory Committee:
+         Dual-Status Youth Data Standards Working Group
+             Members, Consultants, and Contributors
+Hon. Patrick E. Tondreau, Chair              Ms. Mary Majich Davis
+Judge of the Superior Court of California,   Chief Deputy Court Executive Officer
+  County of Santa Clara                      Superior Court of California,
+                                              County of San Bernardino
+Ms. Joy Anderson
+Statewide Policy Coordinator                 Ms. LaRon Dennis
+California Youth Connection                  Supervising Deputy District Attorney
+                                             Santa Clara County District Attorney’s
+Mr. Larry Bolton                              Office
+Special Counsel
+California Department of Social Services     Ms. Sylvia Deporto
+Legal Division                               Deputy Director of the Family and
+                                              Children’s Services
+Hon. Jerilyn L. Borack                       City and County of San Francisco
+Judge of the Superior Court of California,   Human Services Agency
+  County of Sacramento
+                                             Ms. Neha Desai
+Ms. Wilhelmina Bradley                       Senior Attorney
+Assistant Regional Administrator             National Center for Youth Law
+Los Angeles County Department of
+  Children and Family Services               Ms. Barbara Duey
+Juvenile Court Services                      Supervising Attorney
+                                             CARE Project Director and Child Welfare
+Hon. Carolyn M. Caietti                       Law Specialist
+Judge of the Superior Court of California,   Children’s Law Center of Los Angeles
+  County of San Diego
+                                             Mr. Justin A. Erlich
+Ms. Karen Cannata                            (Formerly) Special Assistant Attorney
+Supervising Research Analyst                   General
+Center for Families, Children & the Courts   California Department of Justice
+Judicial Council of California
+                                             Ms. Audrey Fancy
+Ms. Cindy Chen                               Supervising Attorney
+Administrative Coordinator                   Center for Families, Children & the Courts
+Center for Families, Children & the Courts   Judicial Council of California
+Judicial Council of California
+                                             Mr. Kevin Gaines
+Hon. Tari L. Cody                            Digital Service Director
+Judge of the Superior Court of California,   California Child Welfare Digital Services
+  County of Ventura
+Juvenile Courthouse                          Mr. G. Christopher Gardner
+                                             Assistant Public Defender
+Ms. Colleen Curtin                           County of San Bernardino
+Field Representative
+Board of State and Community Corrections
+
+Ms. Laura Garnette                           Ms. Alyson Lunetta
+Chief Probation Officer                      Manager, Investigative Services Program
+Santa Clara County Probation                 Criminal Justice Statistics Center
+Juvenile Division                            Attorney General’s Office
+                                             California Department of Justice
+Hon. Suzanne Gazzaniga
+Judge of the Superior Court of California,   Mr. Michael L. Newman
+  County of Placer                           Director
+                                             Bureau of Children’s Justice
+Ms. Nicole Giacinti                          California Department of Justice
+Attorney
+Center for Families, Children & the Courts   Mr. John P. Passalacqua
+Judicial Council of California               Dependency Legal Services
+                                             Executive Director
+Mr. Eric Giannella
+Research Fellow                              Dr. Emily Putnam-Hornstein
+Department of Justice                        Associate Professor
+                                             School of Social Work
+Ms. Rebecca Gudeman                          University of Southern California
+Senior Attorney
+National Center for Youth Law                Ms. Maria F. Ramiu
+                                             Managing Director
+Ms. Jessica Heldman                          Youth Law Center
+Associate Executive Director
+Robert F. Kennedy National Resource          Mr. Brian J. Richart
+ Center for Juvenile Justice                 Chief Probation Officer
+                                             County of El Dorado
+Mr. Ed Howard
+Senior Counsel                               Mr. John Simko
+Children’s Advocacy Institute and the        CWDS
+ Center for Public Interest Law              Tech Platform Team
+
+Ms. Kathleen Howard                          Mr. John Tuell
+Executive Director                           Executive Director
+Board of State and Community Corrections     Robert F. Kennedy National Resource
+                                              Center for Juvenile Justice
+Mr. Peter Kelly
+Deputy Director                              Mr. Brian Uslan
+California Office of Systems Integration     Education Programs Consultant
+                                             Educational Options, Student Support &
+Mr. Wa La                                     American Indian Education Office
+Attorney                                     California Department of Education
+California Department of Social Services
+                                             Ms. Jackie Wong
+Ms. Patricia Lee                             Foster Youth Services Coordinating
+Managing Attorney                             Program
+San Francisco Public Defender’s Office       California Department of Education
+
+Attachment B
+
+                  Family and Juvenile Law Advisory Committee:
+                 Dual-Status Youth Data Standards Working Group
+
+                                          Bibliography
+References Cited in the Report
+California State Auditor (Feb. 2016). Dually Involved Youth: The State Cannot Determine the
+Effectiveness of Efforts to Serve Youth Who Are Involved in Both the Child Welfare and Juvenile
+Justice Systems, Report No. 2015-115. http://auditor.ca.gov/pdfs/reports/2015-115.pdf.
+
+Citizens for Juvenile Justice (2015). Missed Opportunities: Preventing Youth in the Child
+Welfare System from Entering the Juvenile Justice System. www.cfjj.org/missed-opp.
+
+Conger, D. & Ross, T. (2001). Reducing the Foster Care Bias in Juvenile Detention Decisions:
+The Impact of Project Confirm. Vera Institute of Justice.
+https://staging.vera.org/publications/reducing-the-foster-care-bias-in-juvenile-detention-
+decisions-the-impact-of-project-confirm.
+
+Cutuli, J. J. et al. (2016). “From foster care to juvenile justice: Exploring characteristics of youth
+in three cities.” Children and Youth Services Review, 67, 84–94.
+http://dx.doi.org/10.1016/j.childyouth.2016.06.001.
+
+Florida Department of Juvenile Justice (DJJ) and Florida Department of Children and Families
+(DJJ). FY 2014–15 DJJ-DCF Profile of Dually-Served Crossover Youth.
+www.djj.state.fl.us/research/reports/reports-and-data/interactive-data-reports/djj-dcf-profile-of-
+dually-served-crossover-youth/djj-dcf-dashboard.
+
+Halemba, G., & Siegel, G. (2011). Doorways to Delinquency: Multi-System Involvement of
+Delinquent Youth in King County (Seattle, WA). Models for Change and National Center for
+Juvenile Justice. www.modelsforchange.net/publications/304.
+
+Heldman, J. (2016). Dual Status Youth Initiative Report, First Edition: Early Gains and Lessons
+Learned. Boston: Robert F. Kennedy Children’s Action Corps. http://rfknrcjj.org/wp-
+content/uploads/2014/04/Dual-Status-Youth-Initiative-Report-First-Edition-Early-Gains-and-
+Lessons-Learned.pdf.
+
+Herz, D. C., & Ryan, J. P. (2008). Exploring the characteristics and outcomes of 241.1 youth
+crossing over from dependency to delinquency in Los Angeles County. Center for Families,
+Children & the Courts Research Update, 1-13. http://www.courts.ca.gov/documents/AB129-
+ExploringReseachUpdate.pdf.
+
+Herz, Denise C., Ph.D. (2016). A Summary of Findings for the Los Angeles County 241.1
+Multidisciplinary Team: Report to the Los Angeles County Board of Supervisors.
+http://juvenilejusticeresearch.com/taxonomy/term/2.
+
+Hyland, N. (2016). Dual Status Youth: Data Integration to Support System Integration. Juvenile
+Justice GPS (Geography, Policy, Practice & Statistics) StateScan. Pittsburgh, PA: National
+Center for Juvenile Justice.
+www.ncjj.org/pdf/JJGPS%20StateScan/JJGPS_U.S._Dual_Status_Youth_Data_Integration_201
+6_10.pdf.
+
+Lee, S. & Villagrana, M. (2015). “Differences in risk and protective factors between crossover
+and non-crossover youth in juvenile justice.” Children and Youth Services Review, 58, 18–27.
+http://dx.doi.org/10.1016/j.childyouth.2015.09.001.
+
+Nebraska Center for Justice Research, Evaluation of the Crossover Youth Practice Model (Youth
+Impact!): Results Summary. University of Nebraska at Omaha.
+
+Pickard, C. (2014). Prevalence and Characteristics of Multi-System Youth in Washington State.
+Olympia, WA: Washington State Center for Court Research.
+www.courts.wa.gov/subsite/wsccr/docs/MultiSystemYouthInWA_Final.pdf.
+
+The Annie E. Casey Foundation (2017). Using Integrated Data Systems to Improve Child
+Welfare Outcomes. www.aecf.org/m/resourcedoc/aecf-usingIDStoimprovechildwelfare-2017.pdf.
+
+The Annie E. Casey Foundation (2017). Using Integrated Data Systems to Improve Case
+Management and Develop Predictive Modeling Tools. www.aecf.org/m/resourcedoc/aecf-
+usingIDStoimprovecasemanagement-2017.pdf.
+
+Thomas, D. (Ed.). (2015). When Systems Collaborate: How Three Jurisdictions Improved Their
+Handling of Dual-Status Cases. Pittsburgh, PA: National Center for Juvenile Justice.
+www.ncjfcj.org/resource-library/publications/when-systems-collaborate-how-three-jurisdictions-
+improved-their.
+
+Wiig, J., Widom, C. S., with Tuell, J. A. (2003). Understanding Child Maltreatment and
+Juvenile Delinquency: From Research to Effective Program, Practice, and Systemic Solutions.
+Washington, D.C.: Child Welfare League of America.
+http://rfknrcjj.org/images/PDFs/Understanding_Child_Maltreatment_and_Juvenile_Delinquenc
+y_From_Research_to_Effective_Program_Practice_and_Systemic_Solutions.pdf.
+
+Additional References
+
+Legislation and Rules
+Assembly Bill 1911 (Eggman; Stats. 2016, ch. 637)
+Assembly Bill 129 (Cohn; Stats. 2004, ch. 468)
+
+Cal. Rules of Court, rule 5.505
+
+Dual-Status Protocols
+
+California Courts, “Assembly Bill 129 Protocols.”
+www.courts.ca.gov/documents/ab_129_summaries_by_county.pdf (as of Sept. 2017).
+
+Research Papers and Journal Articles
+
+Bacharach, Amy J., Ph.D. (2012). Defining Recidivism in Juvenile Justice. Center for Families,
+Children & the Courts, Judicial Council of California.
+www.courts.ca.gov/documents/AOC_Briefing-Defining_Recidivism--Web_Version.pdf.
+
+The California Child Welfare Co-Investment Partnership (2016). “Crossover Youth: A Shared
+Responsibility,” insights vol. X. http://co-invest.org/home/wp-
+content/uploads/insights_volume10.pdf.
+
+California Department of Justice (2016). “Information Bulletin: Probation Officer Obligations
+for Probation Youth in Foster Care.” California: Division of Law Enforcement.
+
+Center for Families, Children & the Courts (2009). Implementation Guide to Juvenile
+Dependency Court Performance Measures. Judicial Council of California.
+
+Center for Families, Children & the Courts (2012). Juvenile Delinquency Court Performance
+Measurement as an Evidence-Based Practice. Judicial Council of California.
+
+Commission to Eliminate Child Abuse and Neglect Fatalities (2016). Within Our Reach:
+A National Strategy to Eliminate Child Abuse and Neglect Fatalities. Washington, D.C.:
+Government Printing Office.
+
+Courtney, Mark E., Pajarita Charles, Nathanael J. Okpych, Laura Napolitano & Katherine
+Halsted (2014). Findings from the California Youth Transitions to Adulthood Study
+(CalYOUTH): Conditions of Foster Youth at Age 17. Chicago: Chapin Hall at the University of
+Chicago.
+
+Courtney, Mark E., Nathanael J. Okpych, Pajarita Charles, Dominique Mikell, Brooke
+Stevenson, Keunhye Park, Brittani Kindle, Justin Harty & Huiling Feng (2016). Findings From
+the California Youth Transitions to Adulthood Study (CalYOUTH): Conditions of Youth at Age
+19, Chicago: Chapin Hall at the University of Chicago.
+
+Deal, T., & Wachter, A. (2017). 5 Ways Juvenile Court Judges Can Use Data. Pittsburgh, PA:
+National Center for Juvenile Justice.
+
+Interlink (2005). King County (Washington) Integrated Data System (KIDS) Vision. Interlink
+Group LLC.
+
+National Council of Juvenile and Family Court Judges (2010). “Guide for Juvenile Delinquency
+Court Performance Measures Project, Final Report.” Paper presented to the Judicial Council of
+California, June 30.
+
+Siegel, Gene (2014). “Data Planning in Dual Status Youth Initiatives,” RFK National Resource
+Center for Juvenile Justice. www.rfknrcjj.org/wp-content/uploads/2014/11/Data-Planning-in-
+the-Dual-Status-Youth-Siegel-RFKNRCJJ1.pdf.
+
+Siegel, Gene (2014). “How to Improve Data Capabilities in Dual Status Youth Initiative Sites,”
+RFK National Resource Center for Juvenile Justice. http://rfknrcjj.org/wp-
+content/uploads/2014/04/How-to-Improve-Data-Capabilities-in-Dual-Status-Youth-Initiative-
+Siegel-RFKNRCJJ-March2016.pdf.
+
+Wiig, J. K., & Tuell, J. A., with Heldman, J. K. (2013). Guidebook for Juvenile Justice & Child
+Welfare System Coordination and Integration: A Framework for Improved Outcomes. Robert F.
+Kennedy Children’s Action Corps and Models for Change.
+www.modelsforchange.net/publications/514.
+
+Miscellaneous
+
+Santa Clara County Probation Department (2017). Santa Clara MOU Data Tracking.
+Spreadsheet. Unpublished internal document. Contact jheldman@rfkchildren.org for access.
+Robert F. Kennedy National Resource Center for Juvenile Justice (2016). Dual Status Youth
+Bench Card. Available at http://rfknrcjj.org/resources/dual-status-youth/.
+Outagamie County (Wisconsin) Department of Health and Human Services (Nov. 24, 2015).
+Outagamie County Outcome Report Design. Unpublished internal document. Contact
+jheldman@rfkchildren.org for access.
+Fulton County Juvenile Court (Nov. 24, 2015). Fulton County (Georgia) Outcomes and
+Measures. Unpublished internal document. Contact jheldman@rfkchildren.org for access.

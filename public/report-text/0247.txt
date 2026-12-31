@@ -1,0 +1,276 @@
+Title: Electronic Recording Equipment Purchased or Leased by Superior Courts (January 1–June 30, 2018), as required under Government Code section 69958 (December)
+Report ID: 0247
+Source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2018-jc-electronic-recording-equipment-jan1-june30-2018.pdf
+Extraction method: Native selectable text extracted from the source PDF
+NOTICE: Text is a reading aid and may not preserve the source PDF layout. The linked source PDF is authoritative.
+
+--- TRANSCRIPT TEXT ---
+J UDICIAL C OUNCIL OF C ALIFORNIA
+
+455 Golden Gate Avenue                    December 31, 2018
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+TDD 415-865-4272
+Fax 415-865-4205
+www.courts.ca.gov
+                                          Ms. Diane F. Boyer-Vine
+                                          Legislative Counsel
+HON. TANI G. CANTIL -SAKAUYE              State Capitol, Room 3021
+Chief Justice of California               Sacramento, California 95814
+Chair of the Judicial Council
+
+HON. DOUGLAS P. MILLER                    Mr. Daniel Alvarez
+Chair, Executive and Planning Committee
+                                          Secretary of the Senate
+HON. DAVID M. RUBIN                       State Capitol, Room 400
+Chair, Judicial Branch Budget Committee
+Chair, Litigation Management Committee    Sacramento, California 95814
+
+HON. KENNETH K. SO
+Chair, Policy Coordination and
+                                          Mr. E. Dotson Wilson
+Liaison Committee                         Chief Clerk of the Assembly
+                                          State Capitol, Room 3196
+HON. HARRY E. HULL, JR.
+Chair, Rules and Projects Committee       Sacramento, California 95814
+HON. MARSHA G. SLOUGH
+Chair, Technology Committee               Re: Report of Electronic Recording Equipment Purchased or Leased by
+                                          Superior Courts (January 1–June 30, 2018), as required by Government
+Hon. Marla O. Anderson
+Hon. Richard Bloom                        Code section 69958
+Hon. C. Todd Bottke
+Hon. Stacy Boulware Eurie
+Hon. Kyle S. Brodie                       Dear Ms. Boyer-Vine, Mr. Alvarez, and Mr. Wilson:
+Hon. Ming W. Chin
+Hon. Jonathan B. Conklin
+Hon. Samuel K. Feng
+Hon. Scott M. Gordon
+                                          Below is the Judicial Council report required by Government Code
+Hon. Brad R. Hill                         section 69958 on the purchasing or leasing of electronic recording
+Ms. Rachel W. Hill
+Hon. Harold W. Hopp                       equipment during the period of January 1 through June 30, 2018.
+Ms. Audra Ibarra
+Hon. Hannah-Beth Jackson
+Mr. Patrick M. Kelly                      As required by statute, for each purchase or lease of equipment, the report
+Hon. Dalila C. Lyons
+Ms. Gretchen Nelson                       specifies the name of the court, the types of proceedings for which the
+                                          equipment will be used, the cost of the equipment, and the types of
+ADVISORY MEMBERS
+Hon. Paul A. Bacigalupo                   equipment purchased or leased.
+Ms. Nancy CS Eberhardt
+Ms. Kimberly Flener
+Hon. Ann C. Moorman                       Government Code section 69957 requires the courts to obtain advanced
+Hon. Gary Nadler
+Mr. Michael M. Roddy                      approval from the Judicial Council before purchasing or leasing any
+Ms. Andrea K. Wallin-Rohmann
+Hon. Rebecca L. Wightman                  electronic recording technology or equipment. Approval for purchase or
+                                          lease of the equipment is subject to the equipment being used only in the
+MR. MARTIN HOSHINO
+Administrative Director,
+Judicial Council
+
+Ms. Diane F. Boyer-Vine
+Mr. Daniel Alvarez
+Mr. E. Dotson Wilson
+December 31, 2018
+Page 3
+
+cc:   Eric Dang, Policy Consultant, Office of Senate President pro Tempore Toni G. Atkins
+      Alf Brandt, Senior Counsel, Office of Assembly Speaker Anthony Rendon
+      Jason Sisney, Special Assistant, Office of Assembly Speaker Anthony Rendon
+      Anita Lee, Principal Fiscal and Policy Analyst, Legislative Analyst’s Office
+      Tina McGee, Executive Secretary, Legislative Analyst’s Office
+      Emma Jungwirth, Principal Program Budget Analyst, Department of Finance
+      Margie Estrada, Chief Counsel, Senate Judiciary Committee
+      Christopher Francis, Consultant, Senate Budget and Fiscal Review Committee
+      Shaun Naidu, Consultant, Senate Appropriations Committee
+      Matt Osterli, Consultant, Senate Republican Fiscal Office
+      Mike Petersen, Consultant, Senate Republican Policy Office
+      Alison Merrilees, Chief Counsel, Assembly Judiciary Committee
+      Jennifer Kim, Consultant, Assembly Budget Committee
+      Jay Dickenson, Chief Consultant, Assembly Appropriations Committee
+      Jessica Peters, Principal Consultant, Assembly Appropriations Committee
+      Daryl Thomas, Consultant, Assembly Republican Office of Policy & Budget
+      Paul Dress, Consultant, Assembly Republican Office of Policy & Budget
+      Jennifer Troia, Principal Consultant, Joint Legislative Budget Committee
+      Amy Leach, Minute Clerk, Office of Assembly Chief Clerk
+      Cory T. Jasperson, Director, Governmental Affairs, Judicial Council
+      Peter Allen, Director, Public Affairs, Judicial Council
+      Zlatko Theodorovic, Director and Chief Financial Officer, Budget Services, Judicial Council
+      Lucy Fogarty, Deputy Director, Budget Services, Judicial Council
+      Brandy Sanborn, Budget Manager, Budget Services, Judicial Council
+      Michele Allan, Budget Supervisor, Budget Services, Judicial Council
+      Yvette Casillas-Sarcos, Administrative Coordinator, Governmental Affairs, Judicial Council
+
+                                          J UDICIAL C OUNCIL OF C ALIFORNIA
+
+455 Golden Gate Avenue                    Report title:        Report of Electronic Recording Equipment
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+                                                               Purchased or Leased by Superior Courts (January
+TDD 415-865-4272                                               1–June 30, 2018)
+Fax 415-865-4205
+www.courts.ca.gov
+                                          Statutory citation: Government Code section 69958
+
+HON. TANI G. CANTIL -SAKAUYE              Date of report:     December 31, 2018
+Chief Justice of California
+Chair of the Judicial Council
+                                          The Judicial Council has submitted a report to the Legislature in
+HON. DOUGLAS P. MILLER                    accordance with Government Code section 69958.
+Chair, Executive and Planning Committee
+
+HON. DAVID M. RUBIN                       The following summary of the report is provided under the requirements of
+Chair, Judicial Branch Budget Committee
+Chair, Litigation Management Committee    Government Code section 9795.
+
+HON. KENNETH K. SO
+Chair, Policy Coordination and
+                                          Government Code section 69957 requires the courts to obtain advanced
+Liaison Committee                         approval from the Judicial Council before purchasing or leasing any
+                                          electronic recording technology or equipment. Approval for purchase or
+HON. HARRY E. HULL, JR.
+Chair, Rules and Projects Committee       lease of the equipment is subject to the equipment being used only in the
+                                          manner and for the purposes authorized under that section. During the
+HON. MARSHA G. SLOUGH
+Chair, Technology Committee               January 1, 2018, through June 30, 2018 reporting period, two courts
+                                          purchased electronic equipment or related items for use in court
+Hon. Marla O. Anderson
+Hon. Richard Bloom                        proceedings.
+Hon. C. Todd Bottke
+Hon. Stacy Boulware Eurie
+Hon. Kyle S. Brodie                       The total amount spent by the two courts on the purchase of electronic
+Hon. Ming W. Chin
+Hon. Jonathan B. Conklin                  recording equipment during the reporting period was $43,691.
+Hon. Samuel K. Feng
+Hon. Scott M. Gordon
+Hon. Brad R. Hill                         The full report is available at www.courts.ca.gov/7466.htm. A printed
+Ms. Rachel W. Hill
+Hon. Harold W. Hopp                       copy of the report may be obtained by calling 415-865-7966.
+Ms. Audra Ibarra
+Hon. Hannah-Beth Jackson
+Mr. Patrick M. Kelly
+Hon. Dalila C. Lyons
+Ms. Gretchen Nelson
+
+ADVISORY MEMBERS
+Hon. Paul A. Bacigalupo
+Ms. Nancy CS Eberhardt
+Ms. Kimberly Flener
+Hon. Ann C. Moorman
+Hon. Gary Nadler
+Mr. Michael M. Roddy
+Ms. Andrea K. Wallin-Rohmann
+Hon. Rebecca L. Wightman
+
+MR. MARTIN HOSHINO
+Administrative Director,
+Judicial Council
+
+                                                                                                                                                                                                                                                              Attachment A
+
+                                                                        Report of Electronic Recording Equipment Purchased or Leased by Superior Courts
+                                                                                              January 1, 2018 through June 30, 2018
+
+Superior Court:                                               Mendocino
+Contact Name:                                               Robert Parrott
+Contact Telephone Number:                                   707/463-4009
+Contact E-Mail Address:                      robert.parrott@mendocino.courts.ca.gov
+Date Form Was Completed:                                       7/2/2018
+
+Between January 1, 2018 and June 30, 2018, did the court purchase or lease electronic recording equipment for use in a superior court proceeding?                     YES                 NO
+    If yes, check the "YES" box and provide the information requested in the boxes above and below. If no, check the "NO" box, complete the contact information in the boxes above, and return.
+
+Please return the completed report form to Budgets@jud.ca.gov by Friday, July 20, 2018.
+
+             Column A                           Column B                          Column C               Column D             Column E            Column F              Column G            Column H                                 Column I
+Indicate type, make, and number of                                                                   Was the equipment Is this a replacement
+                                   Indicate types of court proceedings       Indicate what the                                                                    If lease: Total cost Total purchase
+  equipment purchased or leased                                                                          leased or     or upgrade of existing
+                                    in which the equipment is or will      equipment is or will be                                            Total purchase cost over the term of the and/or lease cost                             Comments
+ between January 1, 2018 and June                                                                       purchased?          equipment?
+                                                 be used                          used for                                    (Y or N)                                    lease            (F + G)
+             30, 2018                                                                                     (L or P)
+FTR Gold software and Microsoft    Small Claims, Misdemeanor, Limited                                                                                                                                   Column E: 4 systems purchased; two units are replacements and two
+Surface Pro tablets                Civil                                 Official Court Record       P                                        $           21,801    $               -   $        21,801 units are new installations.
+
+                                                                                                                                              $                 -   $               -   $              -
+
+                                                                                                                                              $                 -   $               -   $              -
+
+                                                                                                                                              $                 -   $               -   $              -
+
+                                                                                                                                              $                 -   $               -   $              -
+
+                                                                                                                                              $                 -   $               -   $              -
+
+                                                                                                                                              $                 -   $               -   $              -
+
+                                                                                                                                              $                 -   $               -   $              -
+
+                                                                                                                                              $                 -   $               -   $              -
+
+                                                                                                                                              $                 -   $               -   $              -
+
+                                                                                                                                              $                 -   $               -   $              -
+
+                                                                                                                                              $                 -   $               -   $              -
+
+                                                                                                                                              $                 -   $               -   $              -
+
+                                                                                                                                              $                 -   $               -   $              -
+Total:                                                                                                                                        $           21,801    $               -   $        21,801
+
+                                                                                                                                                                                                                                                                Attachment B
+
+                                                                       Report of Electronic Recording Equipment Purchased or Leased by Superior Courts
+                                                                                             January 1, 2018 through June 30, 2018
+
+Superior Court:                                              Santa Barbara
+Contact Name:                                            Ammon M. Hoenigman
+Contact Telephone Number:                                     805-882-4674
+Contact E-Mail Address:                               ahoenigman@sbcourts.org
+Date Form Was Completed:                                          7/10/2018
+
+Between January 1, 2018 and June 30, 2018, did the court purchase or lease electronic recording equipment for use in a superior court proceeding?                     YES                 NO
+    If yes, check the "YES" box and provide the information requested in the boxes above and below. If no, check the "NO" box, complete the contact information in the boxes above, and return.
+
+Please return the completed report form to Budgets@jud.ca.gov by Friday, July 20, 2018.
+
+             Column A                           Column B                            Column C                Column D             Column E            Column F              Column G            Column H                                Column I
+Indicate type, make, and number of                                                                      Was the equipment Is this a replacement
+                                   Indicate types of court proceedings          Indicate what the                                                                    If lease: Total cost Total purchase
+  equipment purchased or leased                                                                             leased or     or upgrade of existing
+                                    in which the equipment is or will         equipment is or will be                                            Total purchase cost over the term of the and/or lease cost                            Comments
+ between January 1, 2018 and June                                                                          purchased?          equipment?
+                                                 be used                             used for                                    (Y or N)                                    lease            (F + G)
+             30, 2018                                                                                        (L or P)
+22 FTR Gold Recording Suite 6.0    Limited Civil, Small Claims,           Recording & Playback,                                                                                                            Upgrade existing FTR Gold Systems in 22 Courtroom in Santa Barbara
+Upgrade                            Misdemeanors & Infractions             Duplicate on CD-ROM           P                   Y                    $           21,890    $               -   $        21,890 county
+
+                                                                                                                                                 $                 -   $               -   $              -
+
+                                                                                                                                                 $                 -   $               -   $              -
+
+                                                                                                                                                 $                 -   $               -   $              -
+
+                                                                                                                                                 $                 -   $               -   $              -
+
+                                                                                                                                                 $                 -   $               -   $              -
+
+                                                                                                                                                 $                 -   $               -   $              -
+
+                                                                                                                                                 $                 -   $               -   $              -
+
+                                                                                                                                                 $                 -   $               -   $              -
+
+                                                                                                                                                 $                 -   $               -   $              -
+
+                                                                                                                                                 $                 -   $               -   $              -
+
+                                                                                                                                                 $                 -   $               -   $              -
+
+                                                                                                                                                 $                 -   $               -   $              -
+
+                                                                                                                                                 $                 -   $               -   $              -
+Total:                                                                                                                                           $           21,890    $               -   $        21,890
