@@ -7,6 +7,7 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit
+from build_unified_library import build_unified
 
 OLD = "https://courtfiles-sgt4y8hc.manus.space"
 PUBLIC = Path("public")
@@ -57,6 +58,8 @@ def main():
         encoded = json.dumps(structured, ensure_ascii=True).replace("<", "\\u003c")
         page = re.sub(r'<script id="report-structured-data" type="application/ld\+json">.*?</script>\n?', "", page, flags=re.S)
         page = page.replace("</head>", '<script id="report-structured-data" type="application/ld+json">' + encoded + '</script>\n</head>', 1)
+        library_link = f'<a href="/#report-{report["id"]}">Read in the unified library</a> · '
+        page = page.replace('<nav aria-label="Breadcrumb">', '<nav aria-label="Breadcrumb">' + library_link, 1)
         page_path.write_text(page, encoding="utf-8")
         if not report.get("text_available"):
             continue
@@ -80,30 +83,18 @@ def main():
         "catalog_url": origin + "/catalog.json",
     }
     (directory / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
-    index = PUBLIC / "index.html"
-    page = index.read_text(encoding="utf-8")
-    page = page.replace(
-        '<label for="report-search">Search report titles</label>',
-        '<label for="report-search">Search reports</label>',
-        1)
-    page = page.replace(
-        '<span id="result-count"',
-        '<select id="search-mode" aria-label="Search scope"><option value="title">Titles</option><option value="text">Full text</option></select><span id="result-count"',
-        1)
-    page = page.replace(
-        '<a href="/catalog.json">JSON catalog</a>',
-        '<a href="/catalog.json">JSON catalog</a><a href="/search-index/manifest.json">Search index</a>',
-        1)
-    index.write_text(page, encoding="utf-8")
+    build_unified(PUBLIC, origin)
     llms = PUBLIC / "llms.txt"
     guide = llms.read_text(encoding="utf-8")
+    if "## Combined library text" not in guide:
+        guide += f"\n## Combined library text\n\n- [All library text]({origin}/library.txt) contains report transcripts and public resource descriptions.\n"
     if "## Static full-text search index" not in guide:
         guide += (
             "\n## Static full-text search index\n\n"
             f"- [Index manifest]({origin}/search-index/manifest.json) describes token shards. "
             "Each shard maps complete normalized tokens to report IDs. Resolve IDs in the JSON catalog.\n"
         )
-        llms.write_text(guide, encoding="utf-8")
+    llms.write_text(guide, encoding="utf-8")
     print(f"Prepared {len(catalog['reports'])} reports and {len(shards)} search shards for {origin}")
 
 
