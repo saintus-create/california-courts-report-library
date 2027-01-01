@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "true",
+  "buildCommand": "SITE_URL=https://california-courts-report-library.vercel.app python3 scripts/prepare_publication.py",
+  "outputDirectory": "public"
+}
