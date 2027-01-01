@@ -50,3 +50,7 @@ footer { width:min(100% - 32px,1080px); margin:0 auto 2rem; color:var(--muted); 
 .resource-category { color:var(--muted); font-size:.82rem; font-weight:700; text-transform:uppercase; letter-spacing:.045em; }
 .resource-access { color:var(--muted); font-size:.92rem; }
 @media (max-width:680px) { .site-header { align-items:flex-start; padding-top:.7rem; padding-bottom:.7rem; flex-wrap:wrap; } .top-nav { gap:.55rem .9rem; } }
+
+.searchbar:has(#search-mode) { grid-template-columns:minmax(0,1fr) auto auto; }
+#search-mode { font:inherit; padding:.7rem; border:1px solid #99a9ba; border-radius:5px; background:white; color:var(--ink); }
+@media (max-width:640px) { .searchbar:has(#search-mode) { grid-template-columns:minmax(0,1fr) auto; } }
