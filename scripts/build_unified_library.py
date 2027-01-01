@@ -76,6 +76,7 @@ def build_unified(public: Path, origin: str):
 <input id="library-search" type="search" placeholder="Search reports and resources…" autocomplete="off">
 <p id="library-count" aria-live="polite">{len(rows)} entries</p>
 </div>
+<p class="library-actions"><a href="/library.txt" download>Download all library text (.txt)</a></p>
 <p class="note">Report transcripts are reading aids. OCR may contain errors. Check the official PDF for authoritative wording and layout.</p>
 <section id="library-list" aria-label="Library entries">
 {chr(10).join(rows)}
