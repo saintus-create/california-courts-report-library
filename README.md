@@ -1,21 +1,40 @@
 # California Courts Report Library
 
-A simple, searchable static library of California Courts reports and a catalog of California Policy Lab public resources. The site is available at <https://courtfiles-sgt4y8hc.manus.space>.
+Public site: https://california-courts-report-library.vercel.app/
 
-## Contents
+A searchable static library of 592 California Courts reports and a catalog of California Policy Lab public resources.
 
-- `public/` — the complete prebuilt static site, including 592 report pages, 592 plain-text transcript files under `public/report-text/`, the CPL resource catalog, machine-readable JSON catalogs, `llms.txt`, and crawler metadata.
-- `scripts/build_cpl_resources.py` — the builder for the CPL catalog.
-- `scripts/build_transcripts.py` — the resumable transcript exporter and OCR builder for reports that are scans.
+## Published resources
 
-The report pages expose transcripts directly in the page body and link to a plain-text download. The JSON report catalog provides each report's text URL and extraction method. 473 reports use native PDF text; 119 scan-only reports use Tesseract OCR. OCR can contain recognition errors, so all transcripts are reading aids, not official replacements. The original California Courts PDFs remain linked as authoritative sources. The CPL directory lists public resource descriptions and official links; it does not mirror restricted or sensitive underlying datasets.
+- [Report library](https://california-courts-report-library.vercel.app/) with title and full-text search
+- [Sitemap](https://california-courts-report-library.vercel.app/sitemap.xml) and [crawler permissions](https://california-courts-report-library.vercel.app/robots.txt)
+- [Report catalog](https://california-courts-report-library.vercel.app/catalog.json) with report IDs, original PDF URLs, page URLs, transcript URLs and extraction methods
+- [AI-readable guide](https://california-courts-report-library.vercel.app/llms.txt)
+- [Full-text index manifest](https://california-courts-report-library.vercel.app/search-index/manifest.json) with token-shard URL template and report IDs
+- [California Policy Lab resource catalog](https://california-courts-report-library.vercel.app/cpl-resources.json)
 
-## Preview locally
+Report pages contain visible transcripts and link to plain-text sidecars and the official PDFs. The published pages also include Report JSON-LD. Of the 592 reports, 473 use native PDF text and 119 use Tesseract OCR. OCR may contain errors. Verify quotations and layout against the official PDFs. The CPL catalog links to public resource descriptions and official sources without mirroring restricted datasets.
 
-From the repository root, run:
+## Publishing
+
+Vercel builds the main branch using `vercel.json`. The build script `scripts/prepare_publication.py` rewrites discovery URLs to the configured site origin, adds report structured data and generates the static full-text index. Search matches complete normalized words and intersects multiple terms. The index is generated during the build and is not checked into Git.
+
+## Local preview
+
+For the source site, run `python3 -m http.server 8000 --directory public`.
+
+To preview the published build including full-text search, run the following from the repository root.
 
 ```sh
-python3 -m http.server 8000 --directory public
+mkdir -p work/preview
+cp -R public work/preview/
+(cd work/preview && SITE_URL=http://localhost:8000 python3 ../../scripts/prepare_publication.py)
+python3 -m http.server 8000 --directory work/preview/public
 ```
 
-Then open <http://localhost:8000>.
+## Source files
+
+- `public/` contains the static pages, transcripts and catalogs.
+- `scripts/build_cpl_resources.py` builds the CPL catalog.
+- `scripts/build_transcripts.py` exports transcripts and OCRs scanned reports.
+- `scripts/prepare_publication.py` prepares the production discovery metadata and search index.
