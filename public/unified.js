@@ -39,7 +39,7 @@
       const parts = await Promise.all(terms.map(term => shard(term.slice(0, 2))));
       if (current !== revision) return;
       const matches = terms.map((term, i) => new Set(Array.isArray(parts[i][term]) ? parts[i][term] : []));
-      display(row => titleMatch(row) || (row.dataset.kind === 'report' && matches.every(set => set.has(row.dataset.id))));
+      display(row => titleMatch(row) || ((row.dataset.kind === 'report' || row.dataset.kind === 'reference') && matches.every(set => set.has(row.dataset.id))));
     } catch (_) {
       if (current === revision) counter.textContent += ' · Full-text search unavailable';
     }
@@ -62,7 +62,7 @@
         const response = await fetch(target.dataset.textUrl);
         if (!response.ok) throw new Error('Transcript unavailable');
         const text = await response.text();
-        const separator = '--- TRANSCRIPT TEXT ---\n';
+        const separator = target.dataset.textUrl.startsWith('/reference-text/') ? '--- REFERENCE TEXT ---\n' : '--- TRANSCRIPT TEXT ---\n';
         const position = text.indexOf(separator);
         const pre = document.createElement('pre');
         pre.className = 'inline-text';

@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from build_unified_library import build_unified
 from normalize_report_metadata import normalize_metadata
+from build_reference_library import build_references
 
 OLD = "https://courtfiles-sgt4y8hc.manus.space"
 PUBLIC = Path("public")
@@ -38,6 +39,7 @@ def main():
 
     corrected = normalize_metadata(PUBLIC)
     catalog = json.loads((PUBLIC / "catalog.json").read_text(encoding="utf-8"))
+    references = build_references(PUBLIC, origin)
     shards = defaultdict(lambda: defaultdict(list))
     for report in catalog["reports"]:
         page_path = PUBLIC / report["path"].lstrip("/")
@@ -69,6 +71,11 @@ def main():
         text = path.read_text(encoding="utf-8")
         for word in words(report["title"] + "\n" + text):
             shards[word[:2]][word].append(report["id"])
+
+    for ref in references:
+        text = (PUBLIC / ref["text_url"].lstrip("/")).read_text(encoding="utf-8")
+        for word in words(ref["title"] + "\n" + text):
+            shards[word[:2]][word].append("ref-" + ref["id"])
 
     directory = PUBLIC / "search-index"
     directory.mkdir(exist_ok=True)

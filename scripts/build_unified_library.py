@@ -12,6 +12,7 @@ def esc(value):
 def build_unified(public: Path, origin: str):
     catalog = json.loads((public / "catalog.json").read_text(encoding="utf-8"))
     resources = json.loads((public / "cpl-resources.json").read_text(encoding="utf-8"))
+    references = json.loads((public / "reference-index.json").read_text(encoding="utf-8")) if (public / "reference-index.json").exists() else []
     rows = []
     for report in catalog["reports"]:
         title = esc(report["title"])
@@ -48,6 +49,18 @@ def build_unified(public: Path, origin: str):
             f'<p class="item-links"><a href="{esc(ref["url"])}">Official source</a>{related}</p>'
             '<p class="note">Reference summary and source link. Full text has not been added.</p>'
             '</div></details></article>'
+        )
+    for ref in references:
+        rid = esc(ref["id"])
+        related = " ".join(f'<a href="/#report-{i}">Report {i}</a>' for i in ref["related"] if i.isdigit())
+        rows.append(
+            f'<article id="reference-{rid}" class="library-item" data-kind="reference" data-id="ref-{rid}" data-search="{esc(ref["title"])}">'
+            f'<details><summary><span class="item-title">{esc(ref["title"])}</span>'
+            '<span class="item-meta">Linked reference · extracted reading aid</span></summary>'
+            f'<div class="item-body"><div class="inline-transcript" data-text-url="{esc(ref["text_url"])}"></div>'
+            f'<p class="item-links"><a href="{esc(ref["url"])}">Original source</a>'
+            f'<a href="{esc(ref["page_url"])}">Permanent reference link</a><a href="{esc(ref["final_url"])}">Retrieved source</a>{related}</p>'
+            '<p class="note">Machine-extracted text. Verify against the source.</p></div></details></article>'
         )
     for resource in resources["resources"]:
         title = esc(resource["title"])
@@ -114,6 +127,11 @@ def build_unified(public: Path, origin: str):
                 with (public / report["text_url"].lstrip("/")).open(encoding="utf-8") as transcript:
                     for chunk in iter(lambda: transcript.read(65536), ""):
                         output.write(chunk)
+            output.write("\n\n")
+        output.write("=== Linked reference texts ===\n\n")
+        for ref in references:
+            output.write(f"=== {ref['title']} ===\nSource: {ref['url']}\n")
+            output.write((public / ref["text_url"].lstrip("/")).read_text(encoding="utf-8"))
             output.write("\n\n")
         output.write("=== Research references (summaries and links) ===\n\n")
         for ref in REFERENCES:
