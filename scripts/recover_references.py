@@ -18,9 +18,10 @@ def search(query):
     try:
         _, _, data = fetch(url)
         root = ET.fromstring(data)
+        words = set(re.findall(r'[a-z0-9]{4,}', query.lower())) - {'site', 'courts', 'http', 'https', 'gov'}
         return [{'title': x.findtext('title', ''), 'url': clean_url(x.findtext('link', '')),
                  'description': x.findtext('description', '')[:500]} for x in root.findall('.//item')[:5]
-                if clean_url(x.findtext('link', ''))]
+                if clean_url(x.findtext('link', '')) and len(words & set(re.findall(r'[a-z0-9]{4,}', x.findtext('title', '').lower()))) >= min(2, len(words)) and words]
     except Exception as e:
         return [{'error': str(e)[:200]}]
 
@@ -29,7 +30,7 @@ def url_query(url):
     name = urllib.parse.unquote(p.path.rsplit('/', 1)[-1])
     name = re.sub(r'\.(pdf|html?|aspx|docx?)$', '', name, flags=re.I)
     name = ' '.join(re.sub(r'[_-]+', ' ', name).split())
-    return ('site:courts.ca.gov ' if p.hostname and p.hostname.endswith('courts.ca.gov') else '') + (name or p.hostname or url)
+    return ('site:courts.ca.gov ' if p.hostname and p.hostname.endswith('courts.ca.gov') else '') + (name or p.hostname or url) + (' ' + urllib.parse.unquote(p.query) if p.query else '')
 
 def main():
     ap = argparse.ArgumentParser()
