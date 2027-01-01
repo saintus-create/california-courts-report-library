@@ -8,6 +8,7 @@ from collections import defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit
 from build_unified_library import build_unified
+from normalize_report_metadata import normalize_metadata
 
 OLD = "https://courtfiles-sgt4y8hc.manus.space"
 PUBLIC = Path("public")
@@ -35,6 +36,7 @@ def main():
             if OLD.encode() in data:
                 path.write_bytes(data.replace(OLD.encode(), origin.encode()))
 
+    corrected = normalize_metadata(PUBLIC)
     catalog = json.loads((PUBLIC / "catalog.json").read_text(encoding="utf-8"))
     shards = defaultdict(lambda: defaultdict(list))
     for report in catalog["reports"]:
@@ -95,7 +97,7 @@ def main():
             "Each shard maps complete normalized tokens to report IDs. Resolve IDs in the JSON catalog.\n"
         )
     llms.write_text(guide, encoding="utf-8")
-    print(f"Prepared {len(catalog['reports'])} reports and {len(shards)} search shards for {origin}")
+    print(f"Prepared {len(catalog['reports'])} reports and {len(shards)} search shards for {origin}; corrected {corrected} titles")
 
 
 if __name__ == "__main__":
