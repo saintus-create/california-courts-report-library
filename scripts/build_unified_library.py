@@ -1,6 +1,7 @@
 """Build the single-page library and a combined text export."""
 import html
 import json
+from research_references import REFERENCES
 from pathlib import Path
 
 
@@ -35,6 +36,18 @@ def build_unified(public: Path, origin: str):
             f'<div class="item-body">{body}<p class="item-links">'
             f'<a href="{source}">Official PDF</a><a href="{page_url}">Permanent report link</a>'
             '</p></div></details></article>'
+        )
+    for ref in REFERENCES:
+        related = " ".join(f'<a href="/#report-{i}">Report {i}</a>' for i in ref["related"])
+        search = esc(" ".join(ref[k] for k in ("title", "summary", "category")))
+        rows.append(
+            f'<article class="library-item" data-kind="resource" data-search="{search}">'
+            f'<details><summary><span class="item-title">{esc(ref["title"])}</span>'
+            f'<span class="item-meta">Research reference · {esc(ref["category"])}</span></summary>'
+            f'<div class="item-body"><p>{esc(ref["summary"])}</p>'
+            f'<p class="item-links"><a href="{esc(ref["url"])}">Official source</a>{related}</p>'
+            '<p class="note">Reference summary and source link. Full text has not been added.</p>'
+            '</div></details></article>'
         )
     for resource in resources["resources"]:
         title = esc(resource["title"])
@@ -102,6 +115,10 @@ def build_unified(public: Path, origin: str):
                     for chunk in iter(lambda: transcript.read(65536), ""):
                         output.write(chunk)
             output.write("\n\n")
+        output.write("=== Research references (summaries and links) ===\n\n")
+        for ref in REFERENCES:
+            output.write(f"{ref['title']}\n{ref['url']}\n{ref['summary']}\n")
+            output.write(f"Related reports: {', '.join(ref['related'])}\n\n")
         output.write("=== California Policy Lab public resources ===\n\n")
         for resource in resources["resources"]:
             output.write(f"{resource['title']}\n{resource['url']}\n")
